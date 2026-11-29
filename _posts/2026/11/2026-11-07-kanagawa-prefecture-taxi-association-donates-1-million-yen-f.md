@@ -13,5 +13,5 @@ lede: The Kanagawa Prefecture Taxi Association donated 1 million yen for child s
 guid: guid:https://www.townnews.co.jp/0501/2026/11/07/861113.html
 ---
 
-The association, made up of taxi operators, visited Yokosuka City Hall on 4 November (Wed) and handed the donation to Mayor Katsuaki Uechi.
+The association, made up of taxi operators, visited Yokosuka City Hall on 4 November (Wed) and handed the donation to Mayor Katsuaki Kamiji.
 

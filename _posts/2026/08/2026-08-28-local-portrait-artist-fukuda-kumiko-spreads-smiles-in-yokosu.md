@@ -12,5 +12,5 @@ lede: Fukuda Kumiko, 66, of Ōyabe, Yokosuka City, paints portraits under the na
 guid: guid:https://www.townnews.co.jp/0501/2026/08/28/850454.html
 ---
 
-Known as a town portraitist who connects people through smiles, Fukuda Kumiko creates likenesses from subjects' character and atmosphere rather than strict photographic detail. She exhibits her work around Yokosuka City and has produced portraits of figures including Mayor Katsuaki Uechi, Japan national soccer player Junya Ito, and Nobel Prize laureates. Fukuda lives in Ōyabe, Yokosuka City, and continues her community-focused activities at age 66.
+Known as a town portraitist who connects people through smiles, Fukuda Kumiko creates likenesses from subjects' character and atmosphere rather than strict photographic detail. She exhibits her work around Yokosuka City and has produced portraits of figures including Mayor Katsuaki Kamiji, Japan national soccer player Junya Ito, and Nobel Prize laureates. Fukuda lives in Ōyabe, Yokosuka City, and continues her community-focused activities at age 66.
 

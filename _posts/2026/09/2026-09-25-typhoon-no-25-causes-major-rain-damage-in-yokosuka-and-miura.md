@@ -13,5 +13,5 @@ lede: On 24 September, Yokosuka held an emergency press conference after record 
 guid: guid:https://www.townnews.co.jp/0501/2026/09/25/854569.html
 ---
 
-Yokosuka City opened an emergency press conference on 24 September where Mayor Kamichi Katsuaki reported on citywide damage and upcoming response measures following record heavy rain associated with Typhoon No. 25. The report said the typhoon brought its closest approach on 21 September and, with disaster response prioritized, a local fireworks festival was cancelled.
+Yokosuka City opened an emergency press conference on 24 September where Mayor Katsuaki Kamiji reported on citywide damage and upcoming response measures following record heavy rain associated with Typhoon No. 25. The report said the typhoon brought its closest approach on 21 September and, with disaster response prioritized, a local fireworks festival was cancelled.
 

@@ -9,9 +9,9 @@ source_title: 横須賀学院中吹奏楽部　東日本大会出場 市勢初�
 source_name: タウンニュース（横須賀・三浦）
 event_date: '2026-10-07'
 lede: Yokosuka Gakuin Junior High School’s brass band members visited Yokosuka Mayor
-  Katsuaki Uechi on October 7 after qualifying for an East Japan tournament.
+  Katsuaki Kamiji on October 7 after qualifying for an East Japan tournament.
 guid: guid:https://www.townnews.co.jp/0501/2026/10/10/856781.html
 ---
 
-The band qualified for its first appearance in the 26th East Japan School Band Competition, which will be held in Ishikawa Prefecture. The members visited Mayor Katsuaki Uechi on October 7 to share their joy about reaching the major stage.
+The band qualified for its first appearance in the 26th East Japan School Band Competition, which will be held in Ishikawa Prefecture. The members visited Mayor Katsuaki Kamiji on October 7 to share their joy about reaching the major stage.
 

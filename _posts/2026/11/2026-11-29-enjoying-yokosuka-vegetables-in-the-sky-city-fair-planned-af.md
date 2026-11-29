@@ -14,5 +14,5 @@ lede: Yokosuka-grown cabbage and pumpkin will be served on some All Nippon Airwa
 guid: guid:https://www.townnews.co.jp/0501/2026/11/29/864068.html
 ---
 
-Yokosuka-grown cabbage and pumpkin have been selected for All Nippon Airways international in-flight meals, with servings on some flights starting 1 December. Mayor Katsuaki Uechi spoke at a press conference on 25 November about users around the world.
+Yokosuka-grown cabbage and pumpkin have been selected for All Nippon Airways international in-flight meals, with servings on some flights starting 1 December. Mayor Katsuaki Kamiji spoke about it at a press conference on 25 November.
 

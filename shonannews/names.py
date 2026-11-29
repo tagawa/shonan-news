@@ -73,6 +73,12 @@ CANONICAL = {
     # Hiratsuka's flower garden イシックス馬入のお花畑, spelt as its own domain and handles
     # (isix-ohanabatake.com). Published as "Ishix" on 2026-11-24, a near miss.
     "イシックス": "Isix",
+    # Yokosuka's mayor 上地克明, read かみじ かつあき (ja.wikipedia; the city site gives no reading, NDL
+    # only machine readings). "Uechi" in four live posts, 2026-08-28 to 2026-11-29, and "Kamichi" in
+    # one, 2026-09-25; all fixed by hand. Keyed on the full name and the short title, since 上地 alone
+    # is also an Okinawan surname read Uechi.
+    "上地克明": "Kamiji",
+    "上地市長": "Kamiji",
 }
 
 # Wrong readings of a CANONICAL name that are too far from it to be near misses, or more than
@@ -105,6 +111,9 @@ MISREADINGS = {
     "サンパール広場": ("Sun Pearl Plaza", "Sunpearl Plaza"),
     # Shares only its first letter with "Ikiiki", so the near-miss rule cannot reach it.
     "いきいき市民塾": ("Iikiki",),
+    # "Kamichi" is a ratio of 0.77 from "Kamiji", just short of a near miss.
+    "上地克明": ("Uechi", "Kamichi"),
+    "上地市長": ("Uechi", "Kamichi"),
 }
 
 # Places better known locally by their Japanese name: the first body mention of the English

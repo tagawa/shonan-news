@@ -85,6 +85,38 @@ def _cased(british, original):
     return british[0].upper() + british[1:] if original[0].isupper() else british
 
 
+# The model writes dates month first: "November 29", "July 25 (Sat) and 26 (Sun)", "July 19, 2026".
+# A list's later days must be days (1 to 31, rising), and a comma list must end in and or or, so
+# "July 22, 91 first-year students" and "May 30 and 15 people" keep their counts. An ordinal
+# joined to a word ("August 25th-anniversary") is not a date. See the backend spec, "Date order".
+MONTH = ("January|February|March|April|May|June|July|August|September|October|November|December")
+DAY = r"(?:3[01]|[12]\d|[1-9])(?!\d)(?:st|nd|rd|th)?(?![\w-]*[A-Za-z])"
+WEEKDAY = r"(?: \([^()]{1,30}\))?"
+DATE = re.compile(
+    rf"\b({MONTH}) ({DAY}{WEEKDAY}"
+    rf"(?:(?:, {DAY}{WEEKDAY})*,? (?:and|or) {DAY}{WEEKDAY}|(?: to |-|–){DAY}{WEEKDAY})?)"
+    r"(?:, (\d{4})\b)?"
+)
+DAY_NUMBER = re.compile(r"(\d{1,2})(?:st|nd|rd|th)?")
+
+
+def day_first(text):
+    def reorder(match):
+        month, days, year = match.groups()
+        numbers = list(DAY_NUMBER.finditer(days))
+        values = [int(number[1]) for number in numbers]
+        if values != sorted(set(values)):
+            # Not a rising list of days: only the first number is the date.
+            first = numbers[0]
+            return f"{first[1]} {month}{match.group(0)[len(month) + 1 + first.end():]}"
+        last = numbers[-1]
+        # Ordinal suffixes go; the month follows the last day, before its weekday.
+        head = DAY_NUMBER.sub(r"\1", days[: last.start()])
+        return f"{head}{last[1]} {month}{days[last.end():]}{f' {year}' if year else ''}"
+
+    return DATE.sub(reorder, text)
+
+
 def respell(text):
     kept = [match.span() for pattern in (NAMES, ADDRESS) for match in pattern.finditer(text)]
     lengths = {match.start() for match in LENGTH.finditer(text)}

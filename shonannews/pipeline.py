@@ -113,11 +113,18 @@ MAX_DAYS_AHEAD = 200
 CLOSING_TAIL = re.compile(r"\s*(?:\([^)]*\))?\s*(?:(?:午前|午後)?\d{1,2}(?:時(?:\d{1,2}分)?|:\d{2}))?\s*まで")
 # An entry deadline closes like まで ("10月31日（土）応募締め切り"); a bare 締 or 〆 is too short to trust.
 DEADLINE_CLOSE = re.compile(r"\s*(?:\([^)]*\))?\s*(?:応募|申込|申し込み)?\s*(?:締め切り|締切|〆切)")
+# An opening tilde with no date before it ("【～2027年1月17日（日）】") gives only an end, like まで;
+# "6日（木）～31日" is a range, whose end is not a closing date. Matched against the text before the day.
+OPENING_TILDE = re.compile(r"(?:^|[^\d日)\s])\s*[~〜]\s*(?:(?:\d{4}|令和(?:\d{1,2}|元))\s*年\s*)?(?:\d{1,2}\s*月\s*)?$")
 # An announcement of something ahead says so in its lede; a cancellation or a past meeting does not.
 # The list is the one measured in docs/event-date-criteria.md: change it only with a new measurement.
 FUTURE_VERB = re.compile(r"\b(will|is being|are being|is to|are to|to be held|is scheduled|are scheduled|opens|runs"
                          r"|is under way|is underway|is on|seeks|is seeking|are seeking|is recruiting|invites"
                          r"|is inviting|takes place)\b", re.I)
+# Someone going to compete elsewhere: the lede says "will", but there is nothing to attend here.
+# Measured in docs/attendable-criteria.md (9 of 19 such dates caught, 0 of 519 events lost): change it
+# only with a new measurement.
+AWAY = re.compile(r"\b(compete|competes|competing|head to|heads to|take on the world)\b", re.I)
 
 
 def _earliest_month_day(title, description, source_date):
@@ -197,12 +204,13 @@ def _derive_event_date(month_day, source_date, year=None):
 
 
 def _is_closing_date(title: str, description: str, day: int) -> bool:
-    # Every mention of the day is followed by まで, so the source gives it only as an end.
+    # Every mention of the day is followed by まで (or a deadline word, or opened by a tilde), so the
+    # source gives it only as an end.
     # One mention without (a talk on the last day) keeps it an event date.
     source = unicodedata.normalize("NFKC", f"{title}\n{description}")
     mentions = list(re.finditer(rf"(?<!\d){day}\s*\u65e5(?!\u9593)", source))
     return bool(mentions) and all(CLOSING_TAIL.match(source, m.end()) or DEADLINE_CLOSE.match(source, m.end())
-                                  for m in mentions)
+                                  or OPENING_TILDE.search(source, 0, m.start()) for m in mentions)
 
 
 def _unannounced(event_date: str | None, lede: str, source_date) -> bool:
@@ -210,6 +218,11 @@ def _unannounced(event_date: str | None, lede: str, source_date) -> bool:
     # source mentions, a term end. The fallbacks would re-add a date the model left out, so this
     # runs after them. See the backend spec, "Dates that are not events".
     return bool(event_date) and event_date > source_date.date().isoformat() and not FUTURE_VERB.search(lede)
+
+
+def _competing_elsewhere(event_date: str | None, lede: str, source_date) -> bool:
+    # See the backend spec, "Competing elsewhere".
+    return bool(event_date) and event_date > source_date.date().isoformat() and bool(AWAY.search(lede))
 
 
 def _event_date(result, title, description, source_date) -> tuple[str | None, str | None]:
@@ -431,6 +444,9 @@ def run(feed_url, source_name, state_path, posts_dir, parse_fn, create_fn, now_f
         dropped_event_date = None
         if _unannounced(event_date, result.lede, source_date):
             logger.warning("Dropping %s's event date %s: the lede announces nothing ahead", key, event_date)
+            dropped_event_date, event_date = event_date, None
+        elif _competing_elsewhere(event_date, result.lede, source_date):
+            logger.warning("Dropping %s's event date %s: someone competes elsewhere", key, event_date)
             dropped_event_date, event_date = event_date, None
         # Only What's on shows a town, and it lists only posts with an event or closing date.
         town = (event_town.find(result.title, result.lede, result.summary, title, towns, description)

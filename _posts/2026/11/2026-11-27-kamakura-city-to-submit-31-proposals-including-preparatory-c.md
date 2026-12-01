@@ -7,8 +7,7 @@ source_date: '2026-11-27 00:00:00 +0900'
 source_url: https://www.townnews.co.jp/0602/2026/11/27/863962.html
 source_title: 鎌倉市　（仮称）国際芸術祭 準備費など計上　12月議会に31議案を提出
 source_name: タウンニュース（鎌倉）
-event_date: '2026-12-02'
-town: Kamakura
+dropped_event_date: '2026-12-02'
 lede: Kamakura City will submit 31 proposals to its city assembly session opening
   2 December (Wed).
 guid: guid:https://www.townnews.co.jp/0602/2026/11/27/863962.html

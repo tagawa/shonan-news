@@ -6,8 +6,7 @@ source_date: '2026-11-27 00:00:00 +0900'
 source_url: https://www.townnews.co.jp/0603/2026/11/27/863668.html
 source_title: 寒川町　さむペイ 10％還元　12月1日から15日まで
 source_name: タウンニュース（茅ヶ崎・寒川）
-event_date: '2026-12-01'
-town: Samukawa
+dropped_event_date: '2026-12-01'
 lede: Samukawa Town will run a 10% points-back campaign using its 'Samukawa Pay' app
   from 1 December (Tue) through 15 December (Tue).
 guid: guid:https://www.townnews.co.jp/0603/2026/11/27/863668.html

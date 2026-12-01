@@ -9,6 +9,7 @@ source_name: タウンニュース（茅ヶ崎・寒川）
 lede: Umikaze Terrace will hold a hands-on soba-making experience on October 17 (Saturday)
   at Umikaze Terrace.
 guid: guid:https://www.townnews.co.jp/0603/2026/09/11/852360.html
+venue_url: https://umikaze-terrace.jp/
 ---
 
 Participants will knead soba flour, roll and cut the noodles, and boil them to taste the distinct flavor. The instructor is active as an "Edo Sobalier" and will teach authentic techniques. The event is billed as an opportunity to enjoy the special aroma and taste of freshly made soba.

@@ -10,6 +10,7 @@ image_url: https://images.keizai.biz/shonan_keizai/headline/1789709412.jpg
 lede: A science craft event for elementary school children will be held on 22 September
   at Chigasaki Park Experience Learning Center 'Umikaze Terrace' in Chigasaki.
 guid: link:http://shonan.keizai.biz/headline/3589/
+venue_url: https://umikaze-terrace.jp/
 ---
 
 A science and craft event aimed at elementary school students and older is scheduled for 22 September at Chigasaki Park Experience Learning Center '[Umikaze Terrace](https://umikaze-terrace.jp/){:target="_blank" rel="noopener noreferrer"}' in Naka-Kaigan 3, Chigasaki City. The event will include electronic projects such as making glowing keychains.

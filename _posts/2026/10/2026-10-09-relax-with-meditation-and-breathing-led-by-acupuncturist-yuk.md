@@ -10,6 +10,7 @@ event_date: '2026-11-14'
 lede: Umikaze Terrace will hold a meditation and breathing relaxation session on 14
   November (Sat).
 guid: guid:https://www.townnews.co.jp/0603/2026/10/09/856274.html
+venue_url: https://umikaze-terrace.jp/
 ---
 
 [Umikaze Terrace](https://umikaze-terrace.jp/){:target="_blank" rel="noopener noreferrer"} will hold its independently organized session, 'Relaxation Time with Meditation and Breathing Taught by an Acupuncturist,' with acupuncturist Yuki Suzuki as the instructor. Suzuki developed a visual impairment in early childhood.

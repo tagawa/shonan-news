@@ -11,6 +11,7 @@ town: Chigasaki
 lede: A screening of the documentary film 'Kaguya Biyori' will be held on 28 November
   (Sat) at Umikaze Terrace.
 guid: guid:https://www.townnews.co.jp/0603/2026/11/06/860618.html
+venue_url: https://umikaze-terrace.jp/
 ---
 
 The film documents 120 days of life at Sanwork Kaguya, a welfare workshop for people with disabilities in Zengyo, Fujisawa City. The screening is scheduled for 28 November (Sat) at [Umikaze Terrace](https://umikaze-terrace.jp/){:target="_blank" rel="noopener noreferrer"}.

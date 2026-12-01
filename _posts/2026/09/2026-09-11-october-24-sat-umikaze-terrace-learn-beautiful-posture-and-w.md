@@ -10,6 +10,7 @@ source_name: タウンニュース（茅ヶ崎・寒川）
 lede: Umikaze Terrace will hold a walking posture workshop on October 24 at Umikaze
   Terrace in Yokosuka.
 guid: guid:https://www.townnews.co.jp/0603/2026/09/11/852361.html
+venue_url: https://umikaze-terrace.jp/
 ---
 
 [Umikaze Terrace](https://umikaze-terrace.jp/){:target="_blank" rel="noopener noreferrer"} will host an event on October 24 (Saturday) where participants can learn beautiful posture and correct walking techniques from a walking specialist. The instructor is a Precious Walking(R) instructor. The session aims to teach practical posture and gait habits to improve everyday walking and appearance.

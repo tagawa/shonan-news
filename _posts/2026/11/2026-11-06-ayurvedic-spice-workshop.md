@@ -10,6 +10,7 @@ event_date: '2026-12-05'
 lede: Umikaze Terrace will hold an Ayurvedic spice workshop on 5 December (Sat) at
   the venue.
 guid: guid:https://www.townnews.co.jp/0603/2026/11/06/860601.html
+venue_url: https://umikaze-terrace.jp/
 ---
 
 The workshop will be led by Mika Izawa, an Ayurvedic therapist who also teaches at a school.

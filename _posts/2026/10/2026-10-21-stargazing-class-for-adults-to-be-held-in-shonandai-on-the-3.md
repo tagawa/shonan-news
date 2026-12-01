@@ -12,6 +12,7 @@ lede: An adult stargazing class will be held on 30 October (Fri) at the Shonanda
   Cultural Center Children's Museum in Shonandai.
 guid: guid:https://www.townnews.co.jp/0601/2026/10/21/858584.html
 place_photo: shonandai-cultural-centre.jpg
+venue_url: https://www.kodomokan.jp/
 ---
 
 The event, titled 'An Invitation to the Stars for Adults: A Tour of the Universe in the Planetarium,' will take place in the center's third-floor Space Theater. It will feature the autumn and winter night skies.

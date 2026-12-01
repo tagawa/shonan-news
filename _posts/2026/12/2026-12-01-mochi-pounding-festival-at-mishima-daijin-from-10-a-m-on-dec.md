@@ -11,6 +11,7 @@ town: Chigasaki
 lede: The 10th Furusato Fureai Mochi-Pounding Festival will be held on December 13
   (Sun) at Mishima Okami in Hagisono, Chigasaki.
 guid: guid:https://www.townnews.co.jp/0603/2026/12/01/864408.html
+venue_url: https://www.kanagawa-jinja.or.jp/shrine/1206085-000/
 ---
 
 The event, organised by the NPO Hagi Sakura Kai, will begin at 10 a.m. on the grounds of [Mishima Okami](https://www.kanagawa-jinja.or.jp/shrine/1206085-000/){:target="_blank" rel="noopener noreferrer"}, at 1719 Hagisono, Chigasaki.

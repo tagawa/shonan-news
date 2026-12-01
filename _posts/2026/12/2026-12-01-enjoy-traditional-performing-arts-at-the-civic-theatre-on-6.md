@@ -12,6 +12,7 @@ lede: The 39th Traditional Performing Arts Presentation will be held on 6 Decemb
   (Sun) at the Shonandai Cultural Centre Civic Theatre in Fujisawa.
 guid: guid:https://www.townnews.co.jp/0601/2026/12/01/864405.html
 place_photo: shonandai-cultural-centre.jpg
+venue_url: https://www.kodomokan.jp/
 ---
 
 Organised by the Fujisawa Cultural Organisations Federation, the presentation will begin at 10:30 a.m. at the [Shonandai Cultural Centre](https://www.kodomokan.jp/){:target="_blank" rel="noopener noreferrer"} Civic Theatre, 1-8 Shonandai, Fujisawa.

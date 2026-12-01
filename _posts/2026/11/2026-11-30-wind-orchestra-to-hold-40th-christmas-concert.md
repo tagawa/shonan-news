@@ -13,6 +13,7 @@ lede: The 40th Christmas Concert will be held on 20 December (Sun) at Isehara Ci
   Cultural Hall's Main Hall in Isehara.
 guid: guid:https://www.townnews.co.jp/0605/2026/11/30/864231.html
 place_photo: isehara-civic-cultural-hall.jpg
+venue_url: https://www.city.isehara.kanagawa.jp/bunkakaikan/
 ---
 
 The concert is hosted by Hiratsuka Wind Orchestra, led by Hirohisa Kato, and will take place at 348 Tanaka, Isehara City.

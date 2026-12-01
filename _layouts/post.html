@@ -18,8 +18,10 @@ layout: default
     {% comment %} A stock photo of the place, credited in its caption. See the frontend spec, "Place photo". {% endcomment %}
     {% assign place = site.data.official_sites | where_exp: "entry", "entry.photo.file == page.place_photo" | first %}
     {% if place %}
+    {% comment %} 720px for 1x and 2x screens and for older browsers, which ignore srcset; sizes follows the CSS: full column below 40rem, floated at half of it from 40rem. {% endcomment %}
+    {% assign medium = '/assets/images/medium/' | append: place.photo.file | relative_url | escape %}
     <figure class="place-photo">
-      <img src="{{ '/assets/images/' | append: place.photo.file | relative_url | escape }}" width="{{ place.photo.width }}" height="{{ place.photo.height }}" alt="">
+      <img src="{{ medium }}" srcset="{{ medium }} {% if place.photo.width < 720 %}{{ place.photo.width }}{% else %}720{% endif %}w, {{ '/assets/images/' | append: place.photo.file | relative_url | escape }} {{ place.photo.width }}w" sizes="(min-width: 40rem) 20rem, calc(100vw - 2rem)" width="{{ place.photo.width }}" height="{{ place.photo.height }}" alt="">
       <figcaption>{{ place.en[0] | escape }}. Photo: {% if place.photo.source_url %}<a href="{{ place.photo.source_url | escape }}" target="_blank" rel="noopener noreferrer">{{ place.photo.author | escape }}</a>{% else %}{{ place.photo.author | escape }}{% endif %}{% if place.photo.licence %}, <a href="{{ site.data.licences[place.photo.licence] | escape }}" target="_blank" rel="noopener noreferrer">{{ place.photo.licence | escape }}</a>{% endif %}.</figcaption>
     </figure>
     {% endif %}

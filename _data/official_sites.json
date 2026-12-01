@@ -667,6 +667,26 @@
     "en": ["Isix Flower Field", "Isix Banyu Flower Field"], 
     "url": "https://isix-ohanabatake.com/",
     "geo": "35.3361,139.3652"
+  },
+  {
+    "ja": ["湘南台文化センター"], 
+    "en": ["Shonandai Cultural Centre", "Shonandai Culture Centre", "Shonandai Cultural Center", "Shonandai Culture Center"], 
+    "url": "https://www.kodomokan.jp/",
+    "geo": "35.39789,139.46947",
+    "photo": {
+      "file": "shonandai-cultural-centre.jpg",
+      "width": 1280,
+      "height": 775,
+      "author": "Bigjap",
+      "licence": "CC BY 4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:01-SHONANDAI-Fujisawa-10336.jpg"
+    }
+  },
+  {
+    "ja": ["三島大神"], 
+    "en": ["Mishima Okami", "Mishima Okami Shrine"], 
+    "url": "https://www.kanagawa-jinja.or.jp/shrine/1206085-000/",
+    "geo": "35.3428435,139.3819998"
   }
 ]
 

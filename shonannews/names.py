@@ -84,6 +84,10 @@ CANONICAL = {
     # The song form 都々逸, published as "dohitsu" on 2026-12-01 and fixed by hand. Lower case, as a common
     # noun, so it acts only through MISREADINGS.
     "都々逸": "dodoitsu",
+    # Chigasaki shrine at Hagisono 1719, read みしまおおかみ on the Kanagawa shrine office's page
+    # (kanagawa-jinja.or.jp/shrine/1206085-000). Published as "Mishima Daijin" on 2026-12-01 and fixed
+    # by hand. More than one word, so it acts only through MISREADINGS.
+    "三島大神": "Mishima Okami",
 }
 
 # Wrong readings of a CANONICAL name that are too far from it to be near misses, or more than
@@ -120,6 +124,7 @@ MISREADINGS = {
     "上地克明": ("Uechi", "Kamichi"),
     "上地市長": ("Uechi", "Kamichi"),
     "都々逸": ("dohitsu",),
+    "三島大神": ("Mishima Daijin",),
 }
 
 # Places better known locally by their Japanese name: the first body mention of the English

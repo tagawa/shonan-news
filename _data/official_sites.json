@@ -701,6 +701,12 @@
       "licence": "CC BY-SA 4.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Isehara_civic_culture_hall.jpg"
     }
+  },
+  {
+    "ja": ["湘南台市民センター"], 
+    "en": ["Shonandai Civic Centre", "Shonandai Civic Center"], 
+    "url": "https://www.city.fujisawa.kanagawa.jp/sndai-c/",
+    "geo": "35.3979,139.4695"
   }
 ]
 

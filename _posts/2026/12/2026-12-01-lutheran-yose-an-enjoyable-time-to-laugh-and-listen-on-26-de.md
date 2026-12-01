@@ -14,5 +14,5 @@ lede: A year-end event featuring rakugo, music and hula will take place on 26 De
 guid: guid:tag:blogger.com,1999:blog-4455448106422886136.post-7538385712071362612
 ---
 
-The event will run from 1 p.m. to around 4:40 p.m. and feature rakugo by amateur performers, shamisen and shakuhachi music, dohitsu songs and hula. There will also be shamisen and shakuhachi try-out sessions by advance reservation; admission is 1,000 yen, with free entry for children in elementary school or younger when accompanied by an adult.
+The event will run from 1 p.m. to around 4:40 p.m. and feature rakugo by amateur performers, shamisen and shakuhachi music, dodoitsu songs and hula. There will also be shamisen and shakuhachi try-out sessions by advance reservation; admission is 1,000 yen, with free entry for children in elementary school or younger when accompanied by an adult.
 

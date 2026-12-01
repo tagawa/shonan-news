@@ -79,6 +79,11 @@ CANONICAL = {
     # is also an Okinawan surname read Uechi.
     "上地克明": "Kamiji",
     "上地市長": "Kamiji",
+    # Chigasaki's ひろば de ひる市 market, published as "Hiroba de Hirumichi" on 2026-12-01 and fixed by hand.
+    "ひる市": "Hiruichi",
+    # The song form 都々逸, published as "dohitsu" on 2026-12-01 and fixed by hand. Lower case, as a common
+    # noun, so it acts only through MISREADINGS.
+    "都々逸": "dodoitsu",
 }
 
 # Wrong readings of a CANONICAL name that are too far from it to be near misses, or more than
@@ -114,6 +119,7 @@ MISREADINGS = {
     # "Kamichi" is a ratio of 0.77 from "Kamiji", just short of a near miss.
     "上地克明": ("Uechi", "Kamichi"),
     "上地市長": ("Uechi", "Kamichi"),
+    "都々逸": ("dohitsu",),
 }
 
 # Places better known locally by their Japanese name: the first body mention of the English

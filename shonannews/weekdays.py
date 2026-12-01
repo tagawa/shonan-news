@@ -35,9 +35,15 @@ def source_weekdays(source, reference):
     return stated
 
 
+# The rest of a range whose end carries one parenthesis for both days: "and 6 December (Sat and Sun)".
+RANGE_END = re.compile(r"\s+(?:and|to)\s+\d{1,2}(?:\s+[A-Z][a-z]+)?\s*\(([^)]*)\)")
+
+
 def _has_weekday(text, start, end):
-    # A parenthesis after the date, or a weekday's name directly before it.
-    return bool(re.match(r"\s*\(", text[end:]) or WEEKDAY_BEFORE.search(text[:start]))
+    # A parenthesis after the date, a weekday's name directly before it, or a range end naming both.
+    range_end = RANGE_END.match(text, end)
+    shared = range_end and len(re.findall(rf"\b(?:{'|'.join(ENGLISH)})", range_end.group(1))) > 1
+    return bool(re.match(r"\s*\(", text[end:]) or WEEKDAY_BEFORE.search(text[:start]) or shared)
 
 
 def restore_weekdays(text, source, reference):

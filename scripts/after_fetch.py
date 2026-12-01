@@ -128,9 +128,19 @@ def post_url(path):
     return f"/{name[:4]}/{name[5:7]}/{name[8:10]}/{name[11:-3]}.html"
 
 
-def site_pages(paths):
-    months = sorted({Path(path).name[:7] for path in paths})
-    return [*FIXED_PAGES, *(f"/archive/{month}/" for month in months)]
+def archive_page(post):
+    # The archive groups by source_date, so a post fetched on the 1st can sit in last month's page.
+    return f"/archive/{post['source_date'][:7]}/"
+
+
+def site_pages(posts):
+    return [*FIXED_PAGES, *sorted({archive_page(post) for post in posts})]
+
+
+def listing_gaps(posts, listings):
+    pages = {post_url(post["path"]): archive_page(post) for post in posts}
+    return [(url, page) for url, page in missing_from_listings(list(pages), listings)
+            if page == "/sitemap.xml" or page == pages[url]]
 
 
 def bad_pages(pages, status):
@@ -311,16 +321,14 @@ def post_checks(items: list[dict], current_posts: dict) -> list[dict]:
     return checked
 
 
-def site_problems(paths: list[str], version: str) -> tuple[list, list, int]:
+def site_problems(posts: list[dict], version: str) -> tuple[list, list, int]:
     """(pages not serving, (url, listing) gaps, pages checked) for these posts, bypassing the cache."""
-    urls = [post_url(path) for path in paths]
-    pages = site_pages(paths)
+    urls = [post_url(post["path"]) for post in posts]
+    pages = site_pages(posts)
     bad = bad_pages([*pages, *urls], lambda page: _status(page, version))
     listings = {page: _get(f"{SITE}{page}?v={version}").decode("utf-8") for page in pages
                 if page == "/sitemap.xml" or page.startswith("/archive/2")}
-    missing = [(url, page) for url, page in missing_from_listings(urls, listings)
-               if page == "/sitemap.xml" or page[9:16] == url[1:8].replace("/", "-")]
-    return bad, missing, len(pages) + len(urls)
+    return bad, listing_gaps(posts, listings), len(pages) + len(urls)
 
 
 def needs_look(reason: str) -> bool:
@@ -373,7 +381,7 @@ def run_findings(fetch_run: dict, plant: bool, links: bool) -> tuple[str, bool]:
                 sections["place flags"] += check["flag_lines"]
             sections["duplicates"] += [f"{check['name']} / {other} (score {score})" for score, other in check["duplicates"]]
             sections["sweeps"] += [f"{check['name']}: {category}: {text}" for category, text in check["sweeps"]]
-        live = [item["current"]["path"] for item in items if item["current"]]
+        live = [item["current"] for item in items if item["current"]]
         if built and live:
             bad, missing, checked = site_problems(live, built)
             sections["pages"] = [f"{code} {page}" for page, code in bad]

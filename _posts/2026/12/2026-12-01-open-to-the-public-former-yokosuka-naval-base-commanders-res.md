@@ -10,7 +10,7 @@ source_name: 湘南・横須賀イベント＆ニュース
 event_date: '2026-12-05'
 town: Yokosuka
 thumb_url: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtO_Lal6ekSTKhx9DHy3yUemIvJe4gBB66mrW3dMqKAxzmtTSSh9wNg-57gnToHWJ1pcYlBZY-m9a4FAYls1PW4DOjgmCgkLaAm4CzZKShLlwILoekMJNkzTLL2pNgEmD2DKltuJMuBA7SjBev8-XP4CgxCzJLivQG1OyWJZRvhX55BSYmvg6_omWf3Kc/s72-c/web_info202612_11.jpg
-lede: The Tadodai Branch Office will open to the public on 5 (Sat) and 6 December
+lede: The Tadodai Branch Office will open to the public on 5 and 6 December
   (Sat and Sun) at the JMSDF Yokosuka District Headquarters in Yokosuka.
 guid: guid:tag:blogger.com,1999:blog-4455448106422886136.post-4314438042886854034
 ---

@@ -17,6 +17,7 @@ import os
 import re
 import sys
 import tarfile
+import time
 import unicodedata
 import urllib.error
 import urllib.request
@@ -153,9 +154,19 @@ def first_versions(commits_newest_first, guids, load):
     return versions
 
 
-def _get(url):
+def _get(url, deadline=300):
+    # urlopen's timeout limits each wait for data, not the download, so a connection that keeps
+    # trickling bytes never trips it (a backfill_sites preview hung 14 minutes, 2026-12-01). The
+    # live tarball takes seconds, so five minutes in all is a stall, not a slow day.
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    return urllib.request.urlopen(request, timeout=120).read()
+    stop = time.monotonic() + deadline
+    chunks = []
+    with urllib.request.urlopen(request, timeout=min(120, deadline)) as response:
+        while chunk := response.read1(1 << 16):
+            if time.monotonic() > stop:
+                raise TimeoutError(f"{url} still downloading after {deadline} s")
+            chunks.append(chunk)
+    return b"".join(chunks)
 
 
 def fetch_feeds(feeds, get=_get):

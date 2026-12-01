@@ -11,5 +11,5 @@ lede: Umikaze Terrace runs the shared bookshelf Kurukuru Library in its first-fl
 guid: guid:https://www.townnews.co.jp/0603/2026/08/21/849367.html
 ---
 
-Umikaze Terrace operates a shared bookshelf called Kurukuru Library in the building's first-floor community space. Anyone can freely borrow books, take them home permanently, or donate titles they have finished reading. The initiative aims to encourage reading and community sharing by allowing residents and visitors open access to the shelf.
+[Umikaze Terrace](https://umikaze-terrace.jp/){:target="_blank" rel="noopener noreferrer"} operates a shared bookshelf called Kurukuru Library in the building's first-floor community space. Anyone can freely borrow books, take them home permanently, or donate titles they have finished reading. The initiative aims to encourage reading and community sharing by allowing residents and visitors open access to the shelf.
 

@@ -13,3 +13,5 @@ guid: guid:https://www.townnews.co.jp/0603/2026/10/16/857415.html
 
 Participants can learn the basics of container gardening and design tips from gardening professional Yayoi Kaneda. The class will feature autumn and winter flowers.
 
+Official site: [Umikaze Terrace](https://umikaze-terrace.jp/){:target="_blank" rel="noopener noreferrer"}
+

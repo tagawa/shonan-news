@@ -13,3 +13,5 @@ guid: guid:https://www.townnews.co.jp/0603/2026/09/11/852360.html
 
 Participants will knead soba flour, roll and cut the noodles, and boil them to taste the distinct flavor. The instructor is active as an "Edo Sobalier" and will teach authentic techniques. The event is billed as an opportunity to enjoy the special aroma and taste of freshly made soba.
 
+Official site: [Umikaze Terrace](https://umikaze-terrace.jp/){:target="_blank" rel="noopener noreferrer"}
+

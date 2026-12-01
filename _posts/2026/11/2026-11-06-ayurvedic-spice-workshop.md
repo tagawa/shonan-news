@@ -14,3 +14,5 @@ guid: guid:https://www.townnews.co.jp/0603/2026/11/06/860601.html
 
 The workshop will be led by Mika Izawa, an Ayurvedic therapist who also teaches at a school.
 
+Official site: [Umikaze Terrace](https://umikaze-terrace.jp/){:target="_blank" rel="noopener noreferrer"}
+

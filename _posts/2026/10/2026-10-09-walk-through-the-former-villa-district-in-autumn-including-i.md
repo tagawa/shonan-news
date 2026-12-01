@@ -16,3 +16,5 @@ guid: guid:https://www.townnews.co.jp/0603/2026/10/09/856275.html
 
 About 110 years ago, Ito Rinosuke, the first mayor of Chigasaki Town, actively attracted villas to promote the town’s development. Nearly all the villas that once stood by the sea have now disappeared, and the event will include a walk through the former villa district, including Isamu Noguchi’s former home.
 
+Official site: [Umikaze Terrace](https://umikaze-terrace.jp/){:target="_blank" rel="noopener noreferrer"}
+

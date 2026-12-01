@@ -13,5 +13,5 @@ lede: A workshop to make shimenawa New Year decorations will be held on 19 Decem
 guid: guid:https://www.townnews.co.jp/0603/2026/11/13/861658.html
 ---
 
-The workshop will be held on 19 December (Sat) at Umikaze Terrace. Instructors include Harue Tsuchiya, who has taught shimenawa-making for many years at public halls and workshops for people with disabilities.
+The workshop will be held on 19 December (Sat) at [Umikaze Terrace](https://umikaze-terrace.jp/){:target="_blank" rel="noopener noreferrer"}. Instructors include Harue Tsuchiya, who has taught shimenawa-making for many years at public halls and workshops for people with disabilities.
 

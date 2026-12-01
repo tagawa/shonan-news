@@ -11,5 +11,5 @@ lede: '''Umi Kaze Terrace'' will hold a singalong salon of nostalgic Showa-era s
 guid: guid:https://www.townnews.co.jp/0603/2026/09/18/853259.html
 ---
 
-Umi Kaze Terrace will host the 10th edition of its 'singing salon' on 15 October. Guest 'Akika' will lead the program; she works as a voice coach, event instructor, and performs as a stage singer and pianist. The event invites participants to sing familiar Showa-era tunes together in a relaxed salon setting. Additional program details and participation information were provided by the venue.
+[Umi Kaze Terrace](https://umikaze-terrace.jp/){:target="_blank" rel="noopener noreferrer"} will host the 10th edition of its 'singing salon' on 15 October. Guest 'Akika' will lead the program; she works as a voice coach, event instructor, and performs as a stage singer and pianist. The event invites participants to sing familiar Showa-era tunes together in a relaxed salon setting. Additional program details and participation information were provided by the venue.
 

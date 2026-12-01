@@ -14,5 +14,5 @@ lede: A photo exhibition featuring 60 images is being held through 1 December (T
 guid: guid:https://www.townnews.co.jp/0603/2026/11/25/863575.html
 ---
 
-The 'My Chigasuki Photo Exhibition' brings together 60 photos of scenery, people and other subjects, under the theme 'What I love about Chigasaki.' It is being held through 1 December (Tue) at Chigasaki Park Experience Learning Centre and other venues, including Umikaze Terrace and roadside stations.
+The 'My Chigasuki Photo Exhibition' brings together 60 photos of scenery, people and other subjects, under the theme 'What I love about Chigasaki.' It is being held through 1 December (Tue) at Chigasaki Park Experience Learning Centre and other venues, including [Umikaze Terrace](https://umikaze-terrace.jp/){:target="_blank" rel="noopener noreferrer"} and roadside stations.
 

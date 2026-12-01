@@ -707,6 +707,12 @@
     "en": ["Shonandai Civic Centre", "Shonandai Civic Center"], 
     "url": "https://www.city.fujisawa.kanagawa.jp/sndai-c/",
     "geo": "35.3979,139.4695"
+  },
+  {
+    "ja": ["うみかぜテラス"], 
+    "en": ["Umikaze Terrace", "Umi Kaze Terrace"], 
+    "url": "https://umikaze-terrace.jp/",
+    "geo": "35.321323,139.405323"
   }
 ]
 

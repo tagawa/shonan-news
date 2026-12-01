@@ -13,5 +13,5 @@ lede: Shu-Band will perform a rock ’n’ roll concert on December 6 (Sun) at U
 guid: guid:https://www.townnews.co.jp/0603/2026/11/13/861660.html
 ---
 
-The concert will begin at 2 p.m. on December 6 (Sun) at the multipurpose hall of Umikaze Terrace. Admission is 1000 yen, and entry will be on a first-come, first-served basis.
+The concert will begin at 2 p.m. on December 6 (Sun) at the multipurpose hall of [Umikaze Terrace](https://umikaze-terrace.jp/){:target="_blank" rel="noopener noreferrer"}. Admission is 1000 yen, and entry will be on a first-come, first-served basis.
 

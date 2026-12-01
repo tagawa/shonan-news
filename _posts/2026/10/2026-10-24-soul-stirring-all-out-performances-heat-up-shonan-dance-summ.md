@@ -9,7 +9,8 @@ source_name: タウンニュース（藤沢）
 lede: '''Shonan Dance Summit Vol. 18'' was held on the 12th at Shonandai Culture Center''s
   Civic Theater Hall.'
 guid: guid:https://www.townnews.co.jp/0601/2026/10/24/859094.html
+place_photo: shonandai-cultural-centre.jpg
 ---
 
-Children and young people from elementary school age to 25 competed in dance technique and expressiveness at 'Shonan Dance Summit Vol. 18,' held on the 12th at Shonandai Culture Center's Civic Theater Hall.
+Children and young people from elementary school age to 25 competed in dance technique and expressiveness at 'Shonan Dance Summit Vol. 18,' held on the 12th at [Shonandai Culture Center](https://www.kodomokan.jp/){:target="_blank" rel="noopener noreferrer"}'s Civic Theater Hall.
 

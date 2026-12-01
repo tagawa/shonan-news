@@ -10,7 +10,10 @@ event_date: '2026-09-20'
 lede: The 12th performance of Fujisawa Citizens' Musical was held on 20 September
   at Shonandai Cultural Center Civic Theater in Fujisawa.
 guid: guid:https://www.townnews.co.jp/0601/2026/10/02/855433.html
+place_photo: shonandai-cultural-centre.jpg
 ---
 
 Fujisawa Citizens' Musical, based in Fujisawa, marked its 30th anniversary this year. Its 12th performance was held on 20 September, with shows in the morning and afternoon.
+
+Official site: [Shonandai Cultural Center](https://www.kodomokan.jp/){:target="_blank" rel="noopener noreferrer"}
 

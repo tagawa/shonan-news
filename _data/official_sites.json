@@ -687,6 +687,20 @@
     "en": ["Mishima Okami", "Mishima Okami Shrine"], 
     "url": "https://www.kanagawa-jinja.or.jp/shrine/1206085-000/",
     "geo": "35.3428435,139.3819998"
+  },
+  {
+    "ja": ["伊勢原市民文化会館"], 
+    "en": ["Isehara Civic Cultural Hall", "Isehara Civic Culture Hall"], 
+    "url": "https://www.city.isehara.kanagawa.jp/bunkakaikan/",
+    "geo": "35.403124,139.314531",
+    "photo": {
+      "file": "isehara-civic-cultural-hall.jpg",
+      "width": 1280,
+      "height": 853,
+      "author": "Suikotei",
+      "licence": "CC BY-SA 4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Isehara_civic_culture_hall.jpg"
+    }
   }
 ]
 

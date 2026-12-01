@@ -10,7 +10,10 @@ event_date: '2026-10-10'
 lede: The eighth ‘Shonandai Waku Waku Experience Plaza’ will be held on 10 October
   (Sat) and 11 October (Sun) at the Shonandai Cultural Center Children’s Museum.
 guid: guid:https://www.townnews.co.jp/0601/2026/10/08/856378.html
+place_photo: shonandai-cultural-centre.jpg
 ---
 
 The event will run from 10 a.m. to 3 p.m. on both days, with the final admission at 2:30 p.m.
+
+Official site: [Shonandai Cultural Center](https://www.kodomokan.jp/){:target="_blank" rel="noopener noreferrer"}
 

@@ -9,7 +9,8 @@ source_name: タウンニュース（藤沢）
 lede: The Fujisawa Private Kindergarten Association honored 32 long-serving employees
   at its 41st kindergarten convention on the 26th at Shonandai Cultural Center.
 guid: guid:https://www.townnews.co.jp/0601/2026/09/04/851472.html
+place_photo: shonandai-cultural-centre.jpg
 ---
 
-The nonprofit Fujisawa City Private Kindergarten Association, led by Chairman Kiyoshi Ikeda, held the 41st Fujisawa City Kindergarten Convention on the 26th at the Shonandai Cultural Center Civic Theater. Staff from member kindergartens and locally elected assembly members attended, and the association presented awards to 32 employees for long service. The event included speeches and activities highlighting early childhood education in the city.
+The nonprofit Fujisawa City Private Kindergarten Association, led by Chairman Kiyoshi Ikeda, held the 41st Fujisawa City Kindergarten Convention on the 26th at the [Shonandai Cultural Center](https://www.kodomokan.jp/){:target="_blank" rel="noopener noreferrer"} Civic Theater. Staff from member kindergartens and locally elected assembly members attended, and the association presented awards to 32 employees for long service. The event included speeches and activities highlighting early childhood education in the city.
 

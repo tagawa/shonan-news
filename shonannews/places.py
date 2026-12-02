@@ -69,8 +69,8 @@ def short_name(municipality):
 MUNICIPALITY_NAMES = {name for m in MUNICIPALITIES.values()
                       for name in (m, m.split("郡")[-1], short_name(m)) if len(name) >= MIN_KEY}
 # Compounds that contain a district but never mean it: 湘南藤沢 (Keio's SFC campus, a hospital)
-# is not 南藤沢, and the race 湘南国際マラソン is not Yokosuka's 湘南国際.
-CONSUMED = MUNICIPALITY_NAMES | {"湘南藤沢", "湘南国際マラソン"}
+# is not 南藤沢, and 湘南国際 alone names a race or a school, never Yokosuka's 湘南国際村.
+CONSUMED = MUNICIPALITY_NAMES | {"湘南藤沢", "湘南国際"}
 
 
 def find_keys(source, places):

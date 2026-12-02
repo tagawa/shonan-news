@@ -1,7 +1,7 @@
 {
   "https://kamakura.keizai.biz/rss.xml": {
-    "etag": "\"1ca1-661a46eeadbe9\"",
-    "modified": "Wed, 02 Dec 2026 10:52:03 GMT",
+    "etag": "\"1ca1-661a6f29c1367\"",
+    "modified": "Wed, 02 Dec 2026 13:52:03 GMT",
     "processed": [
       "link:http://kamakura.keizai.biz/headline/566/",
       "link:http://kamakura.keizai.biz/headline/567/",
@@ -19,8 +19,8 @@
     ]
   },
   "https://shonan.keizai.biz/rss.xml": {
-    "etag": "\"1bdb-661a4799d23ce\"",
-    "modified": "Wed, 02 Dec 2026 10:55:03 GMT",
+    "etag": "\"1bdb-661a6fd56d4c6\"",
+    "modified": "Wed, 02 Dec 2026 13:55:03 GMT",
     "processed": [
       "link:http://shonan.keizai.biz/headline/3552/",
       "link:http://shonan.keizai.biz/headline/3553/",
@@ -2721,8 +2721,8 @@
     ]
   },
   "https://yokosuka.keizai.biz/rss.xml": {
-    "etag": "\"1b03-661a4799fcf8a\"",
-    "modified": "Wed, 02 Dec 2026 10:55:03 GMT",
+    "etag": "\"1b03-661a6fd645751\"",
+    "modified": "Wed, 02 Dec 2026 13:55:03 GMT",
     "processed": [
       "link:http://yokosuka.keizai.biz/headline/1662/",
       "link:http://yokosuka.keizai.biz/headline/1663/",
@@ -2751,8 +2751,8 @@
     ]
   },
   "https://zushi-hayama.keizai.biz/rss.xml": {
-    "etag": "\"1c18-661a479a1a4b4\"",
-    "modified": "Wed, 02 Dec 2026 10:55:03 GMT",
+    "etag": "\"1c18-661a6fd62c9e6\"",
+    "modified": "Wed, 02 Dec 2026 13:55:03 GMT",
     "processed": [
       "link:http://zushi-hayama.keizai.biz/headline/1093/",
       "link:http://zushi-hayama.keizai.biz/headline/1094/",

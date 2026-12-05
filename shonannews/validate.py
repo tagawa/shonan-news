@@ -78,7 +78,7 @@ SENTENCE_BREAK = re.compile(r"(?<=[.!?])\s+(?=[A-Z])")
 _SOURCE = r"(?:title|headline|description|article|item|listing|announcement|source|text|notice|report|teaser|excerpt|feed)"
 _NARRATING_VERB = (r"(?:says|said|notes|states|mentions|names|identifies|cites|lists|describes|reports|quotes|begins|"
                    r"ends|adds|refers|indicates|gives|does|doesn't|cuts|attributes|introduces|includes|highlights|"
-                   r"suggests|focuses|calls|recalls)")
+                   r"suggests|focuses|calls|recalls|continues)")
 NARRATION = (
     # The source as the subject: "The title also notes", "the description names".
     re.compile(rf"\bthe {_SOURCE}(?: also| itself)? {_NARRATING_VERB}\b", re.I),

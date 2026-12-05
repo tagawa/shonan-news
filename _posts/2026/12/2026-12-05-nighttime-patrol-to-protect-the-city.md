@@ -13,5 +13,5 @@ lede: A downtown environmental cleanup patrol took place on the 2nd around the s
 guid: guid:https://www.townnews.co.jp/0601/2026/12/05/865252.html
 ---
 
-The patrol was conducted by the 'Crime-Free Safe and Secure Community Development Measures Conference,' chaired by Fujisawa Mayor Tsuneo Suzuki. It was scheduled to take place over three days, and the description continues with a reference to the Kanagawa Prefectural Police.
+The patrol was conducted by the 'Crime-Free Safe and Secure Community Development Measures Conference,' chaired by Fujisawa Mayor Tsuneo Suzuki. It was scheduled to take place over three days.
 

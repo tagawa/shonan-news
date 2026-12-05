@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 'Considering the Future of the Kaname River: Satokawa Forum on 21 December'
+title: 'Considering the Future of the Kaname River: Satokawa Forum on 20 December'
 date: 2026-12-05 06:14:18 +0900
 source_date: '2026-12-04 00:00:00 +0900'
 source_url: https://www.townnews.co.jp/0605/2026/12/04/864703.html

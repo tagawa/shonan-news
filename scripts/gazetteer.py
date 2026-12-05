@@ -291,5 +291,22 @@ def flag_snapshot():
           f"{sum(len(u) for *_, u in results)} unlinked")
 
 
+def post_report(posts, fragments):
+    # A fragment matching nothing is said, so a mistyped slug is not read as "no such post".
+    lines = []
+    for post in sorted(posts.values(), key=lambda p: p["path"]):
+        if any(fragment in post["path"] for fragment in fragments):
+            lines += [f"===== {post['path']}", post["raw"].rstrip("\n")]
+    lines += [f"no live post matches {fragment}" for fragment in fragments
+              if not any(fragment in post["path"] for post in posts.values())]
+    return "\n".join(lines)
+
+
+def show_posts():
+    if len(sys.argv) < 3:
+        sys.exit("post needs part of a post's file name, such as aqua-dolphin")
+    print(post_report(posts_in_tarball(_get(f"https://codeload.github.com/{REPO}/tar.gz/refs/heads/main")), sys.argv[2:]))
+
+
 if __name__ == "__main__":
-    {"build": build, "snapshot": snapshot, "flag": flag_snapshot}[sys.argv[1]]()
+    {"build": build, "snapshot": snapshot, "flag": flag_snapshot, "post": show_posts}[sys.argv[1]]()

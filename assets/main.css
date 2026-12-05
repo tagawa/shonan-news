@@ -282,34 +282,9 @@ button:focus {
   margin-bottom: var(--space-1);
 }
 
-/* The saved area's link: hidden here, since [hidden] loses to .main-nav li's display, and revealed
-   by the head include's rules. Its own row below 53rem, icon beside the label: as a fifth item in
-   the row it broke at 320px and ran off the edge at 800px. From 53rem it ends the first row. See the frontend spec, "Areas", "Saved area". */
-.main-nav .nav-saved-area {
-  display: none;
-  flex: 1 1 100%;
-}
-
-.main-nav .nav-saved-area a {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.main-nav .nav-saved-area svg {
-  margin-left: 0;
-  margin-right: var(--space-2);
-  margin-bottom: 0;
-}
-
 /* 33rem (528px): the smallest whole rem at which all four items sit on one row in this layout
    (every li has the same top). Measured, not convention; see the frontend spec, "Header and navigation". */
 @media (min-width: 33rem) {
-  .main-nav .nav-saved-area a {
-    flex: none;
-    justify-content: flex-start;
-  }
-
   .main-nav li {
     flex: none;
   }
@@ -438,13 +413,6 @@ button:focus {
 
   .page-body > .whats-on-panel:first-child .event-month {
     display: block;
-  }
-
-  /* The saved area joins the first menu row, at its right end: five items need 731px with the longest
-     name, and the frame gives 816px here. */
-  .main-nav .nav-saved-area {
-    flex: none;
-    margin-left: auto;
   }
 }
 
@@ -738,9 +706,9 @@ button:focus {
   border-color: var(--ink);
 }
 
-/* "Make this my area": the area pills' look. Hidden here, as [hidden] alone loses to the display the
-   head include's rules give it once storage works. See the frontend spec, "Areas", "Saved area". */
-.area-save {
+/* "Make this my area" and "Your area": the area pills' look. Hidden here, as [hidden] alone loses to
+   the display the head include's rules give them once storage works. See the frontend spec, "Areas", "Saved area". */
+.area-save, .area-clear {
   display: none;
   margin-bottom: var(--space-3);
   padding-top: var(--space-2);
@@ -762,6 +730,13 @@ button:focus {
 
 .area-save:hover {
   border-color: var(--ink);
+}
+
+/* Filled like the saved area's pill, so the shape says it is saved as well as the words. */
+.area-clear {
+  background-color: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg);
 }
 
 /* The home page's quiet-day line and saved-area block, revealed by the head include's rules. */

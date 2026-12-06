@@ -1,0 +1,4 @@
+---
+layout: default
+---
+{% comment %}One area's What's on page or date page: the all-areas page's templates, built with the area's events only. The default layout leaves the panel off, as on the all-areas pages. See the frontend spec, "Areas", "Area What's on pages".{% endcomment %}{% if page.window and page.window != "" %}{% include whats-on-window.html window=page.window area=page.area %}{% else %}{% include whats-on-page.html area=page.area %}{% endif %}

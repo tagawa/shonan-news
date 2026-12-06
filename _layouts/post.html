@@ -53,7 +53,7 @@ layout: default
   <section class="area-more" aria-labelledby="area-more-heading">
     <h2 id="area-more-heading">More from {{ own_area.name | escape }}</h2>
     <ul>{{ more_list | strip }}</ul>
-    <p><a href="{{ '/areas/' | append: own_area.slug | append: '/' | relative_url }}#area-news">All {{ own_area.name | escape }} news</a></p>
+    <p><a href="{{ '/areas/' | append: own_area.slug | append: '/' | relative_url }}">All {{ own_area.name | escape }} news</a></p>
   </section>
   {% endif %}{% endif %}
 </article>

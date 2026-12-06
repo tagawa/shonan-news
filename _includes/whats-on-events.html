@@ -3,7 +3,8 @@ The calendar's admission rule, kept here and nowhere else. A post is an upcoming
 event_date is strictly after the day it was published, so reports written after the fact stay off,
 and on or after the build's day. Both days are in Asia/Tokyo: the published day goes through an epoch
 first, because `date` on a string keeps that string's own offset, so "+0000" would give the UTC day.
-`| date` also normalises an event_date YAML parsed as a Date. See the frontend spec, "What's on".
+`| date` also normalises an event_date YAML parsed as a Date. With include.town_filter (an area's
+towns), only events whose town is in it. See the frontend spec, "What's on".
 Sets whats_on_events (unsorted: sorting on event_date raises when YAML gave one post a Date and
 another a string, so callers group on the normalised day and sort the group names) and whats_on_today.
-{% endcomment %}{% assign whats_on_today = site.time | date: "%Y-%m-%d" %}{% assign whats_on_events = "" | split: "" %}{% for post in site.posts %}{% if post.event_date %}{% assign event_day = post.event_date | date: "%Y-%m-%d" %}{% assign published_day = post.source_date | default: post.date | date: "%s" | date: "%Y-%m-%d" %}{% if event_day > published_day and event_day >= whats_on_today %}{% assign whats_on_events = whats_on_events | push: post %}{% endif %}{% endif %}{% endfor %}
+{% endcomment %}{% assign whats_on_today = site.time | date: "%Y-%m-%d" %}{% assign whats_on_events = "" | split: "" %}{% for post in site.posts %}{% if post.event_date %}{% assign event_day = post.event_date | date: "%Y-%m-%d" %}{% assign published_day = post.source_date | default: post.date | date: "%s" | date: "%Y-%m-%d" %}{% if event_day > published_day and event_day >= whats_on_today %}{% if include.town_filter %}{% if post.town and include.town_filter contains post.town %}{% assign whats_on_events = whats_on_events | push: post %}{% endif %}{% else %}{% assign whats_on_events = whats_on_events | push: post %}{% endif %}{% endif %}{% endif %}{% endfor %}

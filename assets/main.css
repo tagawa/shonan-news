@@ -682,8 +682,7 @@ button:focus {
 }
 
 .whats-on-filters a,
-.area-links a,
-.area-links .area-pick {
+.area-links a {
   display: block;
   padding-top: var(--space-2);
   padding-right: var(--space-2);
@@ -701,90 +700,19 @@ button:focus {
 }
 
 .whats-on-filters a:hover,
-.area-links a:hover,
-.area-links .area-pick:hover {
+.area-links a:hover {
   border-color: var(--ink);
-}
-
-/* "Make this my area" and "Your area": the area pills' look. Hidden here, as [hidden] alone loses to
-   the display the head include's rules give them once storage works. See the frontend spec, "Areas", "Saved area". */
-.area-save, .area-clear {
-  display: none;
-  margin-bottom: var(--space-3);
-  padding-top: var(--space-2);
-  padding-right: var(--space-3);
-  padding-bottom: var(--space-2);
-  padding-left: var(--space-3);
-  font-family: inherit;
-  font-size: inherit;
-  font-weight: 600;
-  line-height: 1.5;
-  border-width: 2px;
-  border-style: solid;
-  border-color: var(--rule);
-  border-radius: 999px;
-  background-color: var(--bg);
-  color: var(--ink);
-  cursor: pointer;
-}
-
-.area-save:hover {
-  border-color: var(--ink);
-}
-
-/* Filled like the saved area's pill, so the shape says it is saved as well as the words. */
-.area-clear {
-  background-color: var(--ink);
-  border-color: var(--ink);
-  color: var(--bg);
-}
-
-/* The home page's quiet-day line and saved-area block, revealed by the head include's rules. */
-.area-bar {
-  display: none;
-  margin-bottom: var(--space-4);
-}
-
-.area-bar p {
-  margin-top: 0;
-  margin-bottom: 0;
-}
-
-.area-first {
-  display: none;
-}
-
-/* "Elsewhere in Shonan" closes the saved area's block, so it takes the section heading's type. */
-.elsewhere-label {
-  font-size: 1.5rem;
-  font-weight: 700;
-  color: var(--ink);
-  margin-top: 0;
-  margin-bottom: var(--space-3);
-}
-
-/* The What's on panel's per-area variants, revealed by the head include's rules. */
-.panel-area,
-.panel-area-none {
-  display: none;
-}
-
-/* The What's on pages' per-area calendar links, plain dates and empty lines, revealed by the head
-   include's rules for the saved area. See the frontend spec, "Areas", "What's on pages". */
-.calendar td a[data-area],
-.calendar-plain,
-.whats-on-area-none {
-  display: none;
 }
 
 /* Filled, not only recoloured: the fill is the shape change that marks it. */
-.whats-on-filters a[aria-current] {
+.whats-on-filters a[aria-current],
+.area-links a[aria-current] {
   background-color: var(--ink);
   border-color: var(--ink);
   color: var(--bg);
 }
 
-/* The six area links on the home page, pills like the filters above. Left margins and a matching
+/* All areas and the six areas, pills like the filters above. Left margins and a matching
    negative one on the list, never gap: an area alone on a wrapped row keeps its full width. */
 .area-links ul {
   display: flex;
@@ -799,20 +727,6 @@ button:focus {
 .area-links li {
   margin-left: var(--space-2);
   margin-bottom: var(--space-2);
-}
-
-/* The toggles that replace the links where storage works, and All areas: hidden here, revealed by
-   the head include's rules. A button takes the browser's font unless told otherwise. */
-.area-links .area-pick {
-  display: none;
-  margin: 0;
-  font-family: inherit;
-  font-size: inherit;
-  cursor: pointer;
-}
-
-.area-links .area-all {
-  display: none;
 }
 
 .whats-on-panel-more {
@@ -839,7 +753,7 @@ button:focus {
   color: var(--ink);
 }
 
-/* "Latest news" on the home page, the size of the What's on panel's heading. */
+/* "Latest news" on the home page and "Name news" on an area page, the size of the What's on panel's heading. */
 .section-head {
   font-size: 1.5rem;
   margin-top: 0;

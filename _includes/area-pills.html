@@ -1,10 +1,11 @@
 {% comment %}
-The area pills, on the home page and the What's on pages; include.label names the nav. Each pill is a
-link to its area page and a hidden toggle; where storage works the head include's rules swap in the
-toggles and All areas. See the frontend spec, "Areas", "Saved area", "Area pills".
-{% endcomment %}<nav class="area-links" aria-label="{{ include.label }}">
+The area pills: All areas, then the six areas, as plain links. include.label names the nav;
+include.current is the current area's slug, or empty for all areas; include.section is "whats-on" on
+the event pages, where the pills keep include.window (a date page's slug) and switch the area. The
+current pill has aria-current="page". See the frontend spec, "Areas", "Area pills".
+{% endcomment %}{% assign pill_current = include.current | default: "" %}{% assign pill_tail = "" %}{% if include.section == "whats-on" %}{% assign pill_tail = "whats-on/" %}{% if include.window and include.window != "" %}{% assign pill_tail = pill_tail | append: include.window | append: "/" %}{% endif %}{% endif %}<nav class="area-links" aria-label="{{ include.label }}">
   <ul>
-    <li class="area-all" hidden><button type="button" class="area-pick" data-area="" aria-pressed="true">All areas</button></li>
-    {% for area in site.data.areas %}<li><a href="{{ '/areas/' | append: area.slug | append: '/' | relative_url }}" data-area="{{ area.slug }}">{{ area.name | escape }}</a><button type="button" class="area-pick" data-area="{{ area.slug }}" aria-pressed="false" hidden>{{ area.name | escape }}</button></li>{% endfor %}
+    <li><a href="{{ '/' | append: pill_tail | relative_url }}"{% if pill_current == "" %} aria-current="page"{% endif %}>All areas</a></li>
+    {% for area in site.data.areas %}<li><a href="{{ '/areas/' | append: area.slug | append: '/' | append: pill_tail | relative_url }}"{% if pill_current == area.slug %} aria-current="page"{% endif %}>{{ area.name | escape }}</a></li>{% endfor %}
   </ul>
 </nav>

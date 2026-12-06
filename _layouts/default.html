@@ -27,7 +27,6 @@
   <meta name="twitter:card" content="summary">
   {% endif %}
   {% include structured-data.html %}
-  {% include saved-area-head.html %}
   <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="32x32">
   <link rel="icon" href="{{ '/assets/site-icon.svg' | relative_url }}" type="image/svg+xml">
@@ -52,14 +51,16 @@
     </div>
   </header>
   {% include breadcrumbs.html %}
-  {% comment %}The panel comes first on the home page, so phones see it on top, and after the main content elsewhere. On wide screens CSS puts it on the right either way. Cached: it loops over every post. See the frontend spec, "Page columns".{% endcomment %}
-  {% assign show_panel = true %}{% if page.whats_on_panel == false %}{% assign show_panel = false %}{% endif %}
+  {% comment %}The panel comes first on the home and area news pages, so phones see it on top, and after the main content elsewhere. On wide screens CSS puts it on the right either way. Cached: it loops over every post, so it renders once per area and once without. See the frontend spec, "Page columns".{% endcomment %}
+  {% assign show_panel = true %}{% if page.whats_on_panel == false or page.layout == "area-whats-on" %}{% assign show_panel = false %}{% endif %}
+  {% assign panel_first = false %}{% if page.url == "/" or page.layout == "area" %}{% assign panel_first = true %}{% endif %}
+  {% assign panel_area = nil %}{% if page.layout == "area" %}{% assign panel_area = page.area %}{% endif %}
   <div class="page-body">
-    {% if show_panel and page.url == "/" %}{% include_cached whats-on-panel.html %}{% endif %}
+    {% if show_panel and panel_first %}{% include_cached whats-on-panel.html area=panel_area %}{% endif %}
     {% comment %}The event pages widen <main> so their On now box can sit in the right column; see the frontend spec, "Page columns".{% endcomment %}<main id="main" class="site-main{% unless show_panel %} site-main-wide{% endunless %}">
       {{ content }}
     </main>
-    {% if show_panel and page.url != "/" %}{% include_cached whats-on-panel.html %}{% endif %}
+    {% if show_panel and panel_first == false %}{% include_cached whats-on-panel.html area=panel_area %}{% endif %}
   </div>
   <footer class="site-footer">
     <div class="site-footer-inner">

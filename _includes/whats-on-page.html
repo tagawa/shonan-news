@@ -1,0 +1,27 @@
+{% comment %}
+The What's on page: the calendar, its event days and On now. include.area, an area's slug, builds it
+with that area's events only, for /areas/<slug>/whats-on/; a single-town area leaves the town off
+its rows, since the heading already names it. See the frontend spec, "What's on" and "Areas", "Area
+What's on pages".
+{% endcomment %}{% assign page_area = nil %}{% assign page_single_town = false %}{% if include.area %}{% assign page_area = site.data.areas | where: "slug", include.area | first %}{% if page_area.towns.size == 1 and page_area.towns.first == page_area.name %}{% assign page_single_town = true %}{% endif %}{% endif %}{% include whats-on-events.html town_filter=page_area.towns %}{% include on-now-posts.html day=whats_on_today town_filter=page_area.towns %}{% assign whats_on_listed = whats_on_events | concat: on_now_posts %}
+<h1>What's on{% if page_area %} in {{ page_area.name | escape }}{% endif %}</h1>
+{% include on-now.html level="h2" side=true hide_town=page_single_town %}
+<p>Details can change so please check the original post before you go.</p>
+{% include whats-on-filters.html area=include.area %}
+{% include area-pills.html label="Events by area" section="whats-on" current=include.area %}
+{% comment %}On now follows the months, so phones reach the dated events first; this link reaches it in one tap. See the frontend spec, "What's on", "On now jump link".{% endcomment %}{% if on_now_posts.size > 0 %}<p class="on-now-jump"><a href="#on-now">On now</a></p>{% endif %}
+{% assign this_month = whats_on_today | slice: 0, 7 %}
+{% assign event_months = whats_on_events | group_by_exp: "post", "post.event_date | date: '%Y-%m'" | sort: "name" %}
+{% assign last_month = this_month %}
+{% if event_months.size > 0 %}{% assign last_month = event_months.last.name %}{% endif %}
+{% assign month_start = this_month | append: "-01" | date: "%s" | plus: 0 %}
+{% comment %}Three years is a bound, not a limit anyone should meet; the loop stops at the last event month. Each step adds 32 days and snaps back to the 1st.{% endcomment %}
+{% for step in (0..36) %}
+  {% assign month = month_start | date: "%Y-%m" %}
+  {% if month > last_month %}{% break %}{% endif %}
+  {% assign month_group = event_months | where: "name", month | first %}
+  {% if month == this_month or month_group %}{% include calendar-month.html month_start=month_start events=month_group.items hide_town=page_single_town %}{% endif %}
+  {% assign month_start = month_start | plus: 2764800 | date: "%Y-%m" | append: "-01" | date: "%s" | plus: 0 %}
+{% endfor %}
+{% include on-now.html level="h2" anchor=true hide_town=page_single_town %}
+{% if whats_on_listed.size == 0 %}<p>No upcoming events{% if page_area %} in {{ page_area.name | escape }}{% endif %}.</p>{% endif %}

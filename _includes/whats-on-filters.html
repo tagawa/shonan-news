@@ -1,6 +1,6 @@
-{% comment %}The three date filters, as plain links to pages the daily build writes. include.current is the slug of the page showing them, or empty on the index panel. See the frontend spec, "Today, Weekend and Next 7 days".{% endcomment %}
+{% comment %}The three date filters, as plain links to pages the daily build writes. include.current is the slug of the page showing them, or empty on the index panel; include.area, an area's slug, keeps them within that area's pages. See the frontend spec, "Today, Weekend and Next 7 days".{% endcomment %}{% assign filter_base = "/whats-on/" %}{% if include.area %}{% assign filter_base = "/areas/" | append: include.area | append: "/whats-on/" %}{% endif %}
 <ul class="whats-on-filters">
-  <li><a href="{{ '/whats-on/today/' | relative_url }}"{% if include.current == "today" %} aria-current="page"{% endif %}>Today</a></li>
-  <li><a href="{{ '/whats-on/weekend/' | relative_url }}"{% if include.current == "weekend" %} aria-current="page"{% endif %}>Weekend</a></li>
-  <li><a href="{{ '/whats-on/next-7-days/' | relative_url }}"{% if include.current == "next-7-days" %} aria-current="page"{% endif %}>7 days</a></li>
+  <li><a href="{{ filter_base | append: 'today/' | relative_url }}"{% if include.current == "today" %} aria-current="page"{% endif %}>Today</a></li>
+  <li><a href="{{ filter_base | append: 'weekend/' | relative_url }}"{% if include.current == "weekend" %} aria-current="page"{% endif %}>Weekend</a></li>
+  <li><a href="{{ filter_base | append: 'next-7-days/' | relative_url }}"{% if include.current == "next-7-days" %} aria-current="page"{% endif %}>7 days</a></li>
 </ul>

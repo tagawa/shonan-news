@@ -7,8 +7,7 @@ source_date: '2026-12-04 00:00:00 +0900'
 source_url: https://www.townnews.co.jp/0602/2026/12/04/864922.html
 source_title: 湘南鎌倉総合病院　妊産婦向け無料オンデマンドバス 市内全域に拡大　鎌倉市がシステム改修費などを助成
 source_name: タウンニュース（鎌倉）
-event_date: '2026-12-21'
-town: Kamakura
+dropped_event_date: '2026-12-21'
 place_photo: shonan-kamakura-general-hospital.jpg
 lede: From 21 December (Mon), Shonan Kamakura General Hospital's free on-demand bus
   service for obstetrics patients will expand to all of Kamakura City.

@@ -13,6 +13,7 @@ import os
 import re
 import tarfile
 import time
+import unicodedata
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -45,7 +46,12 @@ DOUBLED_WEEKDAY = re.compile(rf"\b(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day\b\W
                              rf"|\(({WEEKDAY})[^)]*\)\s*\(\1[^)]*\)")
 # One text each sweep must fire on, checked before any post is read: a sweep that cannot fire
 # would report every post clean.
-PLANTED = {"dash": "a \u2014 b", "japanese": "at 鎌倉芸術館", "macron": "Kamakura K\u014den", "doubled weekday": "Saturday (Sat)"}
+PLANTED = {"dash": "a \u2014 b", "japanese": "at 鎌倉芸術館", "macron": "Kamakura K\u014den", "doubled weekday": "Saturday (Sat)",
+           "title date": ("Held on 15 December.", "Fair on 15 June")}
+MONTH = (r"(?:January|February|March|April|May|June|July|August|September|October|November|December"
+         r"|(?:Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)\.?)")
+# A day and month in either order: "15 June", "June 15", "Dec. 20".
+DAY_MONTH = re.compile(rf"\b(\d{{1,2}})(?:st|nd|rd|th)?\s+({MONTH})(?![a-z])|\b({MONTH})\s+(\d{{1,2}})(?!\d)")
 # By email: the owner's uploads and hand edits outnumber pipeline commits, so on 2026-10-17
 # the 50 latest commits held only one, and filtering by the login returns nothing.
 CHECK_RUN_NAME = "Check of fetch run {}"
@@ -54,9 +60,12 @@ PLANTED_FINDING = "PLANTED: proving run, not a real finding"
 # sites may block overseas cloud servers, which would have made every Saturday a false alarm.
 SCHEDULED_LINK_CHECK = True
 # Every heading of the findings report, in order. Only "links unsure" never counts as a finding.
-SECTIONS = ("planted", "site build", "unposted", "unavailable feeds", "sweeps", "place flags", "duplicates", "pages",
-            "listings", "feed names", "links gone", "links unsure")
+SECTIONS = ("planted", "site build", "unposted", "unavailable feeds", "sweeps", "place flags", "readings", "duplicates",
+            "pages", "listings", "feed names", "links gone", "links unsure")
 NOT_FINDINGS = {"links unsure"}
+# Reading-only FLAGs: none of 13 in the two-week review was real (owner, 2026-12-07), so they email only
+# with the weekly read. See the backend spec, "After-fetch check".
+WEEKLY_ONLY = {"readings"}
 BOT_COMMITS = f"{API}/commits?author=github-actions%5Bbot%5D%40users.noreply.github.com&per_page=30"
 
 
@@ -157,9 +166,22 @@ def _macrons(text):
             if word.translate(LONG_VOWEL).isascii() and not any(word in name for name in CANONICAL.values())]
 
 
-def sweep(text):
-    text = unlink(text)
-    found = [("dash", match.group()) for match in DASH.finditer(text)]
+def title_dates_missing(title: str, text: str) -> list[str]:
+    # The month or the day number never given in the lede and body, so a range ("15 (Tue) to
+    # 25 December") still covers its first day. Caught a source typo copied into a title, 2026-12-07.
+    text = unicodedata.normalize("NFKC", text)
+    months = {month[:3].lower() for month in re.findall(MONTH, text)}
+    days = {int(day) for day in re.findall(r"(?<![\d.])\d{1,2}(?!\d)", text)}
+    return [match.group() for match in DAY_MONTH.finditer(unicodedata.normalize("NFKC", title))
+            if (match.group(2) or match.group(3))[:3].lower() not in months
+            or int(match.group(1) or match.group(4)) not in days]
+
+
+def sweep(text, title=""):
+    text, title = unlink(text), unlink(title)
+    found = [("title date", date) for date in title_dates_missing(title, text)]
+    text = f"{title} {text}" if title else text
+    found += [("dash", match.group()) for match in DASH.finditer(text)]
     found += [("japanese", run) for run in japanese_runs(text)]
     found += [("macron", word) for word in _macrons(text)]
     found += [("doubled weekday", match.group()) for match in DOUBLED_WEEKDAY.finditer(text)]
@@ -167,8 +189,9 @@ def sweep(text):
 
 
 def prove_sweeps():
-    for category, text in PLANTED.items():
-        assert category in [found for found, _ in sweep(text)], f"the {category} sweep did not fire on its planted text"
+    for category, planted in PLANTED.items():
+        text, title = planted if isinstance(planted, tuple) else (planted, "")
+        assert category in [found for found, _ in sweep(text, title)], f"the {category} sweep did not fire on its planted text"
 
 
 def _shortlist_post(post):
@@ -317,7 +340,7 @@ def post_checks(items: list[dict], current_posts: dict) -> list[dict]:
         checked.append({"item": item, "name": name, "flag_lines": lines,
                         "flagged": len(lines) > 1 or bool(lines and lines[0].startswith("FLAG")),
                         "duplicates": possible_duplicates(post, current_posts) if item["current"] else [],
-                        "sweeps": sweep(" ".join([post["title"], post["lede"], post["body"]]))})
+                        "sweeps": sweep(" ".join([post["lede"], post["body"]]), post["title"])})
     return checked
 
 
@@ -340,13 +363,14 @@ def gone_links(result: dict[str, list[str]]) -> list[str]:
     return result["dead"]
 
 
-def findings_report(sections: dict[str, list[str]], header: str) -> tuple[str, bool]:
+def findings_report(sections: dict[str, list[str]], header: str, weekly: bool = False) -> tuple[str, bool]:
     # The header says what was checked: a report of nothing but "none" must not look like one that checked nothing.
     lines = [header]
     for key in SECTIONS:
         lines.append(f"## {key}")
         lines += [f"  {line}" for line in sections[key]] or ["  none"]
-    found = any(sections[key] for key in SECTIONS if key not in NOT_FINDINGS)
+    skipped = NOT_FINDINGS if weekly else NOT_FINDINGS | WEEKLY_ONLY
+    found = any(sections[key] for key in SECTIONS if key not in skipped)
     return "\n".join(lines) + "\n", found
 
 
@@ -377,8 +401,10 @@ def run_findings(fetch_run: dict, plant: bool, links: bool) -> tuple[str, bool]:
         sections["unposted"] = [f"{reason} | {feed_names.get(feed, feed)} | {key} | {title}"
                                 for reason, feed, key, title in sorted(unposted) if needs_look(reason)]
         for check in post_checks(items, current_posts):
-            if check["flagged"]:
+            if any("LINK MISS" in line or "NO LINK" in line for line in check["flag_lines"]):
                 sections["place flags"] += check["flag_lines"]
+            elif check["flagged"]:
+                sections["readings"] += check["flag_lines"]
             sections["duplicates"] += [f"{check['name']} / {other} (score {score})" for score, other in check["duplicates"]]
             sections["sweeps"] += [f"{check['name']}: {category}: {text}" for category, text in check["sweeps"]]
         live = [item["current"] for item in items if item["current"]]
@@ -390,12 +416,13 @@ def run_findings(fetch_run: dict, plant: bool, links: bool) -> tuple[str, bool]:
                   f"{guids} guid(s), {checked} page(s) checked")
     sections["feed names"] = [f"{name}: {count}" for name, count in
                               unmatched_source_names(current_posts, set(feed_names.values())).most_common()]
-    if links or (SCHEDULED_LINK_CHECK and weekly_read_due(fetch_run, posts)):
+    weekly = weekly_read_due(fetch_run, posts)
+    if links or (SCHEDULED_LINK_CHECK and weekly):
         urls = check_links.collect_urls(load_sites())
         result = check_links.check(urls)
         sections["links gone"] = [f"{url} ({', '.join(urls[url])})" for url in gone_links(result)]
         sections["links unsure"] = [f"{url} ({', '.join(urls[url])})" for url in result["unsure"]]
-    return findings_report(sections, header)
+    return findings_report(sections, header, weekly)
 
 
 def weekly_read_due(fetch_run: dict, posts: int) -> bool:

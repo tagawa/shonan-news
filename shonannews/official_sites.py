@@ -29,7 +29,9 @@ def load_sites(path=SITES_PATH):
 def spelling_pattern(site):
     # Longest first, so "Zushi Bunka Plaza Hall" is not cut short by a shorter spelling sharing its start.
     names = sorted(site["en"], key=len, reverse=True)
-    return re.compile(r"(?<![\w-])(?:" + "|".join(map(re.escape, names)) + r")(?![\w-])", re.IGNORECASE)
+    # Posts use straight and curly apostrophes alike, so either matches either.
+    escaped = [re.sub("['\u2019]", "['\u2019]", re.escape(name)) for name in names]
+    return re.compile(r"(?<![\w-])(?:" + "|".join(escaped) + r")(?![\w-])", re.IGNORECASE)
 
 
 def _named_in(source, site):

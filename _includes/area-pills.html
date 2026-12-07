@@ -2,10 +2,11 @@
 The area pills: All areas, then the six areas, as plain links. include.label names the nav;
 include.current is the current area's slug, or empty for all areas; include.section is "whats-on" on
 the event pages, where the pills keep include.window (a date page's slug) and switch the area. The
-current pill has aria-current="page". See the frontend spec, "Areas", "Area pills".
+current pill has aria-current="page", and a current area links where All areas does, so a second tap
+clears it. See the frontend spec, "Areas", "Area pills".
 {% endcomment %}{% assign pill_current = include.current | default: "" %}{% assign pill_tail = "" %}{% if include.section == "whats-on" %}{% assign pill_tail = "whats-on/" %}{% if include.window and include.window != "" %}{% assign pill_tail = pill_tail | append: include.window | append: "/" %}{% endif %}{% endif %}<nav class="area-links" aria-label="{{ include.label }}">
   <ul>
-    <li><a href="{{ '/' | append: pill_tail | relative_url }}"{% if pill_current == "" %} aria-current="page"{% endif %}>All areas</a></li>
-    {% for area in site.data.areas %}<li><a href="{{ '/areas/' | append: area.slug | append: '/' | append: pill_tail | relative_url }}"{% if pill_current == area.slug %} aria-current="page"{% endif %}>{{ area.name | escape }}</a></li>{% endfor %}
+    {% assign pill_all = '/' | append: pill_tail | relative_url %}<li><a href="{{ pill_all }}"{% if pill_current == "" %} aria-current="page"{% endif %}>All areas</a></li>
+    {% for area in site.data.areas %}{% if pill_current == area.slug %}<li><a href="{{ pill_all }}" aria-current="page">{{ area.name | escape }}<span class="visually-hidden">, show all areas</span></a></li>{% else %}<li><a href="{{ '/areas/' | append: area.slug | append: '/' | append: pill_tail | relative_url }}">{{ area.name | escape }}</a></li>{% endif %}{% endfor %}
   </ul>
 </nav>

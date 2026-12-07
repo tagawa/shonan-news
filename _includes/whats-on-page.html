@@ -4,7 +4,7 @@ with that area's events only, for /areas/<slug>/whats-on/; a single-town area le
 its rows, since the heading already names it. See the frontend spec, "What's on" and "Areas", "Area
 What's on pages".
 {% endcomment %}{% assign page_area = nil %}{% assign page_single_town = false %}{% if include.area %}{% assign page_area = site.data.areas | where: "slug", include.area | first %}{% if page_area.towns.size == 1 and page_area.towns.first == page_area.name %}{% assign page_single_town = true %}{% endif %}{% endif %}{% include whats-on-events.html town_filter=page_area.towns %}{% include on-now-posts.html day=whats_on_today town_filter=page_area.towns %}{% assign whats_on_listed = whats_on_events | concat: on_now_posts %}
-<h1>What's on{% if page_area %} in {{ page_area.name | escape }}{% endif %}</h1>
+<h1 class="visually-hidden">What's on{% if page_area %} in {{ page_area.name | escape }}{% endif %}</h1>
 {% include on-now.html level="h2" side=true hide_town=page_single_town %}
 <p>Details can change so please check the original post before you go.</p>
 {% include whats-on-filters.html area=include.area %}

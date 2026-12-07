@@ -9,7 +9,7 @@ What's on panel first. See the frontend spec, "Areas", "Area news pages".
 {% endcomment %}{% assign area = site.data.areas | where: "slug", page.area | first %}
 {% assign newest = site.posts.first.date | date: "%s" | plus: 0 %}{% assign cutoff = newest | minus: 604800 %}{% assign area_posts = "" | split: "" %}{% for post in site.posts %}{% assign fetched = post.date | date: "%s" | plus: 0 %}{% if fetched < cutoff %}{% break %}{% endif %}{% include post-area.html post=post %}{% if post_area and post_area.slug == area.slug %}{% assign area_posts = area_posts | push: post %}{% endif %}{% endfor %}
 <section class="latest-news" id="area-news" aria-labelledby="area-news-heading">
-<h1 id="area-news-heading" class="section-head">{{ area.name | escape }} news</h1>
+<h1 id="area-news-heading" class="visually-hidden">{{ area.name | escape }} news</h1>
 {% comment %}The towns line only when the name leaves a town out (Hiratsuka & Oiso also covers Ninomiya and Nakai); otherwise it repeats the heading.{% endcomment %}{% assign unnamed_town = false %}{% for town in area.towns %}{% unless area.name contains town %}{% assign unnamed_town = true %}{% endunless %}{% endfor %}
 {% if unnamed_town %}<p class="area-towns">{{ area.towns | join: ", " | escape }}</p>{% endif %}
 {% include area-pills.html label="News by area" current=area.slug %}

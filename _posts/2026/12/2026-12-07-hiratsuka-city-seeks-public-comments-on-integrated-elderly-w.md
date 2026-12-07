@@ -9,8 +9,8 @@ source_title: 平塚市　福祉、介護、認知症施策一体的に　素案
 source_name: タウンニュース（平塚・大磯・二宮・中井）
 event_date: '2026-12-04'
 town: Hiratsuka
-lede: On 4 December, Hiratsuka City prepared a draft plan integrating elderly welfare,
-  long-term care and dementia measures.
+lede: Hiratsuka City has drafted a plan integrating elderly welfare, long-term care and
+  dementia measures, and on 4 December put it on the city website for public comment.
 guid: guid:https://www.townnews.co.jp/0605/2026/12/07/865295.html
 ---
 

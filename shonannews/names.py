@@ -88,6 +88,10 @@ CANONICAL = {
     # (kanagawa-jinja.or.jp/shrine/1206085-000). Published as "Mishima Daijin" on 2026-12-01 and fixed
     # by hand. More than one word, so it acts only through MISREADINGS.
     "三島大神": "Mishima Okami",
+    # Hiratsuka's park on Shonandaira, read こまやまこうえん (kanagawa-kankou.or.jp/spot/586). Published as
+    # "Koraizan Park" on 2026-12-07 and fixed by hand. Keyed on the park, since some catalogues read the
+    # Oiso hill 高麗山 alone as コウライサン. Too far from "Komayama" to be a near miss.
+    "高麗山公園": "Komayama",
 }
 
 # Wrong readings of a CANONICAL name that are too far from it to be near misses, or more than
@@ -125,6 +129,7 @@ MISREADINGS = {
     "上地市長": ("Uechi", "Kamichi"),
     "都々逸": ("dohitsu",),
     "三島大神": ("Mishima Daijin",),
+    "高麗山公園": ("Koraizan", "Koraisan"),
 }
 
 # Places better known locally by their Japanese name: the first body mention of the English

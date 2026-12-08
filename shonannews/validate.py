@@ -85,6 +85,9 @@ NARRATION = (
     # The source as where something appears: "is named in the announcement", "was also mentioned".
     re.compile(rf"\b(?:named|mentioned|listed|cited|described|given|stated|quoted|specified|cut off) in the "
                rf"{_SOURCE}\b|\b(?:is|are|was|were) (?:also )?mentioned\b", re.I),
+    # A detail the cut-off source lacks: "no venue is specified" (2026-12-08). Not "given", since
+    # "no reason was given for the closure" is news.
+    re.compile(r"\bno (?:\w+ ){1,2}(?:is|was|are|were|has been) (?:specified|stated)\b", re.I),
     # "... was among those mentioned." Only at a clause's end: "Among those named to the board" is news.
     re.compile(r"\bamong (?:those|others|the people) (?:mentioned|named|listed)(?=[.,;]|$)", re.I),
     # The cut-off itself described.

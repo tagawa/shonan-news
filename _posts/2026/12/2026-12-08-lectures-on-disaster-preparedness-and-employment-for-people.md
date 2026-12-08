@@ -10,7 +10,7 @@ source_name: タウンニュース（藤沢）
 event_date: '2026-12-15'
 label: safety
 lede: On 15 December (Tue), the Fuwafuwa no Kai will hold two lectures on daily preparedness
-  and employment; no venue is specified.
+  and employment.
 guid: guid:https://www.townnews.co.jp/0601/2026/12/08/865373.html
 ---
 

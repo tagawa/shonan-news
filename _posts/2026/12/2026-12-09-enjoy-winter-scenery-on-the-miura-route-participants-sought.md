@@ -8,7 +8,7 @@ source_title: 冬の三浦路で楽しむ絶景　ウォークイベント参加
 source_name: タウンニュース（横須賀・三浦）
 event_date: '2026-12-19'
 town: Miura
-lede: The fourth ‘Miura Peninsula Sakiho Walk’ will be held on 19 December (Sat) on
+lede: The fourth ‘Miura Peninsula Sakippo Walk’ will be held on 19 December (Sat) on
   the Miura Peninsula.
 guid: guid:https://www.townnews.co.jp/0501/2026/12/09/865865.html
 ---

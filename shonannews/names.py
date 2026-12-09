@@ -92,6 +92,13 @@ CANONICAL = {
     # "Koraizan Park" on 2026-12-07 and fixed by hand. Keyed on the park, since some catalogues read the
     # Oiso hill 高麗山 alone as コウライサン. Too far from "Komayama" to be a near miss.
     "高麗山公園": "Komayama",
+    # The DJ of Kugenuma's 伝説のDJ"在津紀元"の元気講座, read ザイツ マサモト (NDL authority 00159032).
+    # Published as "Zaitsu Kigen" on 2026-12-09 and fixed by hand. Family name first, as in the
+    # event's own title. Two words, so it acts only through MISREADINGS.
+    "在津紀元": "Zaitsu Masamoto",
+    # Miura Peninsula walking series 三浦半島 さきっ歩ウォーク, read さきっぽ. Published as "Sakiho" on
+    # 2026-12-09 and fixed by hand.
+    "さきっ歩": "Sakippo",
 }
 
 # Wrong readings of a CANONICAL name that are too far from it to be near misses, or more than
@@ -130,6 +137,9 @@ MISREADINGS = {
     "都々逸": ("dohitsu",),
     "三島大神": ("Mishima Daijin",),
     "高麗山公園": ("Koraizan", "Koraisan"),
+    "在津紀元": ("Zaitsu Kigen",),
+    # A ratio of 0.77 from "Sakippo", just short of a near miss.
+    "さきっ歩": ("Sakiho",),
 }
 
 # Places better known locally by their Japanese name: the first body mention of the English

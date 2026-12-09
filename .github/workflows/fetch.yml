@@ -4,11 +4,11 @@ run-name: Fetch and publish ${{ github.event.schedule }}
 
 on:
   schedule:
-    - cron: "47 16 * * *"
-    # Backup, 21:47 JST, on trial from 2026-11-25: at Actions' lag of 4 to 10 hours it starts after
-    # Town News lands and before the morning. Whichever starts second queues behind the first and
-    # finds nothing left. Backend spec, "Fetch schedule".
+    # Main, 21:47 JST: at Actions' lag of 4 to 10 hours it starts after Town News lands and
+    # before the morning. 01:47 JST is the backup. Whichever starts second queues behind the
+    # first and finds nothing left. Backend spec, "Fetch schedule".
     - cron: "47 12 * * *"
+    - cron: "47 16 * * *"
   workflow_dispatch:
 
 permissions:

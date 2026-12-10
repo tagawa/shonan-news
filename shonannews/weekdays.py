@@ -39,6 +39,10 @@ def source_weekdays(source, reference):
 RANGE_END = re.compile(r"\s+(?:and|to)\s+\d{1,2}(?:\s+[A-Z][a-z]+)?\s*\(([^)]*)\)")
 
 
+# 20xx only, so a count after a date ("on 7 October 1500 visitors") is not read as a year.
+YEAR_AFTER = re.compile(r",?\s20\d\d\b")
+
+
 def _has_weekday(text, start, end):
     # A parenthesis after the date, a weekday's name directly before it, or a range end naming both.
     range_end = RANGE_END.match(text, end)
@@ -59,8 +63,14 @@ def restore_weekdays(text, source, reference):
                 rf"(?:\b{name} \d{{1,2}}|(?<!\d)\d{{1,2}} {name})(?: \([^)]*\))? (?:and|to) ({day})(?!\d)", text))
         # Twice in one field is left alone, as is a date that already has a weekday.
         group = 1 if matches and matches[0].re.groups else 0
-        if len(matches) != 1 or _has_weekday(text, matches[0].start(group), matches[0].end(group)):
+        if len(matches) != 1:
             continue
         end = matches[0].end(group)
+        # A year after the date ("17 January 2027", "January 17, 2027") keeps the weekday after it,
+        # where the model puts it; before this, the year hid it and a second one went in front.
+        year = YEAR_AFTER.match(text, end)
+        end = year.end() if year else end
+        if _has_weekday(text, matches[0].start(group), end):
+            continue
         text = f"{text[:end]} ({weekday}){text[end:]}"
     return text

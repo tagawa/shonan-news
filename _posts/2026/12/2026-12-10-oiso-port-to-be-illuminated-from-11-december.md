@@ -13,5 +13,5 @@ lede: An illumination event will run from 11 December (Fri) at the Oiso CONNECT 
 guid: guid:https://www.townnews.co.jp/0605/2026/12/10/865868.html
 ---
 
-The event will run from 11 December (Fri) through 17 January (Sun) 2027 (Sun), from 5 p.m. to 9 p.m. at Oiso CONNECT, the Oiso Port bustling-activity facility.
+The event will run from 11 December (Fri) through 17 January 2027 (Sun), from 5 p.m. to 9 p.m. at Oiso CONNECT, a facility set up to bring life to Oiso Port.
 

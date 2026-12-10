@@ -161,7 +161,16 @@ def _get(url, deadline=300):
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     stop = time.monotonic() + deadline
     chunks = []
-    with urllib.request.urlopen(request, timeout=min(120, deadline)) as response:
+    try:
+        response = urllib.request.urlopen(request, timeout=min(120, deadline))
+    except urllib.error.HTTPError as error:
+        if error.code in (403, 429) and error.headers.get("x-ratelimit-remaining") == "0":
+            reset = datetime.datetime.fromtimestamp(int(error.headers["x-ratelimit-reset"]),
+                                                    datetime.timezone(datetime.timedelta(hours=9)))
+            raise RuntimeError(f"GitHub's 60 calls an hour without a login are used up; "
+                               f"the limit resets at {reset:%H:%M} JST") from error
+        raise
+    with response:
         while chunk := response.read1(1 << 16):
             if time.monotonic() > stop:
                 raise TimeoutError(f"{url} still downloading after {deadline} s")

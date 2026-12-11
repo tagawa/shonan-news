@@ -16,5 +16,5 @@ guid: link:https://shonan.keizai.biz/headline/3642/
 venue_url: https://www.fujisawa-fplace.com
 ---
 
-The recital will be held at the Labour Hall Hall at [F Place](https://www.fujisawa-fplace.com){:target="_blank" rel="noopener noreferrer"}, 1 Honcho, Fujisawa.
+The recital will be held at the Labour Hall at [F Place](https://www.fujisawa-fplace.com){:target="_blank" rel="noopener noreferrer"}, 1 Honcho, Fujisawa.
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 'CREATIVE SPACE HAYASHI: Tetsuya Kitada and His Child Hold a Parent-Child Exhibition,
+title: 'CREATIVE SPACE HAYASHI: Parent-Child Exhibition of Work by Tetsuya Kitada and His Child,
   ''A Special Space for the Two''s Expressions'''
 date: 2026-12-11 10:16:28 +0900
 source_date: '2026-12-11 00:00:00 +0900'

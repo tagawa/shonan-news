@@ -14,5 +14,5 @@ guid: guid:https://www.townnews.co.jp/0601/2026/12/11/866016.html
 venue_url: https://www.city.fujisawa.kanagawa.jp/kouhou/shise/gaiyo/madoguchi/shiyakusho.html
 ---
 
-The groups visited [Fujisawa City Hall](https://www.city.fujisawa.kanagawa.jp/kouhou/shise/gaiyo/madoguchi/shiyakusho.html){:target="_blank" rel="noopener noreferrer"} and presented local flowers and new rice to Mayor Tsuneto Suzuki. The flower greenhouse group was represented by department head Masanori Suzuki and others.
+The groups visited [Fujisawa City Hall](https://www.city.fujisawa.kanagawa.jp/kouhou/shise/gaiyo/madoguchi/shiyakusho.html){:target="_blank" rel="noopener noreferrer"} and presented local flowers and new rice to Mayor Tsuneo Suzuki. The flower greenhouse group was represented by department head Masanori Suzuki and others.
 

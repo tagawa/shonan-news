@@ -7,7 +7,7 @@ source_date: '2026-12-11 00:00:00 +0900'
 source_url: https://www.townnews.co.jp/0601/2026/12/11/866017.html
 source_title: 進む、公共駐車場の有料化　財源確保と利用者負担の適正化へ
 source_name: タウンニュース（藤沢）
-lede: People have reacted with 'Here too?
+lede: Parking at Fujisawa's public facilities, such as civic centres and urban parks, is increasingly no longer free.
 guid: guid:https://www.townnews.co.jp/0601/2026/12/11/866017.html
 ---
 

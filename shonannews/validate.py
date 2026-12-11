@@ -235,12 +235,10 @@ def _ends_complete_sentence(text):
 
 
 def _derive_lede(summary):
-    # First sentence only: up to and including the first ./!/?, or the
-    # whole summary if it has none. A false-positive split on an
-    # abbreviation (e.g. "Mt. Fuji") is a known, low-frequency edge case,
-    # accepted rather than worked around.
-    match = re.search(r"[^.!?]*[.!?]", summary)
-    return (match.group(0) if match else summary).strip()
+    # First sentence only, or the whole summary if it has no break. A break needs a capital after
+    # it, so a "?" inside a quote ("'Here too?' as parking") or "a.m." does not end the lede; a
+    # false split on "Mt. Fuji" is a known, low-frequency edge case, accepted.
+    return SENTENCE_BREAK.split(summary, maxsplit=1)[0].strip()
 
 
 def _extract_event_month_day(raw):

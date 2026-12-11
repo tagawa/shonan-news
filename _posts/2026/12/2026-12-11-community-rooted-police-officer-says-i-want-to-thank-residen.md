@@ -8,7 +8,7 @@ source_url: https://www.townnews.co.jp/0602/2026/12/11/865985.html
 source_title: 地域に根差した警察官「住民に感謝を」　大船署今泉駐在所　生駒好一さん（59）
 source_name: タウンニュース（鎌倉）
 label: safety
-lede: At the Imaizumi police box in Ofuna, Koichi Ikoma has worked for nearly 17 years,
+lede: At Ofuna Police Station's Imaizumi police box, Koichi Ikoma has worked for nearly 17 years,
   watching over residents at close range.
 guid: guid:https://www.townnews.co.jp/0602/2026/12/11/865985.html
 ---

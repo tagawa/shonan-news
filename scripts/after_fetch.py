@@ -44,9 +44,13 @@ DASH = re.compile("\u2014|\u2013|--")
 WEEKDAY = r"(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)"
 DOUBLED_WEEKDAY = re.compile(rf"\b(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day\b\W{{0,3}}\({WEEKDAY}[^)]*\)"
                              rf"|\(({WEEKDAY})[^)]*\)\s*\(\1[^)]*\)")
+# Only this pair: 労働会館ホール came out as "Labour Hall Hall" (2026-12-11), while a sweep for any
+# doubled word fired falsely on 10 of 2,190 live posts (Waku Waku, "Senko-in in").
+HALL_HALL = re.compile(r"\bhall\s+hall\b", re.I)
 # One text each sweep must fire on, checked before any post is read: a sweep that cannot fire
 # would report every post clean.
 PLANTED = {"dash": "a \u2014 b", "japanese": "at 鎌倉芸術館", "macron": "Kamakura K\u014den", "doubled weekday": "Saturday (Sat)",
+           "hall hall": "the Labour Hall Hall",
            "title date": ("Held on 15 December.", "Fair on 15 June")}
 MONTH = (r"(?:January|February|March|April|May|June|July|August|September|October|November|December"
          r"|(?:Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)\.?)")
@@ -185,6 +189,7 @@ def sweep(text, title=""):
     found += [("japanese", run) for run in japanese_runs(text)]
     found += [("macron", word) for word in _macrons(text)]
     found += [("doubled weekday", match.group()) for match in DOUBLED_WEEKDAY.finditer(text)]
+    found += [("hall hall", match.group()) for match in HALL_HALL.finditer(text)]
     return found
 
 

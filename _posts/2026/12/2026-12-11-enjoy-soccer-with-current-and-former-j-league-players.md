@@ -7,6 +7,7 @@ source_url: https://www.townnews.co.jp/0501/2026/12/11/865738.html
 source_title: 新旧Ｊリーガーとサッカーを楽しむ
 source_name: タウンニュース（横須賀・三浦）
 event_date: '2027-01-03'
+label: sport
 town: Yokosuka
 lede: The Yokosuka J.League Soccer Festival will be held on 3 January (Sun) at Leaf
   Stadium in Sahara, Yokosuka.

@@ -99,6 +99,15 @@ CANONICAL = {
     # Miura Peninsula walking series 三浦半島 さきっ歩ウォーク, read さきっぽ. Published as "Sakiho" on
     # 2026-12-09 and fixed by hand.
     "さきっ歩": "Sakippo",
+    # Fujisawa's mayor 鈴木恒夫, read スズキ ツネオ (NDL authority records; 7 live posts have "Tsuneo").
+    # Published as "Tsuneto" on 2026-12-11 and fixed by hand. Keyed on the full name, since 鈴木 alone
+    # names many people; "Tsuneto" is a near miss, so no MISREADINGS entry is needed.
+    "鈴木恒夫": "Tsuneo",
+    # Chigasaki's 梅田中学校 and 梅田小学校: 梅 has no reading うま. Published as "Umada" on 2026-12-11 and
+    # fixed by hand; the 2026-10-09 post on 梅田小 had "Umeda". Keyed on the schools, since 梅田 alone is
+    # also a surname. "Umada" is a near miss.
+    "梅田中": "Umeda",
+    "梅田小": "Umeda",
 }
 
 # Wrong readings of a CANONICAL name that are too far from it to be near misses, or more than

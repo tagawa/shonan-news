@@ -108,6 +108,10 @@ CANONICAL = {
     # also a surname. "Umada" is a near miss.
     "梅田中": "Umeda",
     "梅田小": "Umeda",
+    # Yokosuka's 武 district, read タケ (Japan Post). Published as "Musashi" on 2026-12-12 and fixed by hand.
+    # One character, so the place readings cannot hint it; keyed on the city's name before it. In
+    # MISREADINGS_ONLY, since "Taiken" (3 live posts) and "Tackle" are near misses of "Take".
+    "横須賀市武": "Take",
 }
 
 # Wrong readings of a CANONICAL name that are too far from it to be near misses, or more than
@@ -149,7 +153,11 @@ MISREADINGS = {
     "在津紀元": ("Zaitsu Kigen",),
     # A ratio of 0.77 from "Sakippo", just short of a near miss.
     "さきっ歩": ("Sakiho",),
+    "横須賀市武": ("Musashi",),
 }
+
+# Keys whose name is too short for the near-miss pass to be safe: only their MISREADINGS are rewritten.
+MISREADINGS_ONLY = {"横須賀市武"}
 
 # Places better known locally by their Japanese name: the first body mention of the English
 # name gets the local one in brackets, so a reader can ask the way or search for it. Keyed on
@@ -192,6 +200,8 @@ def enforce_canonical(text, source, table=CANONICAL, misreadings=MISREADINGS):
             continue
         for reading in misreadings.get(japanese, ()):
             text = re.sub(rf"\b{re.escape(reading)}\b", expected, text, flags=re.IGNORECASE)
+        if japanese in MISREADINGS_ONLY:
+            continue
 
         def fix(match):
             token = match.group(0).replace("-", "")

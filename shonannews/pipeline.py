@@ -110,7 +110,8 @@ APPLICATION_WORDS = ("募集", "申込", "申し込", "受付", "締切", "締�
 DEADLINE_TAIL = re.compile(r"\s*(?:\([^)]*\))?\s*(?:まで|締|〆|告示)")
 MAX_DAYS_AHEAD = 200
 # まで after a date, with a weekday in brackets and a time allowed between ("11月30日（月）17時まで").
-CLOSING_TAIL = re.compile(r"\s*(?:\([^)]*\))?\s*(?:(?:午前|午後)?\d{1,2}(?:時(?:\d{1,2}分)?|:\d{2}))?\s*まで")
+# は and 正午 take in the last day's shorter hours (25日は正午まで), which still close the show.
+CLOSING_TAIL = re.compile(r"\s*(?:\([^)]*\))?\s*は?\s*(?:正午|(?:午前|午後)?\d{1,2}(?:時(?:\d{1,2}分)?|:\d{2}))?\s*まで")
 # An entry deadline closes like まで ("10月31日（土）応募締め切り"); a bare 締 or 〆 is too short to trust.
 DEADLINE_CLOSE = re.compile(r"\s*(?:\([^)]*\))?\s*(?:応募|申込|申し込み)?\s*(?:締め切り|締切|〆切)")
 # An opening tilde with no date before it ("【～2027年1月17日（日）】") gives only an end, like まで;

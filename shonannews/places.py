@@ -131,9 +131,15 @@ def display_reading(kana):
     return _plain(kana).capitalize()
 
 
+# A district name straight after another prefecture's name is a place there (千葉県金谷港 is Futtsu's
+# Kanaya, not Yokosuka's Kaneya), so its reading would be a wrong hint.
+OTHER_PREFECTURE_BEFORE = re.compile(r"(?:(?<!神奈川)県|都|府|北海道)$")
+
+
 def named_as_place(key, source):
     text = unicodedata.normalize("NFKC", source).translate(SPELLING)
-    return not all(text[m.end():].startswith(NOT_A_PLACE_AFTER) for m in re.finditer(re.escape(key), text))
+    return not all(text[m.end():].startswith(NOT_A_PLACE_AFTER) or OTHER_PREFECTURE_BEFORE.search(text, 0, m.start())
+                   for m in re.finditer(re.escape(key), text))
 
 
 def hints(source, places):

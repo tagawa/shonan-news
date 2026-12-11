@@ -6,7 +6,7 @@ source_date: '2026-12-12 00:00:00 +0900'
 source_url: https://www.townnews.co.jp/0605/2026/12/12/866348.html
 source_title: 平塚市　戦争の悲惨さパネルで　12月25日まで　市役所
 source_name: タウンニュース（平塚・大磯・二宮・中井）
-event_date: '2026-12-25'
+on_until: '2026-12-25'
 town: Hiratsuka
 place_photo: hiratsuka-city-hall.jpg
 lede: An exhibition of panels promoting Hiratsuka’s declaration as a city committed

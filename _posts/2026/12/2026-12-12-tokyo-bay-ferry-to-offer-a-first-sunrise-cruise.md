@@ -13,5 +13,5 @@ lede: Tokyo Bay Ferry will run a New Year’s first-sunrise service on 1 January
 guid: guid:https://www.townnews.co.jp/0501/2026/12/12/866611.html
 ---
 
-Tokyo Bay Ferry Co., Ltd., which connects Kurihama Port in Yokosuka with Kaneya Port in Chiba Prefecture, will run a service to celebrate the start of the New Year from the sea on 1 January 2027. The ferry will depart Kurihama Port at 6:40 a.m.
+Tokyo Bay Ferry Co., Ltd., which connects Kurihama Port in Yokosuka with Kanaya Port in Chiba Prefecture, will run a service to celebrate the start of the New Year from the sea on 1 January 2027. The ferry will depart Kurihama Port at 6:40 a.m.
 

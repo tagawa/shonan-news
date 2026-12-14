@@ -9,8 +9,7 @@ source_name: タウンニュース（平塚・大磯・二宮・中井）
 event_date: '2026-12-08'
 label: safety
 town: Hiratsuka
-lede: On 8 December, Hiratsuka Police received a letter of appreciation at Hiratsuka
-  Police Station from JR East for quickly resolving a case.
+lede: On 8 December, Hiratsuka Police received a letter of appreciation from JR East for quickly resolving a case.
 guid: guid:https://www.townnews.co.jp/0605/2026/12/14/866699.html
 ---
 

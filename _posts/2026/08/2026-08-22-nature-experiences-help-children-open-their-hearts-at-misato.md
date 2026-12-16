@@ -11,5 +11,5 @@ lede: The Misato childcare centers held nature-based programs to promote childre
 guid: guid:https://www.townnews.co.jp/0605/2026/08/21/849328.html
 ---
 
-The Shindo Gakuen educational foundation operates two facilities, "Yōho-renkei-gata Nintei Misato/Kakinomi Kodomoen" and "Ōgami Misato Yōchien" as certified childcare centers that emphasize nature experiences and diverse play. Their mission is to foster life-affirming growth through outdoor activities that let children explore, play, and develop emotionally. The centers integrate natural settings and varied play opportunities into daily routines to encourage curiosity, physical activity, and social development.
+The Shindo Gakuen educational foundation operates two facilities, "Yoho-renkei-gata Nintei Misato/Kakinomi Kodomoen" and "Ogami Misato Yochien" as certified childcare centers that emphasize nature experiences and diverse play. Their mission is to foster life-affirming growth through outdoor activities that let children explore, play, and develop emotionally. The centers integrate natural settings and varied play opportunities into daily routines to encourage curiosity, physical activity, and social development.
 

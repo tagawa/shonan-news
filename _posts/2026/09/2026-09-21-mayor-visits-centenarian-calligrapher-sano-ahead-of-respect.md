@@ -11,5 +11,5 @@ lede: On 14 September, in Hiratsuka, Mayor Ochiai Katsuhiro visited 99-year-old 
 guid: guid:https://www.townnews.co.jp/0605/2026/09/21/854004.html
 ---
 
-On 14 September, Hiratsuka Mayor Ochiai Katsuhiro visited Sano Keisetsu (legal name Rokurou), a 99-year-old calligrapher who runs a calligraphy class in Hiratsuka and has reached 'hakujū' age, ahead of Respect for the Aged Day on 21 September. During the visit the mayor saw a piece in which Sano had written 'hana' ('flower').
+On 14 September, Hiratsuka Mayor Ochiai Katsuhiro visited Sano Keisetsu (legal name Rokurou), a 99-year-old calligrapher who runs a calligraphy class in Hiratsuka and has reached 'hakuju' age, ahead of Respect for the Aged Day on 21 September. During the visit the mayor saw a piece in which Sano had written 'hana' ('flower').
 

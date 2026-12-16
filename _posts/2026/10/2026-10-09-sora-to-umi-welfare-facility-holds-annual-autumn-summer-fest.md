@@ -12,5 +12,5 @@ lede: Sora to Umi held its summer festival on 23 September at the welfare facili
 guid: guid:https://www.townnews.co.jp/0603/2026/10/09/856291.html
 ---
 
-The festival was held at Sora to Umi, operated by the social welfare corporation Shō no Kai. Residents and staff prepared together, and a commemorative monument was also created.
+The festival was held at Sora to Umi, operated by the social welfare corporation Sho no Kai. Residents and staff prepared together, and a commemorative monument was also created.
 

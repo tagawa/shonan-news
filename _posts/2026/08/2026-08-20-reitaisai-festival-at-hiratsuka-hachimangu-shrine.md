@@ -7,7 +7,7 @@ source_url: https://www.townnews.co.jp/0605/2026/08/07/847827.html
 source_title: 平塚八幡宮で例大祭　８月14日から16日
 source_name: タウンニュース（平塚・大磯・二宮・中井）
 lede: The reitaisai festival at Hiratsuka Hachimangu Shrine is held August 14–16 at
-  the shrine in Asama-chō.
+  the shrine in Asama-cho.
 guid: guid:https://www.townnews.co.jp/0605/2026/08/07/847827.html
 ---
 

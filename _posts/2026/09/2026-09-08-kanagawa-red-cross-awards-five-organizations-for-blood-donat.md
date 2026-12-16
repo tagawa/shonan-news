@@ -12,5 +12,5 @@ lede: On the 3rd in Kanagawa, the prefectural Red Cross awarded five organizatio
 guid: guid:https://www.townnews.co.jp/0601/2026/09/08/852214.html
 ---
 
-The Kanagawa Prefectural Branch of the Japanese Red Cross, led by Yūji Kuroiwa, presented letters of appreciation on the 3rd to five organizations that helped with blood donation efforts during a campaign held concurrently with the professional sumo Fujisawa event. The awards recognized the organizations' contributions to the donation drive, which ran alongside the sumo competition and aimed to collect blood from attendees and local residents. The branch highlighted the importance of such partnerships in maintaining stable blood supplies for hospitals and emergency needs.
+The Kanagawa Prefectural Branch of the Japanese Red Cross, led by Yuji Kuroiwa, presented letters of appreciation on the 3rd to five organizations that helped with blood donation efforts during a campaign held concurrently with the professional sumo Fujisawa event. The awards recognized the organizations' contributions to the donation drive, which ran alongside the sumo competition and aimed to collect blood from attendees and local residents. The branch highlighted the importance of such partnerships in maintaining stable blood supplies for hospitals and emergency needs.
 

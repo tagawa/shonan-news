@@ -12,5 +12,5 @@ lede: Developers of 'Tire Bread' met Hiratsuka Mayor Katsuhiro Ochiai on 2 Octob
 guid: guid:https://www.townnews.co.jp/0605/2026/10/09/856341.html
 ---
 
-'Tire Bread' was developed through ideas shared by Yokohama Rubber Co., Takaku Seipan Co., Hiratsuka Nōshō High School and the city. The bread was completed, and development members met Mayor Katsuhiro Ochiai on 2 October.
+'Tire Bread' was developed through ideas shared by Yokohama Rubber Co., Takaku Seipan Co., Hiratsuka Nosho High School and the city. The bread was completed, and development members met Mayor Katsuhiro Ochiai on 2 October.
 

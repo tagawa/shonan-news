@@ -22,7 +22,6 @@ from typing import Callable
 from scripts import check_links
 from scripts.gazetteer import REPO, USER_AGENT, _get, fetch_feeds, flag_lines, flag_posts, posts_in_tarball
 from shonannews import identity, merge, shortlist
-from shonannews.names import CANONICAL
 from shonannews.official_sites import load_sites, unlink
 from shonannews.places import load_places
 from shonannews.pipeline import _is_serial, _skip_tag, feed_description
@@ -165,9 +164,8 @@ def missing_from_listings(urls, listings):
 
 
 def _macrons(text):
-    # The same rule as validate: o and u only, in a word with no other accent, bar canonical names.
-    return [word for word in ACCENTED_WORD.findall(text)
-            if word.translate(LONG_VOWEL).isascii() and not any(word in name for name in CANONICAL.values())]
+    # The same rule as validate: o and u only, in a word with no other accent.
+    return [word for word in ACCENTED_WORD.findall(text) if word.translate(LONG_VOWEL).isascii()]
 
 
 def title_dates_missing(title: str, text: str) -> list[str]:

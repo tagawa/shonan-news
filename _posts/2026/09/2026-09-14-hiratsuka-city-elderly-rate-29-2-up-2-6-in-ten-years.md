@@ -11,5 +11,5 @@ lede: Hiratsuka City reported a 29.2% elderly rate, an increase of 2.6 percentag
 guid: guid:https://www.townnews.co.jp/0605/2026/09/11/852292.html
 ---
 
-Ahead of Respect for the Aged Day on September 21, Hiratsuka City honored long-lived residents, including those turning 99 (hakujū) and 88 (beijū), in recognition of their contributions to society. The city noted its elderly population ratio has risen to 29.2%, up 2.6 percentage points compared with ten years earlier.
+Ahead of Respect for the Aged Day on September 21, Hiratsuka City honored long-lived residents, including those turning 99 (hakuju) and 88 (beiju), in recognition of their contributions to society. The city noted its elderly population ratio has risen to 29.2%, up 2.6 percentage points compared with ten years earlier.
 

@@ -11,5 +11,5 @@ lede: Ofuna Elementary School held a game-design lesson with designer Tohru Oyam
 guid: guid:https://www.townnews.co.jp/0602/2026/10/16/857607.html
 ---
 
-The lesson featured game designer Tohru Oyama, who runs the PLAY FIRST STAND select shop for play and learning at the kuguru facility in Ofuna, next to Sanso Inari Shrine on Shōchiku-dori.
+The lesson featured game designer Tohru Oyama, who runs the PLAY FIRST STAND select shop for play and learning at the kuguru facility in Ofuna, next to Sanso Inari Shrine on Shochiku-dori.
 

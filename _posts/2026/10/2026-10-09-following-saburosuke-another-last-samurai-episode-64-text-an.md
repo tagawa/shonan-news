@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 'Following Saburōsuke: Another Last Samurai, Episode 64, Text and Photos by
+title: 'Following Saburosuke: Another Last Samurai, Episode 64, Text and Photos by
   Fujino Hiroaki'
 date: 2026-10-09 06:32:16 +0900
 source_date: '2026-10-09 00:00:00 +0900'

@@ -11,5 +11,5 @@ lede: Characters with ties to Fujisawa gathered at an undisclosed location in th
 guid: guid:https://www.townnews.co.jp/0601/2026/12/15/866807.html
 ---
 
-Characters connected to Fujisawa held a party to celebrate the 10th anniversary of 'Fujikyun♡', the official mascot of 'Kyun-toting Town, Fujisawa.'
+Characters connected to Fujisawa held a party to celebrate the 10th anniversary of 'Fujikyun♡', the official mascot of Fujisawa's 'Kyun to Suru Machi' (heart-fluttering town) campaign.
 

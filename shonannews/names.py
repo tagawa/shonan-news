@@ -7,9 +7,10 @@ import unicodedata
 # more than one way. Keyed on the Japanese, so a correction only fires on items whose
 # source names it. See the backend spec, "Canonical names".
 CANONICAL = {
-    # Nakajima Saburōsuke, the Town News Yokosuka series 三郎助を追う. Episodes 57 to 62
-    # were published as "Sabrosuke" and 55 to 56 as "Saburōsuke" (live, 2026-09-25).
-    "三郎助": "Saburōsuke",
+    # Nakajima Saburosuke, the Town News Yokosuka series 三郎助を追う. Episodes 57 to 62
+    # were published as "Sabrosuke" and 55 to 56 as "Saburōsuke" (live, 2026-09-25). Kept its
+    # macron as the one exception until the owner dropped it, 2026-12-16.
+    "三郎助": "Saburosuke",
     # Published once as "Hira-tsuka" and fixed by hand by the owner, 2026-09-25.
     "平塚": "Hiratsuka",
     "しおかぜ": "Shiokaze",
@@ -112,6 +113,11 @@ CANONICAL = {
     # One character, so the place readings cannot hint it; keyed on the city's name before it. In
     # MISREADINGS_ONLY, since "Taiken" (3 live posts) and "Tackle" are near misses of "Take".
     "横須賀市武": "Take",
+    # The national crime-prevention campaign held every July. Published as "Society for a Brighter
+    # Society" on 2026-12-15, fixed by hand. More than one word, so it acts only through MISREADINGS.
+    "社会を明るくする運動": "Movement for a Brighter Society",
+    # Fujisawa's 鵠南小学校, read こうなん. Published as "Kounan" on 2026-12-15, fixed by hand.
+    "鵠南": "Konan",
 }
 
 # Wrong readings of a CANONICAL name that are too far from it to be near misses, or more than
@@ -154,6 +160,7 @@ MISREADINGS = {
     # A ratio of 0.77 from "Sakippo", just short of a near miss.
     "さきっ歩": ("Sakiho",),
     "横須賀市武": ("Musashi",),
+    "社会を明るくする運動": ("Society for a Brighter Society",),
 }
 
 # Keys whose name is too short for the near-miss pass to be safe: only their MISREADINGS are rewritten.

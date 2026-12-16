@@ -36,8 +36,8 @@ CLOSING_DASH = re.compile(r"\s*(?:\u2014|\u2013|--)\s*(?=[\u2019\u201d)\]]|['\"]
 
 # Plain Hepburn, owner decision 2026-10-12; 5 macrons still slipped through on 2026-10-16.
 # Only o and u, the long vowels Hepburn marks, and only in a word with no other accented
-# letter, so "Maori" and a Lithuanian surname in a live post keep theirs. Folded before
-# canonical names, which put back the one exception, Saburosuke's.
+# letter, so "Maori" and a Lithuanian surname in a live post keep theirs. No canonical name
+# has a macron (pinned in tests/test_names.py), so there are no exceptions.
 LONG_VOWEL = str.maketrans("\u014d\u016b\u014c\u016a", "ouOU")
 ACCENTED_WORD = re.compile(r"\w*[^\W\d_A-Za-z]\w*")
 

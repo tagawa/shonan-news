@@ -8,7 +8,7 @@ source_title: 「もしかして詐欺？」　藤沢署が児童に寸劇披露
 source_name: タウンニュース（藤沢）
 label: safety
 lede: On the 11th, Fujisawa Police Station performed a skit about special-scam tactics
-  for third-graders at Kounan Elementary School in Fujisawa.
+  for third-graders at Konan Elementary School in Fujisawa.
 guid: guid:https://www.townnews.co.jp/0601/2026/12/15/866808.html
 ---
 

@@ -12,5 +12,5 @@ lede: The article explains how Kamakura and Kyoto's nun temples declined, leavin
 guid: guid:https://www.townnews.co.jp/0602/2026/09/11/851227.html
 ---
 
-As the nun-ranked temple system in Kamakura and Kyoto fell into disuse and decline, many head priest positions came to be held by men rather than nuns. The sole surviving example of the nun-temple system in Kamakura is Tokeiji, ranked second among the nun temples. Tokeiji was founded by the nun Kakuzan-ni, wife of the eighth regent Hōjō Tokimune, and its patron was her son Sadatoki.
+As the nun-ranked temple system in Kamakura and Kyoto fell into disuse and decline, many head priest positions came to be held by men rather than nuns. The sole surviving example of the nun-temple system in Kamakura is Tokeiji, ranked second among the nun temples. Tokeiji was founded by the nun Kakuzan-ni, wife of the eighth regent Hojo Tokimune, and its patron was her son Sadatoki.
 

@@ -11,5 +11,5 @@ lede: On August 24, the Hiratsuka Amusement Arcade Association donated rice to 2
 guid: guid:https://www.townnews.co.jp/0605/2026/09/11/852282.html
 ---
 
-The donation was made by Hiratsuka Yūgijō Kumiai, led by chairman 荻野将夫, as part of its community contribution activities. Each of the 20 children’s cafeterias operating in Hiratsuka received 10kg of rice. The contribution was coordinated with Hiratsuka City social services to support local child welfare efforts.
+The donation was made by Hiratsuka Yugijo Kumiai, led by chairman 荻野将夫, as part of its community contribution activities. Each of the 20 children’s cafeterias operating in Hiratsuka received 10kg of rice. The contribution was coordinated with Hiratsuka City social services to support local child welfare efforts.
 

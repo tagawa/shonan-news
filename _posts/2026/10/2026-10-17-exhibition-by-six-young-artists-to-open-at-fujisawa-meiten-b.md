@@ -15,5 +15,5 @@ lede: An exhibition by six young artists will open on 24 October at Fujisawa Mei
 guid: link:https://shonan.keizai.biz/headline/3602/
 ---
 
-The exhibition, 'Shinseiki 391 (Sankyuuichi) Gaiku,' will feature six young artists with connections to the Shonan Fujisawa area. It will open on 24 October at Fujisawa Meiten Building in Minamifujisawa, Fujisawa.
+The exhibition, 'Shinseiki 391 (Sankyuichi) Gaiku,' will feature six young artists with connections to the Shonan Fujisawa area. It will open on 24 October at Fujisawa Meiten Building in Minamifujisawa, Fujisawa.
 

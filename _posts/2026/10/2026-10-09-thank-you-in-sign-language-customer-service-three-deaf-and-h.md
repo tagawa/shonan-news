@@ -12,5 +12,5 @@ lede: Three deaf and hard-of-hearing members of UD Entertainment, based in Akash
 guid: guid:https://www.townnews.co.jp/0605/2026/10/09/856331.html
 ---
 
-Ouka, 26, who is deaf, and COCOA, 17, and Rinka, 13, who are hard of hearing, belong to UD Entertainment, which promotes sign-language dance and is represented by Jin Kitamura. They took on customer service using sign language.
+Oka, 26, who is deaf, and COCOA, 17, and Rinka, 13, who are hard of hearing, belong to UD Entertainment, which promotes sign-language dance and is represented by Jin Kitamura. They took on customer service using sign language.
 

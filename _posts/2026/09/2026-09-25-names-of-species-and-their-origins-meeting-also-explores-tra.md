@@ -13,5 +13,5 @@ lede: On 4 October (Sun) at Hayama Shiosai Park's Shiomi..., a meeting will exam
 guid: guid:https://www.townnews.co.jp/0503/2026/09/25/854083.html
 ---
 
-The event will discuss how species names, such as the deep-sea fish 'Mitsukurienaga-chouchin-ankou' found in Sagami Bay, have unique origins and histories. It will be held on 4 October (Sun) at Hayama Shiosai Park within the Shiomi... location, and will also cover learning about traces of natural disasters.
+The event will discuss how species names, such as the deep-sea fish 'Mitsukurienaga-chochin-anko' found in Sagami Bay, have unique origins and histories. It will be held on 4 October (Sun) at Hayama Shiosai Park within the Shiomi... location, and will also cover learning about traces of natural disasters.
 

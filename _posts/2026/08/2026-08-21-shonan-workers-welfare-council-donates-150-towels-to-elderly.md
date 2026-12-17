@@ -11,5 +11,5 @@ lede: Shonan Regional Workers’ Welfare Council donated 150 unused towels to el
 guid: guid:https://www.townnews.co.jp/0601/2026/08/14/848881.html
 ---
 
-The Shonan Regional Workers’ Welfare Council, chaired by Miyagi Hiroyuki and made up of labor unions from Fujisawa, Chigasaki, and Samukawa, donated 150 unused towels to the Koureikyo Fujisawa District Welfare Facilities Liaison on the 5th. The donation was presented at a social gathering held the same day. Council members said they intend to continue supporting the local community.
+The Shonan Regional Workers’ Welfare Council, chaired by Miyagi Hiroyuki and made up of labor unions from Fujisawa, Chigasaki, and Samukawa, donated 150 unused towels to the Koreikyo Fujisawa District Welfare Facilities Liaison on the 5th. The donation was presented at a social gathering held the same day. Council members said they intend to continue supporting the local community.
 

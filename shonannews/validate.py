@@ -40,6 +40,18 @@ CLOSING_DASH = re.compile(r"\s*(?:\u2014|\u2013|--)\s*(?=[\u2019\u201d)\]]|['\"]
 # has a macron (pinned in tests/test_names.py), so there are no exceptions.
 LONG_VOWEL = str.maketrans("\u014d\u016b\u014c\u016a", "ouOU")
 ACCENTED_WORD = re.compile(r"\w*[^\W\d_A-Za-z]\w*")
+# A long vowel spelt "ou" or "uu" in a word made only of Hepburn-shaped syllables ("Kousaka" for
+# 香坂, 2026-12-17), so English with a non-Hepburn letter run ("Council") is never one. Not inside a
+# web or email address. See the backend spec, "Long vowel folding".
+HEPBURN_WORD = re.compile(r"(?:(?:kk|ss|tt|pp|tch)?(?:sh|ch|ts|[kgsztdnhbpmrwfjy])?y?[aiueo]|n)+")
+WAPURO_CANDIDATE = re.compile(r"(?<![\w/.@])[A-Za-z]+(?![\w/@]|\.\w)")
+# Words with "ou" that are right as written: English that happens to be Hepburn-shaped, Japanese where
+# "ou" spans two parts (井上 Inoue, 早雲 Soun), and official spellings (刀剣乱舞 Touken Ranbu).
+# Chosen on live posts before 2026-11-01 (docs/ou-sweep-criteria.md); add any word wrongly folded.
+OU_CORRECT = {word + plural for word in ("house", "housewife", "you", "foundation", "outside", "outage", "route",
+                                          "routine", "mountain", "fountain", "youtube") for plural in ("", "s")}
+OU_CORRECT |= {"inoue", "onoue", "yamanouchi", "yokouchi", "horinouchi", "hiranouchi", "ouchi", "oura", "soun",
+               "touken", "makuuchi", "fukuura"}  # 幕内 and 福浦: "uu" spanning two parts
 
 # Only the month and day survive; the model's own year is discarded because it was
 # wrong in almost every measured miss (2020 for a 2026 event), and source_date gives
@@ -138,9 +150,24 @@ def _fold_long_vowels(text):
     return ACCENTED_WORD.sub(fold, text)
 
 
+def _fold_wapuro(text):
+    def fold(match):
+        word = match.group(0)
+        lower = word.lower()
+        # Lower case or capitalised only: an all-capitals or styled name ("KOUGEI EXPO") is the organiser's own.
+        if not word[1:].islower() or ("ou" not in lower and "uu" not in lower) or lower in OU_CORRECT \
+                or not HEPBURN_WORD.fullmatch(lower):
+            return word
+        folded = lower.replace("ou", "o").replace("uu", "u")
+        return folded.capitalize() if word[0].isupper() else folded
+
+    return WAPURO_CANDIDATE.sub(fold, text)
+
+
 def _clean(text, source):
     # Respelt before canonical names, so a canonical spelling is final.
-    return enforce_canonical(day_first(respell(_fold_long_vowels(_normalize_dashes(text)))), source).strip()
+    text = _fold_wapuro(_fold_long_vowels(_normalize_dashes(text)))
+    return enforce_canonical(day_first(respell(text)), source).strip()
 
 
 def _news_before(sentence, joins):

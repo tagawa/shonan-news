@@ -12,5 +12,5 @@ lede: The lecture 'Kusuri no Jozu na Nomikata Koza' will be held on October 8 (T
 guid: guid:https://www.townnews.co.jp/0605/2026/09/25/854245.html
 ---
 
-The event, titled 'Kusuri no Jozu na Nomikata Koza', is part of the Mibyou Center Nakai health lectures and is scheduled for October 8 (Thu) from 1:30 p.m. to 2:30 p.m. at Nakai Town Health and Welfare Center, Hina-kubo 104-1; the description lists the start of an eligibility note beginning with '対象は6...' but is cut off.
+The event, titled 'Kusuri no Jozu na Nomikata Koza', is part of the Mibyo Center Nakai health lectures and is scheduled for October 8 (Thu) from 1:30 p.m. to 2:30 p.m. at Nakai Town Health and Welfare Center, Hina-kubo 104-1; the description lists the start of an eligibility note beginning with '対象は6...' but is cut off.
 

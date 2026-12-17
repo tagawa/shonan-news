@@ -13,5 +13,5 @@ lede: A free inheritance seminar featuring lawyers, financial planners and other
 guid: guid:https://www.townnews.co.jp/0503/2026/10/09/856686.html
 ---
 
-Zushi Hayama Souzoku Partners, a group of professionals in law and real estate, is holding free seminars to address inheritance concerns such as tax savings, generating income and avoiding disputes in one stop.
+Zushi Hayama Sozoku Partners, a group of professionals in law and real estate, is holding free seminars to address inheritance concerns such as tax savings, generating income and avoiding disputes in one stop.
 

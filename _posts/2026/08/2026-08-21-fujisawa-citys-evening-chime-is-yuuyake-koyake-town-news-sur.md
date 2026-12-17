@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Fujisawa City’s Evening Chime Is “Yuuyake Koyake”; Town News Surveys Evening
+title: Fujisawa City’s Evening Chime Is “Yuyake Koyake”; Town News Surveys Evening
   Melodies
 date: 2026-08-21 06:44:42 +0900
 source_date: '2026-08-14 00:00:00 +0900'

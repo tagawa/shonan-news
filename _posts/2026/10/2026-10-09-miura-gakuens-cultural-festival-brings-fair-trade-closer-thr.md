@@ -13,5 +13,5 @@ lede: Miura Gakuen High School presented cultural festival projects on 3 October
 guid: guid:https://www.townnews.co.jp/0501/2026/10/09/856258.html
 ---
 
-Miura Gakuen High School, which aims to provide education rooted in the community, presented the results of industry-academia collaboration at its 'Sasarindou Festival' on 3 October. One project involved joint development with a local bakery and brought fair trade closer to people.
+Miura Gakuen High School, which aims to provide education rooted in the community, presented the results of industry-academia collaboration at its 'Sasarindo Festival' on 3 October. One project involved joint development with a local bakery and brought fair trade closer to people.
 

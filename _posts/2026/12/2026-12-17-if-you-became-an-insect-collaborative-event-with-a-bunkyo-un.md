@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'If You Became an Insect: Collaborative Event with a Bunkyo University Seminar
-  at Shonandai Culture Centre Children''s Museum on 19 and 20'
+  at Shonandai Culture Centre Children''s Museum on 19 and 20 December'
 date: 2026-12-17 04:08:32 +0900
 source_date: '2026-12-17 00:00:00 +0900'
 source_url: https://www.townnews.co.jp/0601/2026/12/17/866810.html

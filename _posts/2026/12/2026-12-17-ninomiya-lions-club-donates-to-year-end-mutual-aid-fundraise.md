@@ -14,5 +14,5 @@ lede: The Ninomiya Lions Club donated 30,000 yen to the Ninomiya Town Council of
 guid: guid:https://www.townnews.co.jp/0605/2026/12/17/867605.html
 ---
 
-On 9 December, the Ninomiya Lions Club, led by President Masahiro Kousaka, donated 30,000 yen to the Ninomiya Town Council of Social Welfare for its year-end mutual aid fundraiser. The club has continued this community contribution initiative since its founding.
+On 9 December, the Ninomiya Lions Club, led by President Masahiro Kosaka, donated 30,000 yen to the Ninomiya Town Council of Social Welfare for its year-end mutual aid fundraiser. The club has continued this community contribution initiative since its founding.
 

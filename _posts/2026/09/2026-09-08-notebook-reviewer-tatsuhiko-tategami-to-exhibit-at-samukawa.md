@@ -12,5 +12,5 @@ lede: Tatsuhiko Tategami will exhibit a booth at the Samukawa Orange Festa demen
 guid: link:http://shonan.keizai.biz/headline/3579/
 ---
 
-Notebook critic Tatsuhiko Tategami, who is from Chigasaki City, will set up a booth called "Oboeteiru Techou" at the Samukawa Orange Festa, a dementia awareness event held in conjunction with September's dementia month. The event takes place in the sub-arena of Shinko Sports Samukawa Arena (Samukawa General Gymnasium) in Miyama, Samukawa Town. The festival is part of annual efforts to raise public awareness about dementia.
+Notebook critic Tatsuhiko Tategami, who is from Chigasaki City, will set up a booth called "Oboeteiru Techo" at the Samukawa Orange Festa, a dementia awareness event held in conjunction with September's dementia month. The event takes place in the sub-arena of Shinko Sports Samukawa Arena (Samukawa General Gymnasium) in Miyama, Samukawa Town. The festival is part of annual efforts to raise public awareness about dementia.
 

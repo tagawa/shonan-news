@@ -12,5 +12,5 @@ lede: Ogawa Hidenori Tax Office in Kamakura City urges early estate planning to 
 guid: guid:https://www.townnews.co.jp/0503/2026/08/28/850220.html
 ---
 
-Many families assume "we will be fine" and make no preparations, but sudden inheritance can create unexpected tax liabilities and a shortage of cash for payments, risking family conflict, or "souzoku." The tax office recommends using tools such as wills, lifetime gifts, and appropriate tax consultations to spread decisions over time and reduce the chance of dispute. Proactive measures help ensure fair distribution and liquidity for tax payments rather than forcing heirs into conflict after a death.
+Many families assume "we will be fine" and make no preparations, but sudden inheritance can create unexpected tax liabilities and a shortage of cash for payments, risking family conflict, or "sozoku." The tax office recommends using tools such as wills, lifetime gifts, and appropriate tax consultations to spread decisions over time and reduce the chance of dispute. Proactive measures help ensure fair distribution and liquidity for tax payments rather than forcing heirs into conflict after a death.
 

@@ -8,6 +8,8 @@
 #   python3 -m scripts.gazetteer snapshot   writes docs/gazetteer-snapshot.json (feed bodies; never upload)
 #   python3 -m scripts.gazetteer flag [YYYY-MM-DD]
 #       checks the snapshot's posts dated that day or later (default: the newest day) against their sources
+#   python3 -m scripts.gazetteer post <part of a file name>...   prints live posts
+#   python3 -m scripts.gazetteer find <regex>...                 lists live posts whose text matches
 
 import csv
 import datetime
@@ -317,5 +319,48 @@ def show_posts():
     print(post_report(posts_in_tarball(_get(f"https://codeload.github.com/{REPO}/tar.gz/refs/heads/main")), sys.argv[2:]))
 
 
+FIND_FIELDS = ("title", "lede", "body", *POST_FIELDS)
+
+
+def _matches(pattern, text):
+    # As written first, so a search for a full-width or odd character still finds it, then normalised,
+    # since feeds write some digits full width and some dates with Kangxi radicals.
+    for form in (text, unicodedata.normalize("NFKC", text)):
+        found = [(form, match) for match in pattern.finditer(form)]
+        if found:
+            return found
+    return []
+
+
+def find_report(posts, patterns):
+    lines = []
+    for pattern in patterns:
+        compiled = re.compile(pattern, re.MULTILINE)
+        hits, matched = [], set()
+        for post in sorted(posts.values(), key=lambda p: p["path"]):
+            for field in FIND_FIELDS:
+                for text, match in _matches(compiled, post.get(field) or ""):
+                    start, end = match.span()
+                    context = f"{text[max(0, start - 40):start]}[{match.group()}]{text[end:end + 40]}"
+                    hits.append(f"{post['path'].rsplit('/', 1)[-1]} | {field} | {' '.join(context.split())}")
+                    matched.add(post["path"])
+        # The number searched is always printed, so an empty search cannot pass for a clean one.
+        lines.append(f"== {pattern}: {len(matched)} of {len(posts)} live posts, {len(hits)} match(es)")
+        lines += hits or [f"(searched {', '.join(FIND_FIELDS)})"]
+    return "\n".join(lines)
+
+
+def show_matches():
+    if len(sys.argv) < 3:
+        sys.exit("find needs a regular expression, such as 'Labour Hall' or '(?i)kousaka'")
+    for pattern in sys.argv[2:]:
+        try:
+            re.compile(pattern)
+        except re.error as error:
+            sys.exit(f"{pattern} is not a valid regular expression: {error}")
+    print(find_report(posts_in_tarball(_get(f"https://codeload.github.com/{REPO}/tar.gz/refs/heads/main")), sys.argv[2:]))
+
+
 if __name__ == "__main__":
-    {"build": build, "snapshot": snapshot, "flag": flag_snapshot, "post": show_posts}[sys.argv[1]]()
+    {"build": build, "snapshot": snapshot, "flag": flag_snapshot, "post": show_posts,
+     "find": show_matches}[sys.argv[1]]()

@@ -1,7 +1,7 @@
 {
   "https://kamakura.keizai.biz/rss.xml": {
-    "etag": "\"1c5d-662da25007fc3\"",
-    "modified": "Thu, 17 Dec 2026 20:22:03 GMT",
+    "etag": "\"1c5d-662e9a6a895a6\"",
+    "modified": "Fri, 18 Dec 2026 14:52:03 GMT",
     "processed": [
       "link:http://kamakura.keizai.biz/headline/566/",
       "link:http://kamakura.keizai.biz/headline/567/",
@@ -20,8 +20,8 @@
     ]
   },
   "https://shonan.keizai.biz/rss.xml": {
-    "etag": "\"1cc6-662da2fbbecd9\"",
-    "modified": "Thu, 17 Dec 2026 20:25:03 GMT",
+    "etag": "\"1cc6-662e9b167b96b\"",
+    "modified": "Fri, 18 Dec 2026 14:55:03 GMT",
     "processed": [
       "link:http://shonan.keizai.biz/headline/3552/",
       "link:http://shonan.keizai.biz/headline/3553/",
@@ -761,7 +761,7 @@
   },
   "https://www.townnews.co.jp/0503/index.xml": {
     "etag": null,
-    "modified": "Thu, 17 Dec 2026 15:48:46 GMT",
+    "modified": "Fri, 18 Dec 2026 02:41:55 GMT",
     "processed": [
       "guid:https://www.townnews.co.jp/0503/2026/08/06/848526.html",
       "guid:https://www.townnews.co.jp/0503/2026/08/14/846778.html",
@@ -1891,7 +1891,7 @@
   },
   "https://www.townnews.co.jp/0603/index.xml": {
     "etag": null,
-    "modified": "Thu, 17 Dec 2026 15:56:23 GMT",
+    "modified": "Fri, 18 Dec 2026 00:54:33 GMT",
     "processed": [
       "guid:https://www.townnews.co.jp/0603/2026/08/28/849852.html",
       "guid:https://www.townnews.co.jp/0603/2026/08/28/849853.html",
@@ -2902,8 +2902,8 @@
     ]
   },
   "https://yokosuka.keizai.biz/rss.xml": {
-    "etag": "\"1b03-662da2fbaa1d3\"",
-    "modified": "Thu, 17 Dec 2026 20:25:03 GMT",
+    "etag": "\"1b03-662e9b169cf79\"",
+    "modified": "Fri, 18 Dec 2026 14:55:03 GMT",
     "processed": [
       "link:http://yokosuka.keizai.biz/headline/1662/",
       "link:http://yokosuka.keizai.biz/headline/1663/",
@@ -2932,8 +2932,8 @@
     ]
   },
   "https://zushi-hayama.keizai.biz/rss.xml": {
-    "etag": "\"1c3c-662da2fb95858\"",
-    "modified": "Thu, 17 Dec 2026 20:25:03 GMT",
+    "etag": "\"1bac-662e9b16417d1\"",
+    "modified": "Fri, 18 Dec 2026 14:55:03 GMT",
     "processed": [
       "link:http://zushi-hayama.keizai.biz/headline/1093/",
       "link:http://zushi-hayama.keizai.biz/headline/1094/",
@@ -2973,7 +2973,8 @@
       "link:https://zushi-hayama.keizai.biz/headline/1119/",
       "link:https://zushi-hayama.keizai.biz/headline/1120/",
       "link:https://zushi-hayama.keizai.biz/headline/1121/",
-      "link:https://zushi-hayama.keizai.biz/headline/1122/"
+      "link:https://zushi-hayama.keizai.biz/headline/1122/",
+      "link:https://zushi-hayama.keizai.biz/headline/1123/"
     ]
   },
   "merge_shadow": [
@@ -3932,7 +3933,6 @@
     }
   ],
   "posted_source_descriptions": [
-    "2b22d656df690bca",
     "eacb314d814edc19",
     "9db4ff1ba377ef0a",
     "24ca4a55e1b81a06",
@@ -4681,10 +4681,10 @@
     "1e12d575c9e5d582",
     "84251f16f6013b2b",
     "183195fe4369ff98",
-    "146261da883c1c34"
+    "146261da883c1c34",
+    "ae4e98935355fe19"
   ],
   "posted_source_titles": [
-    "\u6c34\u304c\u51fa\u306a\u3044\u3068\u304d\u3001\u3069\u3046\u5b88\u308b\uff1f\u707d\u5bb3\u6642\u306e\u53e3\u8154\u30b1\u30a2 \u938c\u5009\u5e02\u6b6f\u79d1\u533b\u5e2b\u4f1a\u30fb\u6a80\u4e0a\u4f1a\u9577\u306b\u805e\u304f",
     "\u9db4\u5ca1\u516b\u5e61\u5bae\u5883\u5185\u306711\u670815\u65e5\u306b\u796d\u3070\u3084\u3057\u5927\u4f1a\u958b\u50ac",
     "\u9db4\u5ca1\u516b\u5e61\u5bae\u306b\u65b0\u6749\u6238\u7d75 \u685c\u30fb\u84ee\u30fb\u7261\u4e39\u306e\uff13\u90e8\u4f5c",
     "\u6df1\u6ca2\u4e2d\u5b66\u6821\u8fd1\u85e4\u53cb\u83ef\u3055\u3093 \u6587\u5316\u8ca1\u30dd\u30b9\u30bf\u30fc\u6700\u512a\u79c0\u8cde 10\u65e5\u304b\u3089\u5730\u4e0b\u30ae\u30e3\u30e9\u30ea\u30fc\u3067\u5c55\u793a",
@@ -5433,6 +5433,7 @@
     "\u5e73\u585a\u5e02 \u81ea\u52d5\u904b\u8ee2\u30d0\u30b9\u3001\u5b9f\u8a3c\u904b\u884c \u4e88\u7d04\u4e0d\u8981\u3001\u7acb\u3061\u5e2d\u53ef\u80fd\u306b",
     "\u5065\u5eb7\u7d4c\u55b6\u5927\u8cde \u5e78\u53cb\u9020\u5712\u571f\u6728\u304c\u65e5\u672c\u4e00 \u793e\u54e1\u306e\u58f0\u62fe\u3044\u4e0a\u3052\u53d7\u8cde",
     "\u4e8c\u5bae\u30d6\u30e9\u30f3\u30c9 10\u54c1\u76ee\u304c\u65b0\u305f\u306b\u8a8d\u5b9a \u5730\u57df\u306e\u9b45\u529b\u3092\u767a\u4fe1",
-    "\u3010\u5bc4\u7a3f\u3011\u5730\u57df\u306e\u3064\u306a\u304c\u308a\u3092\u6b21\u306e\u4e16\u4ee3\u3078 \u4e8c\u5bae\u753a\u3067\u5927\u5c71\u56c3\u5b50\u3092\u4f1d\u627f\u3059\u308b\u300c\u5143\u753a\u5317\u796d\u56c3\u5b50\u4fdd\u5b58\u4f1a\u300d \u30bf\u30a6\u30f3\u30cb\u30e5\u30fc\u30b9\u5e02\u6c11\u30e9\u30a4\u30bf\u30fc\u300c\u76f8\u6a21\u56fd\u795e\u793e\u796d\u793c\uff0f\u6dfb\u7530\u609f\u90ce\u300d"
+    "\u3010\u5bc4\u7a3f\u3011\u5730\u57df\u306e\u3064\u306a\u304c\u308a\u3092\u6b21\u306e\u4e16\u4ee3\u3078 \u4e8c\u5bae\u753a\u3067\u5927\u5c71\u56c3\u5b50\u3092\u4f1d\u627f\u3059\u308b\u300c\u5143\u753a\u5317\u796d\u56c3\u5b50\u4fdd\u5b58\u4f1a\u300d \u30bf\u30a6\u30f3\u30cb\u30e5\u30fc\u30b9\u5e02\u6c11\u30e9\u30a4\u30bf\u30fc\u300c\u76f8\u6a21\u56fd\u795e\u793e\u796d\u793c\uff0f\u6dfb\u7530\u609f\u90ce\u300d",
+    "\u9017\u5b50\u306e\u304a\u306f\u304e\u5c02\u9580\u5e97\u300c\u83d3\u5320\u304b\u3089\u304f\u3055\u300d\u304c\u79fb\u8ee2 \u30a4\u30fc\u30c8\u30a4\u30f3\u3067\u30a2\u30a4\u30b9\u3042\u3093\u6700\u4e2d\u3082"
   ]
 }

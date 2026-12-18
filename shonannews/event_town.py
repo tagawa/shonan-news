@@ -23,6 +23,10 @@ JAPANESE_NAMES = {places.short_name(ja): en for en, ja in places.MUNICIPALITIES.
 # comes from or is based.
 NOT_THE_VENUE_JA = re.compile(r"在住|出身|拠点")
 CLAUSE = re.compile(r"[、。()]")
+# The source title's version: also a pupil's school year (羽鳥小6年), but not a run of years
+# (高校3年連続) or an anniversary (開校3年). Titles separate clauses with spaces too.
+HOME_JA = re.compile(r"在住|出身|拠点|(?:[小中高]|小学校|中学校|高校)\d年(?=[生の・]|$)")
+TITLE_CLAUSE = re.compile(r"[\s、。()]+")
 # Somewhere outside the twelve towns: another prefecture or Tokyo, or a Kanagawa municipality
 # outside the area. An event there is often a local team or artist travelling.
 OUTSIDE = re.compile(
@@ -49,10 +53,18 @@ def find(title, lede, summary, source_title, towns, description=""):
     # one taking part in something far away.
     if NAMED.search(english):
         return None
-    candidates = _japanese_towns(source_title, towns)
+    candidates = _japanese_towns(_away_from_home(source_title), towns)
     if candidates:
         return candidates[0] if len(candidates) == 1 else None
+    # As above: the source title's only town is someone's home.
+    if _japanese_towns(source_title, towns):
+        return None
     return _description_town(description, towns)
+
+
+def _away_from_home(source_title):
+    text = unicodedata.normalize("NFKC", source_title or "")
+    return " ".join(clause for clause in TITLE_CLAUSE.split(text) if not HOME_JA.search(clause))
 
 
 def _description_town(description, towns):

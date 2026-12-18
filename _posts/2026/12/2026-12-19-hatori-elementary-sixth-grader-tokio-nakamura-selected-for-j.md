@@ -9,7 +9,6 @@ source_title: 羽鳥小６年 中村時夫さん　ジュニア選抜選手に�
 source_name: タウンニュース（藤沢）
 event_date: '2026-12-26'
 label: sport
-town: Fujisawa
 lede: Tokio Nakamura of Hatori Elementary will play his first national game at Meiji
   Jingu on the 26th (Sat).
 guid: guid:https://www.townnews.co.jp/0601/2026/12/19/868171.html

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Zushi Ohagi Shop 'Kasho Karakusa' Relocates, Adds Ice Cream and Anko Monaka
-  for Dine-In
+title: Zushi Ohagi Shop 'Kasho Karakusa' Relocates, Adds Ice Cream Monaka for
+  Dine-In
 date: 2026-12-19 00:20:22 +0900
 source_date: '2026-12-18 19:34:48 +0900'
 source_url: https://zushi-hayama.keizai.biz/headline/1123/
@@ -15,5 +15,5 @@ lede: '''Kasho Karakusa,'' an ohagi specialty shop, reopened at a new location n
 guid: link:https://zushi-hayama.keizai.biz/headline/1123/
 ---
 
-'Kasho Karakusa,' located in Zushi 2, Zushi City, reopened at its new spot on 9 December. The shop also offers ice cream and anko monaka for dine-in.
+'Kasho Karakusa,' located in Zushi 2, Zushi City, reopened at its new spot on 9 December. The shop also offers monaka wafers filled with ice cream and anko for dine-in.
 

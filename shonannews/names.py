@@ -128,6 +128,10 @@ CANONICAL = {
     # (nta.go.jp/taxes/kids/sakubun/koko/r08). Published as "Honmyo" on 2026-12-18, fixed by hand.
     # Keyed on the full name, since 本名 alone is the everyday word for a real name.
     "本名琳": "Honna",
+    # One sweet, a monaka filled with ice cream and anko, published as two on 2026-12-19 and fixed by
+    # hand. Keyed on the whole compound, since アイスとあん最中 is two. Lower case, as a common noun, and
+    # more than one word, so it acts only through MISREADINGS.
+    "アイスあん最中": "ice cream monaka with anko",
 }
 
 # Wrong readings of a CANONICAL name that are too far from it to be near misses, or more than
@@ -175,6 +179,7 @@ MISREADINGS = {
     "大楠": ("Okusu", "Oogusu"),
     "聖トマ学園": ("Seito Gakuen",),
     "本名琳": ("Honmyo",),
+    "アイスあん最中": ("ice cream and anko monaka",),
 }
 
 # Keys whose name is too short for the near-miss pass to be safe: only their MISREADINGS are rewritten.

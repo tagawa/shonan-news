@@ -8,7 +8,6 @@ source_url: https://www.townnews.co.jp/0601/2026/12/04/864946.html
 source_title: 辻堂在住宮川さん　映画『プリズム』全国へ　来年３月公開、初のオリジナル作品
 source_name: タウンニュース（藤沢）
 event_date: '2027-03-05'
-town: Fujisawa
 lede: The film 'Prism,' planned and produced by Tsujido resident Muneo Miyagawa, will
   open nationwide on 5 March.
 guid: guid:https://www.townnews.co.jp/0601/2026/12/04/864946.html

@@ -11,5 +11,5 @@ lede: Shonan Eboshiza will hold information sessions on 6 (Wed) and 10 January (
 guid: guid:https://www.townnews.co.jp/0603/2026/12/11/865713.html
 ---
 
-The Shonan amateur theatre troupe Shonan Eboshiza is recruiting 100 performers and staff for its original play 'Ooka Sabaki 2027', scheduled for April 2027. Information sessions will be held on 6 January (Wed) and 10 January (Sun).
+The Shonan amateur theatre troupe Shonan Eboshiza is recruiting 100 performers and staff for its original play 'Oka Sabaki 2027', scheduled for April 2027. Information sessions will be held on 6 January (Wed) and 10 January (Sun).
 

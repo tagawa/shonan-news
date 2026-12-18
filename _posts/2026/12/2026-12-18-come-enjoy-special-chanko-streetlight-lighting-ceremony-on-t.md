@@ -13,5 +13,5 @@ lede: A streetlight lighting ceremony will be held on 25 December (Fri) at Haray
 guid: guid:https://www.townnews.co.jp/0601/2026/12/18/866845.html
 ---
 
-The Shonandai Shopping Association Federation, chaired by Shigeo Mogami, will hold the ceremony at Haraya Park, Shonan 2-26-14. The park is a three-minute walk from the west exit of Shonandai Station, near the DAISO Fujisawa Shonandai store.
+The Shonandai Shopping Association Federation, chaired by Shigeo Mogami, will hold the ceremony at Haraya Park, Shonandai 2-26-14. The park is a three-minute walk from the west exit of Shonandai Station, near the DAISO Fujisawa Shonandai store.
 

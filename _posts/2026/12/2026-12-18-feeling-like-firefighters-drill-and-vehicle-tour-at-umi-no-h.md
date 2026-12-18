@@ -14,5 +14,5 @@ lede: A fire evacuation drill and fire vehicle viewing took place on 26 November
 guid: guid:https://www.townnews.co.jp/0605/2026/12/18/866645.html
 ---
 
-At Umi no Hoshi Kindergarten, operated by Seito Gakuen in Ninomiya, 45 children took part in a fire evacuation drill and viewed fire engines and an ambulance.
+At Umi no Hoshi Kindergarten, operated by Sei Toma Gakuen in Ninomiya, 45 children took part in a fire evacuation drill and viewed fire engines and an ambulance.
 

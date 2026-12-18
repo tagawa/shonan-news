@@ -155,10 +155,12 @@ def _fold_wapuro(text):
         word = match.group(0)
         lower = word.lower()
         # Lower case or capitalised only: an all-capitals or styled name ("KOUGEI EXPO") is the organiser's own.
-        if not word[1:].islower() or ("ou" not in lower and "uu" not in lower) or lower in OU_CORRECT \
-                or not HEPBURN_WORD.fullmatch(lower):
+        if not word[1:].islower() or not HEPBURN_WORD.fullmatch(lower):
             return word
-        folded = lower.replace("ou", "o").replace("uu", "u")
+        # A name's leading "Oo" is one long o (大野 "Oono"), dropped first so 大浦 "Ooura" ends as "Oura".
+        folded = lower[1:] if word.startswith("Oo") else lower
+        if folded not in OU_CORRECT:
+            folded = folded.replace("ou", "o").replace("uu", "u")
         return folded.capitalize() if word[0].isupper() else folded
 
     return WAPURO_CANDIDATE.sub(fold, text)

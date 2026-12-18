@@ -245,6 +245,17 @@ def _event_date(result, title, description, source_date) -> tuple[str | None, st
     return derived.isoformat(), None
 
 
+def _name_title_month(title: str, event_date: str | None) -> str:
+    # "Illuminations on 19 and 20" (live 2026-12-18) names no month. The event date supplies it when
+    # it is the first of the two days. See the backend spec, "Month in a title".
+    days = re.search(r"\bon (\d{1,2}) and (\d{1,2})$", title)
+    if not days or not event_date:
+        return title
+    start = date.fromisoformat(event_date)
+    first, last = int(days.group(1)), int(days.group(2))
+    return f"{title} {start:%B}" if first == start.day and first < last else title
+
+
 def _derive_source_date(entry, run_time):
     parsed = entry.get("published_parsed")
     if parsed is None:
@@ -442,6 +453,7 @@ def run(feed_url, source_name, state_path, posts_dir, parse_fn, create_fn, now_f
         result.summary = weekdays.restore_weekdays(result.summary, source, source_date)
 
         event_date, on_until = _event_date(result, model_title, model_description, source_date)
+        result.title = _name_title_month(result.title, event_date)
         dropped_event_date = None
         if _unannounced(event_date, result.lede, source_date):
             logger.warning("Dropping %s's event date %s: the lede announces nothing ahead", key, event_date)

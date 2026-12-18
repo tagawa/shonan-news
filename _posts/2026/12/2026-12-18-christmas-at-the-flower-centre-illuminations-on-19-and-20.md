@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 'Christmas at the Flower Centre: Illuminations on 19 and 20'
+title: 'Christmas at the Flower Centre: Illuminations on 19 and 20 December'
 date: 2026-12-18 03:07:52 +0900
 source_date: '2026-12-18 00:00:00 +0900'
 source_url: https://www.townnews.co.jp/0602/2026/12/18/866827.html

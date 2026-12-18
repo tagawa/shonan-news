@@ -40,6 +40,7 @@ RE = re.compile(
 RE_ENDINGS = {None: "re", "s": "res", "ed": "red", "ing": "ring", "goer": "regoer", "goers": "regoers"}
 LENGTH = re.compile(r"(?:(?<=\d)|(?<=\d )|(?<=\d-)|(?<=square )|(?<=cubic ))meters?\b", re.I)
 WORDS = {
+    "aging": "ageing",
     "canceled": "cancelled", "canceling": "cancelling", "cancelation": "cancellation",
     "traveled": "travelled", "traveling": "travelling", "traveler": "traveller", "travelers": "travellers",
     "signaled": "signalled", "signaling": "signalling", "modeled": "modelled", "modeling": "modelling",

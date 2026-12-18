@@ -118,6 +118,16 @@ CANONICAL = {
     "社会を明るくする運動": "Movement for a Brighter Society",
     # Fujisawa's 鵠南小学校, read こうなん. Published as "Kounan" on 2026-12-15, fixed by hand.
     "鵠南": "Konan",
+    # Yokosuka's 大楠 area and mountain, read オオグス (大楠山 in an NDL title, 大楠中学校 in CiNii Books,
+    # and the local おおぐすバナナ). "Okusu" in four live posts, 2026-09-02 to 2026-12-18, fixed by hand.
+    "大楠": "Ogusu",
+    # Ninomiya school corporation named after St Thomas (聖 sei, トマ Toma). Published as "Seito Gakuen"
+    # on 2026-12-18, fixed by hand. More than one word, so it acts only through MISREADINGS.
+    "聖トマ学園": "Sei Toma Gakuen",
+    # Yokosuka High School student, read ほんな りん in the National Tax Agency's winners list
+    # (nta.go.jp/taxes/kids/sakubun/koko/r08). Published as "Honmyo" on 2026-12-18, fixed by hand.
+    # Keyed on the full name, since 本名 alone is the everyday word for a real name.
+    "本名琳": "Honna",
 }
 
 # Wrong readings of a CANONICAL name that are too far from it to be near misses, or more than
@@ -161,10 +171,15 @@ MISREADINGS = {
     "さきっ歩": ("Sakiho",),
     "横須賀市武": ("Musashi",),
     "社会を明るくする運動": ("Society for a Brighter Society",),
+    # "Okusu" shares only its first letter with "Ogusu"; "Oogusu" contains it. Neither is a near miss.
+    "大楠": ("Okusu", "Oogusu"),
+    "聖トマ学園": ("Seito Gakuen",),
+    "本名琳": ("Honmyo",),
 }
 
 # Keys whose name is too short for the near-miss pass to be safe: only their MISREADINGS are rewritten.
-MISREADINGS_ONLY = {"横須賀市武"}
+# "Honda" and "Honma" are near misses of "Honna".
+MISREADINGS_ONLY = {"横須賀市武", "本名琳"}
 
 # Places better known locally by their Japanese name: the first body mention of the English
 # name gets the local one in brackets, so a reader can ask the way or search for it. Keyed on

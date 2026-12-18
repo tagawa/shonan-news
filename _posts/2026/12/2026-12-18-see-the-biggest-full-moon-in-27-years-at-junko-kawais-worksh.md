@@ -1,6 +1,6 @@
 ---
 layout: post
-title: See the Biggest Full Moon in 27 Years at Junko Kawai's Workshop
+title: See the Biggest Full Moon of 2027 at Junko Kawai's Workshop
 date: 2026-12-18 03:05:38 +0900
 source_date: '2026-12-18 00:00:00 +0900'
 source_url: https://www.townnews.co.jp/0503/2026/12/18/867317.html

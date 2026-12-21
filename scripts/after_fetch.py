@@ -45,6 +45,7 @@ DOUBLED_WEEKDAY = re.compile(rf"\b(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day\b\W
                              rf"|\(({WEEKDAY})[^)]*\)\s*\(\1[^)]*\)")
 # Only this pair: 労働会館ホール came out as "Labour Hall Hall" (2026-12-11), while a sweep for any
 # doubled word fired falsely on 10 of 2,190 live posts (Waku Waku, "Senko-in in").
+# validate.HALL_HALL removes it since 2026-12-21; this stays as a guard on that code.
 HALL_HALL = re.compile(r"\bhall\s+hall\b", re.I)
 # One text each sweep must fire on, checked before any post is read: a sweep that cannot fire
 # would report every post clean.

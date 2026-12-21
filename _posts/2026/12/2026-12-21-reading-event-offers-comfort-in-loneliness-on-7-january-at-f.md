@@ -14,7 +14,7 @@ guid: guid:https://www.townnews.co.jp/0601/2026/12/21/868165.html
 venue_url: https://www.fujisawa-fplace.com
 ---
 
-The event, titled 'Blanche Soleil Festival: After All, You, My Beloved, Are Always Beside Me Like the Moon,' will be held on 7 January (Thu) at Fujisawa City Labour Hall Hall.
+The event, titled 'Blanche Soleil Festival: After All, You, My Beloved, Are Always Beside Me Like the Moon,' will be held on 7 January (Thu) at Fujisawa City Labour Hall.
 
 Official site: [F Place](https://www.fujisawa-fplace.com){:target="_blank" rel="noopener noreferrer"}
 

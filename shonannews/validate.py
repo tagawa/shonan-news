@@ -137,6 +137,11 @@ def japanese_runs(text):
     return runs
 
 
+# 藤沢市労働会館ホール came out as "Labour Hall Hall" twice (2026-12-11, 2026-12-21). Only this pair:
+# any doubled word would also hit correct text ("Waku Waku", "Senko-in in").
+HALL_HALL = re.compile(r"\b(hall)\s+hall\b", re.I)
+
+
 def _normalize_dashes(text):
     return PARENTHETICAL_DASH.sub(", ", CLOSING_DASH.sub("", EN_DASH_COMPOUND.sub("-", text)))
 
@@ -168,7 +173,7 @@ def _fold_wapuro(text):
 
 def _clean(text, source):
     # Respelt before canonical names, so a canonical spelling is final.
-    text = _fold_wapuro(_fold_long_vowels(_normalize_dashes(text)))
+    text = _fold_wapuro(_fold_long_vowels(HALL_HALL.sub(r"\1", _normalize_dashes(text))))
     return enforce_canonical(day_first(respell(text)), source).strip()
 
 

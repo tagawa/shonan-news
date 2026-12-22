@@ -32,7 +32,7 @@ sitemap: false
       <content type="html" xml:base="{{ post.url | absolute_url | xml_escape }}"><![CDATA[<p>Original article: <a href="{{ post.source_url | xml_escape }}">{{ post.source_title | xml_escape }}</a></p>
 {{ post.content | strip }}]]></content>
       <author>
-        <name>{{ site.author.name | default: site.author | default: "" | xml_escape }}</name>
+        <name>{{ site.title | xml_escape }}</name>
       </author>
     </entry>
   {% endfor %}

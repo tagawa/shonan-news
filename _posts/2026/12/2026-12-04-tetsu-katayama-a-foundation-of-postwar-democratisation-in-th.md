@@ -8,7 +8,6 @@ source_url: https://www.townnews.co.jp/0601/2026/12/04/864943.html
 source_title: 戦後民主化の礎、片山哲に光　名誉市民第１号、22日から企画展
 source_name: タウンニュース（藤沢）
 event_date: '2026-12-22'
-label: exhibition
 town: Fujisawa
 lede: An exhibition about Tetsu Katayama will open on 22 December in Fujisawa City.
 guid: guid:https://www.townnews.co.jp/0601/2026/12/04/864943.html

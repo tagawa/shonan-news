@@ -14,7 +14,7 @@ What's on panel first. See the frontend spec, "Areas", "Area news pages".
 {% if unnamed_town %}<p class="area-towns">{{ area.towns | join: ", " | escape }}</p>{% endif %}
 {% include area-pills.html label="News by area" current=area.slug %}
 {% if area_posts.size > 0 %}
-{% include news-days.html posts=area_posts datelines=false %}
+{% include news-days.html posts=area_posts datelines=false level=2 %}
 {% else %}
 <p>Nothing new in the past week.</p>
 {% endif %}

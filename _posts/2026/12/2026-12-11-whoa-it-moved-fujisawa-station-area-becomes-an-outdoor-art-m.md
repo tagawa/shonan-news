@@ -6,7 +6,6 @@ source_date: '2026-12-11 00:00:00 +0900'
 source_url: https://www.townnews.co.jp/0601/2026/12/11/865999.html
 source_title: ｢うわっ、動いた｣　藤沢駅前が屋外美術館に
 source_name: タウンニュース（藤沢）
-label: exhibition
 place_photo: fujisawa-station.jpg
 lede: Statue performers appeared on the 5th and 6th at Sun Pearl Square by the north
   exit of Fujisawa Station.

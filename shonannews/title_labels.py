@@ -1,5 +1,5 @@
 # Subject labels set by code from the Japanese source title, then the English title for music, only where the model gave none.
-# Backend spec, "Labels set by code (2026-11-20)". Tuned in docs/label-candidates-criteria.md, rounds 4 and 5;
+# Backend spec, "Labels set by code (2026-11-20)". Tuned in docs/label-candidates-criteria.md, rounds 4, 5 and 8;
 # the prompt is not used for these because a measured music sentence made the model's names and facts worse.
 import re
 import unicodedata
@@ -28,7 +28,13 @@ MUSIC_FESTIVAL_EN = re.compile(r"\b(music|concert|choral|jazz|rock|reggae|taiko|
                                re.IGNORECASE)
 FESTIVAL_EN = re.compile(r"\b(festival|fest|fair|market|marche|flea|bazaar|beer garden|picnic|campaign)\w*\b", re.IGNORECASE)
 
-EXHIBITION = re.compile(r"展|ギャラリー|画廊|個展|美術館|アートフェス|アート展|写真家|浮世絵|作品(が|も)?(ずらり|並ぶ|一堂)")
+EXHIBITION = re.compile(r"展|ギャラリー|画廊|個展|アートフェス|浮世絵|作品(が|も)?(ずらり|並ぶ|一堂)")
+# An exhibition word names a show of anything (history, inventions, health stalls), so the title must also name art
+# (round 8 of docs/label-candidates-criteria.md). 画 and 書 leave out their other senses: 計画, 企画, 映画, 動画,
+# 図書館, 書店. A venue alone (美術館で) is not an exhibition word, only an art one.
+ART = re.compile(r"絵|描|(?<![計企映区録動])画(?![期像面])|写真|(?<!図)(?<!文)(?<!読)(?<!辞)(?<!証明)(?<!報告)(?<!教科)書(?![店籍類面館])|"
+                 r"彫|陶|工芸|造形|アート|アーティスト|美術|芸術|作品|作家|力作|個展|イラスト|人形|手しごと|市展|"
+                 r"親子展|兄妹展|二人展|三人展|グループ展|ギャラリー|画廊|浮世絵")
 # 展 also writes development, outlook and so on; and history, treasure, nature and trade displays, prizes, side
 # displays, Town News profile columns ("在住 79歳") and music in a gallery are not art shows.
 NOT_EXHIBITION = re.compile(r"発展|進展|展開|展望|出展|矯正展|親展|博物館|国宝|宝物|特別公開|ロボット|防災|フェア|即売|入選|入賞|"
@@ -56,7 +62,7 @@ def is_music_en(english_title: str) -> bool:
 
 def is_exhibition(source_title: str) -> bool:
     title = unicodedata.normalize("NFKC", source_title)
-    return bool(EXHIBITION.search(title)) and not NOT_EXHIBITION.search(title)
+    return bool(EXHIBITION.search(title) and ART.search(title)) and not NOT_EXHIBITION.search(title)
 
 
 def label(model_label: str | None, source_title: str, english_title: str = "") -> str | None:

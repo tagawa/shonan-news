@@ -1,12 +1,12 @@
 {% comment %}
-Posts grouped under source-date day headings, newest first: h3 days, h4 items, pictured items
-first within a day. include.posts is any array of posts; datelines=false leaves out each post's area
+Posts grouped under source-date day headings, newest first: days at include.level (default 3, under the
+home page's h2; area news pages pass 2, under their h1), items one level below, pictured items first within a day. include.posts is any array of posts; datelines=false leaves out each post's area
 link, for area pages. Shared by the home page and area pages. See the frontend spec, "Areas",
 "News list include".
-{% endcomment %}{% assign day_groups = include.posts | group_by_exp: "post", "post.source_date | default: post.date | date: '%Y-%m-%d'" | sort: "name" | reverse %}
+{% endcomment %}{% assign day_level = include.level | default: 3 %}{% assign item_level = day_level | plus: 1 %}{% assign day_groups = include.posts | group_by_exp: "post", "post.source_date | default: post.date | date: '%Y-%m-%d'" | sort: "name" | reverse %}
 {% for day in day_groups %}
     {% assign sorted_items = day.items | sort: "source_date" | reverse %}
-    {% capture day_heading %}<h3 class="day-heading"><time datetime="{{ day.name }}">{{ sorted_items.first.source_date | default: sorted_items.first.date | date: '%-d %B %Y' }}</time></h3>{% endcapture %}
+    {% capture day_heading %}<h{{ day_level }} class="day-heading"><time datetime="{{ day.name }}">{{ sorted_items.first.source_date | default: sorted_items.first.date | date: '%-d %B %Y' }}</time></h{{ day_level }}>{% endcapture %}
     {% comment %}Items showing a thumbnail first, each set still newest first. Decided by the thumbnail markup
     itself, so the order cannot disagree with what is shown. See the frontend spec, "Item anatomy".{% endcomment %}
     {% assign pictured_items = "" %}{% assign plain_items = "" %}
@@ -16,7 +16,7 @@ link, for area pages. Shared by the home page and area pages. See the frontend s
       {% capture item_html %}
       <article class="item">
         {% include item-labels.html event_date=post.event_date on_until=post.on_until label=post.label area=post_area %}
-        <h4 class="item-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h4>
+        <h{{ item_level }} class="item-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h{{ item_level }}>
         {% if thumb != "" %}<a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">{{ thumb }}</a>{% endif %}
         {% include japanese-title.html text=post.source_title url=post.source_url %}
         <p class="item-lede">{{ post.lede | default: post.excerpt | strip_html }}</p>

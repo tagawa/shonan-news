@@ -6,7 +6,6 @@ source_date: '2026-11-25 00:00:00 +0900'
 source_url: https://www.townnews.co.jp/0601/2026/11/25/863741.html
 source_title: 健康守る展示ずらり　アイパークでフェスタ
 source_name: タウンニュース（藤沢）
-label: exhibition
 lede: The ‘Shin-Shonan Well-Being Festa 2026’ was held on the 21st at Shonan iPark
   in Muraokahigashi.
 guid: guid:https://www.townnews.co.jp/0601/2026/11/25/863741.html

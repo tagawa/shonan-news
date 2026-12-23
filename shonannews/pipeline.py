@@ -226,12 +226,31 @@ def _competing_elsewhere(event_date: str | None, lede: str, source_date) -> bool
     return bool(event_date) and event_date > source_date.date().isoformat() and bool(AWAY.search(lede))
 
 
+# New Year's Day in words. 元日 needs a following word that fits, since 元 also means "former"
+# (元日本代表, 元日産社員). A closure on the day (元日を除く, 元日は休館) and last year's are not events.
+NEW_YEARS_DAY = re.compile(r"(?<!昨年)(?<!去年)(?<!昨年の)(?<!去年の)"
+                           r"(?:元旦|元日(?=[のにはがかもとや、。・,.()「」\s~〜\d]|まで|より|限定|午前|午後|早朝|$))"
+                           r"(?!を除|以外|は(?:休|定休|除)|のみ休|の?休)")
+
+
+def _with_new_years_day(title: str, description: str, model_month_day) -> tuple[str, str]:
+    # Writes 元日 as 1月1日, so every date rule below reads it. A source with a date in numerals is
+    # left alone unless the model chose 1 January, so a passing 元日 cannot compete with the event's
+    # own date. See the backend spec, "New Year's Day in words".
+    title, description = (unicodedata.normalize("NFKC", text) for text in (title, description))
+    source = f"{title}\n{description}"
+    if model_month_day != (1, 1) and (FULL_DATE.search(source) or DAY_WITH_WEEKDAY.search(source)):
+        return title, description
+    return NEW_YEARS_DAY.sub("1月1日", title), NEW_YEARS_DAY.sub("1月1日", description)
+
+
 def _event_date(result, title, description, source_date) -> tuple[str | None, str | None]:
     # Returns (event_date, on_until), never both. Only keep a date the source itself
     # states: the model's input is exactly this title and description, so an
     # uncorroborated day was invented, not read. A closing date (12月16日まで) ends the
     # chain rather than letting a later fallback take a closed day or a gallery talk as
     # the event. See the backend spec, "Closing date".
+    title, description = _with_new_years_day(title, description, result.event_month_day)
     month_day = (result.event_month_day or _single_source_month_day(title, description)
                  or _weekday_month_day(title, description, source_date)
                  or _earliest_month_day(title, description, source_date))

@@ -94,6 +94,8 @@ _NARRATING_VERB = (r"(?:says|said|notes|states|mentions|names|identifies|cites|l
 NARRATION = (
     # The source as the subject: "The title also notes", "the description names".
     re.compile(rf"\bthe {_SOURCE}(?: also| itself)? {_NARRATING_VERB}\b", re.I),
+    # Article only: "The announcement follows an agreement" is news.
+    re.compile(r"\bthe article follows\b", re.I),
     # The source as where something appears: "is named in the announcement", "was also mentioned".
     re.compile(rf"\b(?:named|mentioned|listed|cited|described|given|stated|quoted|specified|cut off) in the "
                rf"{_SOURCE}\b|\b(?:is|are|was|were) (?:also )?mentioned\b", re.I),

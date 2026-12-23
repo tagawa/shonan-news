@@ -12,5 +12,5 @@ lede: The Enzo Matsuri Bayashi Preservation Society preserves a traditional fest
 guid: guid:https://www.townnews.co.jp/0603/2026/12/23/868924.html
 ---
 
-The society, based at Shinmei Daijingu in Enzo, Chigasaki, passes down Enzo Matsuri Bayashi, designated an important intangible cultural property by Chigasaki City. The article follows the Chigasaki Ohayashi Festival and is by Town News citizen writer Goro Soeda, under the byline ‘Sagami no Kuni Shrine Festival.’
+The society, based at Shinmei Daijingu in Enzo, Chigasaki, passes down Enzo Matsuri Bayashi, designated an important intangible cultural property by Chigasaki City.
 

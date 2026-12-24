@@ -9,9 +9,9 @@ source_name: タウンニュース（平塚・大磯・二宮・中井）
 event_date: '2026-11-12'
 town: Oiso
 lede: Oiso Junior High School students wrapped pine trunks in straw mats on 12 November
-  at Meiji Memorial Oiso Garden.
+  at Meiji Kinen Oiso Residences and Gardens.
 guid: guid:https://www.townnews.co.jp/0605/2026/11/27/863635.html
 ---
 
-Students from Oiso Town-run Oiso Junior High School experienced wrapping pine trees in straw mats at Meiji Memorial Oiso Garden on 12 November. The work involves wrapping straw mats around pine trunks as a measure against pests, in preparation for winter.
+Students from Oiso Town-run Oiso Junior High School experienced wrapping pine trees in straw mats at Meiji Kinen Oiso Residences and Gardens on 12 November. The work involves wrapping straw mats around pine trunks as a measure against pests, in preparation for winter.
 

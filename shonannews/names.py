@@ -132,6 +132,12 @@ CANONICAL = {
     # hand. Keyed on the whole compound, since アイスとあん最中 is two. Lower case, as a common noun, and
     # more than one word, so it acts only through MISREADINGS.
     "アイスあん最中": "ice cream monaka with anko",
+    # The land ministry's own English title (mlit.go.jp/report/press/content/001367219.pdf). Two live
+    # posts had two other names, 2026-11-27 and 2026-12-24, fixed by hand.
+    "明治記念大磯邸園": "Meiji Kinen Oiso Residences and Gardens",
+    # A genus takes its scientific name; two live posts had the Japanese one, 2026-11-29 and
+    # 2026-12-24, fixed by hand.
+    "ベニクラゲ属": "genus Turritopsis",
 }
 
 # Wrong readings of a CANONICAL name that are too far from it to be near misses, or more than
@@ -180,6 +186,8 @@ MISREADINGS = {
     "聖トマ学園": ("Seito Gakuen",),
     "本名琳": ("Honmyo",),
     "アイスあん最中": ("ice cream and anko monaka",),
+    "明治記念大磯邸園": ("Meiji Memorial Oiso Villa Garden", "Meiji Memorial Oiso Garden"),
+    "ベニクラゲ属": ("genus Benikurage", "Benikurage genus"),
 }
 
 # Keys whose name is too short for the near-miss pass to be safe: only their MISREADINGS are rewritten.

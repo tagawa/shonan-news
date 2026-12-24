@@ -16,5 +16,5 @@ guid: link:https://shonan.keizai.biz/headline/3646/
 venue_url: https://www.enosui.com/en/
 ---
 
-[New Enoshima Aquarium](https://www.enosui.com/en/){:target="_blank" rel="noopener noreferrer"} (Enosui) began displaying live specimens of the new species 'Kohaku Benikurage,' in the genus Benikurage, on 22 December. It is the first new species in the genus in 117 years, and this is its first display worldwide.
+[New Enoshima Aquarium](https://www.enosui.com/en/){:target="_blank" rel="noopener noreferrer"} (Enosui) began displaying live specimens of the new species 'Kohaku Benikurage,' in the genus Turritopsis, on 22 December. It is the first new species in the genus in 117 years, and this is its first display worldwide.
 

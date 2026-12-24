@@ -15,7 +15,7 @@ guid: link:https://shonan.keizai.biz/headline/3634/
 venue_url: https://www.enosui.com/en/
 ---
 
-The research group described a new species in the Benikurage genus, 'Kohaku-benikurage'. Its paper was published in the academic journal Plankton and Benthos Research on 27 November.
+The research group described a new species in the genus Turritopsis, 'Kohaku-benikurage'. Its paper was published in the academic journal Plankton and Benthos Research on 27 November.
 
 Official site: [Enoshima Aquarium](https://www.enosui.com/en/){:target="_blank" rel="noopener noreferrer"}
 

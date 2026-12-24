@@ -1,7 +1,7 @@
 ---
 layout: post
-title: 'Enjoying Japanese sounds with history: Shakuhachi performance at Meiji Memorial
-  Oiso Villa Garden'
+title: 'Enjoying Japanese sounds with history: Shakuhachi performance at Meiji Kinen
+  Oiso Residences and Gardens'
 date: 2026-12-24 01:00:51 +0900
 source_date: '2026-12-24 00:00:00 +0900'
 source_url: https://www.townnews.co.jp/0605/2026/12/24/868661.html
@@ -11,7 +11,7 @@ event_date: '2027-01-11'
 label: music
 town: Oiso
 lede: A New Year shakuhachi concert will be held on 11 January (Mon, public holiday)
-  at Meiji Memorial Oiso Villa Garden in Oiso.
+  at Meiji Kinen Oiso Residences and Gardens in Oiso.
 guid: guid:https://www.townnews.co.jp/0605/2026/12/24/868661.html
 ---
 

@@ -1,7 +1,7 @@
 {
   "https://kamakura.keizai.biz/rss.xml": {
-    "etag": "\"1c5d-66365b407512c\"",
-    "modified": "Thu, 24 Dec 2026 18:52:03 GMT",
+    "etag": "\"1c5d-66367cc71fa5d\"",
+    "modified": "Thu, 24 Dec 2026 21:22:03 GMT",
     "processed": [
       "link:http://kamakura.keizai.biz/headline/566/",
       "link:http://kamakura.keizai.biz/headline/567/",
@@ -20,8 +20,8 @@
     ]
   },
   "https://shonan.keizai.biz/rss.xml": {
-    "etag": "\"1c5d-66365bec18826\"",
-    "modified": "Thu, 24 Dec 2026 18:55:03 GMT",
+    "etag": "\"1c5d-66367d7357b8f\"",
+    "modified": "Thu, 24 Dec 2026 21:25:03 GMT",
     "processed": [
       "link:http://shonan.keizai.biz/headline/3552/",
       "link:http://shonan.keizai.biz/headline/3553/",
@@ -128,8 +128,8 @@
     ]
   },
   "https://shonanevent.blogspot.com/feeds/posts/summary": {
-    "etag": "W/\"2bdb0f0804e5f0226ba9be1eb47cbdee39e92e73071de562a2f8b3eaf6b5c6a9\"",
-    "modified": "Wed, 23 Dec 2026 22:22:28 GMT",
+    "etag": "W/\"1d84fc6d3bf4a9f5ca113188739395684723e0a8d1fa9305f79d73878a35e894\"",
+    "modified": "Thu, 24 Dec 2026 19:37:27 GMT",
     "processed": [
       "guid:tag:blogger.com,1999:blog-4455448106422886136.post-3190196431226633370",
       "guid:tag:blogger.com,1999:blog-4455448106422886136.post-3486712295100160150",
@@ -2929,8 +2929,8 @@
     ]
   },
   "https://yokosuka.keizai.biz/rss.xml": {
-    "etag": "\"1b03-66365bec297d5\"",
-    "modified": "Thu, 24 Dec 2026 18:55:03 GMT",
+    "etag": "\"1b03-66367d739cf9e\"",
+    "modified": "Thu, 24 Dec 2026 21:25:03 GMT",
     "processed": [
       "link:http://yokosuka.keizai.biz/headline/1662/",
       "link:http://yokosuka.keizai.biz/headline/1663/",
@@ -2959,8 +2959,8 @@
     ]
   },
   "https://zushi-hayama.keizai.biz/rss.xml": {
-    "etag": "\"1bdf-66365bec91d6a\"",
-    "modified": "Thu, 24 Dec 2026 18:55:03 GMT",
+    "etag": "\"1bdf-66367d7395034\"",
+    "modified": "Thu, 24 Dec 2026 21:25:03 GMT",
     "processed": [
       "link:http://zushi-hayama.keizai.biz/headline/1093/",
       "link:http://zushi-hayama.keizai.biz/headline/1094/",

@@ -7,6 +7,7 @@ source_url: https://www.townnews.co.jp/0602/2026/12/25/867466.html
 source_title: 演劇ワークショップ　１月に全３回　きらら深沢
 source_name: タウンニュース（鎌倉）
 event_date: '2027-01-24'
+town: Kamakura
 lede: A three-session theatre workshop will be held at Kirara Fukasawa (Fukasawa Learning
   Centre) on 24, 30 (Sat) and 31 January (Sun).
 guid: guid:https://www.townnews.co.jp/0602/2026/12/25/867466.html

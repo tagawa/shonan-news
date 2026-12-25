@@ -138,6 +138,15 @@ CANONICAL = {
     # A genus takes its scientific name; two live posts had the Japanese one, 2026-11-29 and
     # 2026-12-24, fixed by hand.
     "ベニクラゲ属": "genus Turritopsis",
+    # Hiratsuka shrine, read サキトリ ジンジャ (NDL authority 01036540; sakitori.jp). Published as "Maetori"
+    # on 2026-12-25, fixed by hand; two earlier posts had "Sakitori".
+    "前鳥神社": "Sakitori",
+    # Director of St Teresa Hospital, Kamakura, read ネモト アキノブ (J-GLOBAL, researchmap; NDL has no
+    # record). Published as "Akiyoshi" on 2026-12-25, fixed by hand.
+    "根本明宜": "Akinobu",
+    # Fujisawa beach soccer club, full-width in the source as here. Published as "Area" on 2026-12-25,
+    # fixed by hand. More than one word, so it acts only through MISREADINGS.
+    "Ｃｌｕｂｅ Ｓｈｏｎａｎ Ａｒｅｉａ": "Clube Shonan Areia",
 }
 
 # Wrong readings of a CANONICAL name that are too far from it to be near misses, or more than
@@ -171,8 +180,9 @@ MISREADINGS = {
     # Shares only its first letter with "Ikiiki", so the near-miss rule cannot reach it.
     "いきいき市民塾": ("Iikiki",),
     # "Kamichi" is a ratio of 0.77 from "Kamiji", just short of a near miss.
-    "上地克明": ("Uechi", "Kamichi"),
-    "上地市長": ("Uechi", "Kamichi"),
+    # "Ueji" published 2026-12-25.
+    "上地克明": ("Uechi", "Kamichi", "Ueji"),
+    "上地市長": ("Uechi", "Kamichi", "Ueji"),
     "都々逸": ("dohitsu",),
     "三島大神": ("Mishima Daijin",),
     "高麗山公園": ("Koraizan", "Koraisan"),
@@ -188,6 +198,9 @@ MISREADINGS = {
     "アイスあん最中": ("ice cream and anko monaka",),
     "明治記念大磯邸園": ("Meiji Memorial Oiso Villa Garden", "Meiji Memorial Oiso Garden"),
     "ベニクラゲ属": ("genus Benikurage", "Benikurage genus"),
+    "前鳥神社": ("Maetori",),
+    "根本明宜": ("Akiyoshi",),
+    "Ｃｌｕｂｅ Ｓｈｏｎａｎ Ａｒｅｉａ": ("Clube Shonan Area",),
 }
 
 # Keys whose name is too short for the near-miss pass to be safe: only their MISREADINGS are rewritten.

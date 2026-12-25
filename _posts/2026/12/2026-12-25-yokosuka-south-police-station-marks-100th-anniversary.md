@@ -7,8 +7,7 @@ source_url: https://www.townnews.co.jp/0501/2026/12/25/867271.html
 source_title: ''
 source_name: タウンニュース（横須賀・三浦）
 label: safety
-lede: In January, a ceremony was held at Uraga Police Station to mark 100 years since
-  its founding.
+lede: In January, a ceremony marked 100 years since Yokosuka South Police Station was founded as Uraga Police Station.
 guid: guid:https://www.townnews.co.jp/0501/2026/12/25/867271.html
 ---
 

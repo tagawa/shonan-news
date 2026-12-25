@@ -12,5 +12,5 @@ lede: Kamakura Rehabilitation St. Teresa Hospital and Nishikamakura district are
 guid: guid:https://www.townnews.co.jp/0602/2026/12/25/867471.html
 ---
 
-The hospital and the Nishikamakura District Neighbourhood and Residents’ Association Federation are working to secure transportation for local residents who face mobility difficulties because of reduced bus services and steep slopes. The hospital is led by Akiyoshi Nemoto.
+The hospital and the Nishikamakura District Neighbourhood and Residents’ Association Federation are working to secure transportation for local residents who face mobility difficulties because of reduced bus services and steep slopes. The hospital is led by Akinobu Nemoto.
 

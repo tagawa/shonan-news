@@ -31,6 +31,9 @@ SKIP_TAGS = {
 # also put this tag on a library poster exhibition, so the title must contain 選 as well.
 # See the backend spec, "Tag skip".
 ELECTION_TAG = "選挙"
+# Town News leaves the tag off some, so an office followed by 選 is enough by itself (owner, 2026-12-25).
+# Not 選出, 選任 or 選抜, which are other kinds of choosing.
+ELECTION_TITLE = re.compile(r"(?:市長|町長|市議|町議|県議|知事|衆院|参院)選(?![出任抜])")
 # A volume number in a Town News title marks a serial, whatever its tags; the event blog
 # numbers real concerts the same way, so only Town News is matched. Matched after NFKC.
 # See the backend spec, "Serial skip".
@@ -313,6 +316,8 @@ def _skip_tag(entry):
             return reason
         if term == ELECTION_TAG and "選" in entry.get("title", ""):
             return "an election item"
+    if ELECTION_TITLE.search(entry.get("title", "")):
+        return "an election item"
     return None
 
 

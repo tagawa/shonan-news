@@ -94,6 +94,8 @@ _NARRATING_VERB = (r"(?:says|said|notes|states|mentions|names|identifies|cites|l
 NARRATION = (
     # The source as the subject: "The title also notes", "the description names".
     re.compile(rf"\bthe {_SOURCE}(?: also| itself)? {_NARRATING_VERB}\b", re.I),
+    # "the association, whose title says it hopes" (2026-12-25). Not "report", which can be news.
+    re.compile(rf"\bwhose (?:title|headline|description) {_NARRATING_VERB}\b", re.I),
     # Article only: "The announcement follows an agreement" is news.
     re.compile(r"\bthe article follows\b", re.I),
     # The source as where something appears: "is named in the announcement", "was also mentioned".
@@ -227,7 +229,10 @@ def without_narration(text):
                 # since in "its chair, vice chair, and secretariat were mentioned" it joins a list.
                 joins = [join for join in NARRATION_JOIN.finditer(sentence, 0, start)
                          if join.group().startswith(";") or join.end() == start]
-                sentence = _news_before(sentence, joins)
+                if sentence[start:start + 5].lower() == "whose":
+                    sentence = sentence[:start].rstrip(" ,") + "."
+                else:
+                    sentence = _news_before(sentence, joins)
         if sentence:
             kept.append(sentence)
     return " ".join(kept)

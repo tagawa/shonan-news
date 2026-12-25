@@ -13,5 +13,5 @@ lede: The awards ceremony for the 32nd Kanagawa Prefecture Confectionery Competi
 guid: guid:https://www.townnews.co.jp/0605/2026/12/25/867335.html
 ---
 
-The competition’s organising committee, chaired by Kazushi Sugiyama, who also leads the Kanagawa Meika Kyo’reikai, holds the event roughly once every two years.
+The competition’s organising committee, chaired by Kazushi Sugiyama, who also leads the Kanagawa Meika Kyoreikai, holds the event roughly once every two years.
 

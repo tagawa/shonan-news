@@ -9,9 +9,7 @@ source_title: 認知症カフェパークゴルフ輪　金目小との交流で
 source_name: タウンニュース（平塚・大磯・二宮・中井）
 event_date: '2026-11-27'
 town: Hiratsuka
-lede: An exchange between 'Dementia Cafe Park Golf Wa' and Kaname Elementary School
-  pupils took place on 27 November at the Shonan Hiratsuka Park Golf Course in Kamikichisawa,
-  Hiratsuka.
+lede: The 'Dementia Cafe Park Golf Wa' group, based in Kamikichisawa, Hiratsuka, was honoured on 27 November for its exchange activities with Kaname Elementary School pupils.
 guid: guid:https://www.townnews.co.jp/0605/2026/12/25/867349.html
 ---
 

@@ -12,5 +12,5 @@ lede: Ninomiya Town Mayor Kuniko Murata discussed accelerating key policies in N
 guid: guid:https://www.townnews.co.jp/0605/2026/12/25/867334.html
 ---
 
-Asked for her thoughts after the election, Murata said she received many calls during the campaign for the early construction of a new town hall. She said Ninomiya Town had been considered a place with little disaster damage, but began to refer to global warming and typhoons.
+Asked for her thoughts after the election, Murata said she received many calls during the campaign for the early construction of a new town hall. She said Ninomiya Town had been considered a place with little disaster damage.
 

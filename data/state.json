@@ -1,7 +1,7 @@
 {
   "https://kamakura.keizai.biz/rss.xml": {
-    "etag": "\"1c5d-6638a956670c1\"",
-    "modified": "Sat, 26 Dec 2026 14:52:03 GMT",
+    "etag": "\"1c5d-6638cadd6cc01\"",
+    "modified": "Sat, 26 Dec 2026 17:22:03 GMT",
     "processed": [
       "link:http://kamakura.keizai.biz/headline/566/",
       "link:http://kamakura.keizai.biz/headline/567/",
@@ -20,8 +20,8 @@
     ]
   },
   "https://shonan.keizai.biz/rss.xml": {
-    "etag": "\"1c67-6638aa01b67ba\"",
-    "modified": "Sat, 26 Dec 2026 14:55:03 GMT",
+    "etag": "\"1c67-6638cb899e161\"",
+    "modified": "Sat, 26 Dec 2026 17:25:03 GMT",
     "processed": [
       "link:http://shonan.keizai.biz/headline/3552/",
       "link:http://shonan.keizai.biz/headline/3553/",
@@ -1012,7 +1012,7 @@
   },
   "https://www.townnews.co.jp/0601/index.xml": {
     "etag": null,
-    "modified": "Thu, 24 Dec 2026 15:46:02 GMT",
+    "modified": "Sat, 26 Dec 2026 15:32:19 GMT",
     "processed": [
       "guid:https://www.townnews.co.jp/0601/2026/10/02/855444.html",
       "guid:https://www.townnews.co.jp/0601/2026/10/02/855445.html",
@@ -2931,8 +2931,8 @@
     ]
   },
   "https://yokosuka.keizai.biz/rss.xml": {
-    "etag": "\"1b03-6638aa029e7b9\"",
-    "modified": "Sat, 26 Dec 2026 14:55:04 GMT",
+    "etag": "\"1b03-6638cb897f1a3\"",
+    "modified": "Sat, 26 Dec 2026 17:25:03 GMT",
     "processed": [
       "link:http://yokosuka.keizai.biz/headline/1662/",
       "link:http://yokosuka.keizai.biz/headline/1663/",
@@ -2961,8 +2961,8 @@
     ]
   },
   "https://zushi-hayama.keizai.biz/rss.xml": {
-    "etag": "\"1be3-6638aa01e89e5\"",
-    "modified": "Sat, 26 Dec 2026 14:55:03 GMT",
+    "etag": "\"1be3-6638cb89926b5\"",
+    "modified": "Sat, 26 Dec 2026 17:25:03 GMT",
     "processed": [
       "link:http://zushi-hayama.keizai.biz/headline/1093/",
       "link:http://zushi-hayama.keizai.biz/headline/1094/",

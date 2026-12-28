@@ -7,8 +7,7 @@ source_date: '2026-12-25 00:00:00 +0900'
 source_url: https://www.townnews.co.jp/0602/2026/12/25/867465.html
 source_title: 大船体育館　床修繕工事のため２月１日から３月１９日まで全館休館
 source_name: タウンニュース（鎌倉）
-event_date: '2027-02-01'
-town: Kamakura
+dropped_event_date: '2027-02-01'
 lede: Ofuna Gymnasium will close its entire facility for floor repairs from 1 February
   (Mon) through 19 March (Fri).
 guid: guid:https://www.townnews.co.jp/0602/2026/12/25/867465.html

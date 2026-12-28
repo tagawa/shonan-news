@@ -6,7 +6,7 @@ from datetime import date, datetime, timezone
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
-from . import (clean, event_town, fetch, identity, llm, names, official_sites, places, relative_days,
+from . import (clean, event_town, fetch, identity, llm, names, official_sites, past_events, places, relative_days,
                state as state_mod, title_labels, validate, weekdays, writer)
 
 logger = logging.getLogger("shonannews")
@@ -38,7 +38,7 @@ ELECTION_TITLE = re.compile(r"(?:市長|町長|市議|町議|県議|知事|衆�
 # numbers real concerts the same way, so only Town News is matched. Matched after NFKC.
 # See the backend spec, "Serial skip".
 SERIAL_TITLE = re.compile(r"(?<![a-z])vol\.?\s*\d", re.I)
-SERIAL_HOST = "townnews.co.jp"
+TOWN_NEWS_HOST = "townnews.co.jp"
 # Matched after NFKC. 3日間 is a duration, not a date.
 FULL_DATE = re.compile(r"(?<!\d)(\d{1,2})\s*月\s*(\d{1,2})\s*日(?!間)")
 DAY_WITH_WEEKDAY = re.compile(r"(?<!\d)(\d{1,2})\s*日\s*\(([月火水木金土日])(?:・祝)?\)")
@@ -321,11 +321,13 @@ def _skip_tag(entry):
     return None
 
 
-def _is_serial(entry, feed_url):
+def _is_town_news(feed_url: str) -> bool:
     host = urlsplit(feed_url).hostname or ""
-    if host != SERIAL_HOST and not host.endswith("." + SERIAL_HOST):
-        return False
-    return bool(SERIAL_TITLE.search(unicodedata.normalize("NFKC", entry.get("title", ""))))
+    return host == TOWN_NEWS_HOST or host.endswith("." + TOWN_NEWS_HOST)
+
+
+def _is_serial(entry, feed_url):
+    return _is_town_news(feed_url) and bool(SERIAL_TITLE.search(unicodedata.normalize("NFKC", entry.get("title", ""))))
 
 
 def _extract_image(entry):
@@ -485,6 +487,19 @@ def run(feed_url, source_name, state_path, posts_dir, parse_fn, create_fn, now_f
         elif _competing_elsewhere(event_date, result.lede, source_date):
             logger.warning("Dropping %s's event date %s: someone competes elsewhere", key, event_date)
             dropped_event_date, event_date = event_date, None
+        label = title_labels.label(result.label, title, result.title)
+
+        # Town News only, the one source it was measured on. The title and description are recorded so
+        # another edition's copy is not published instead. See the backend spec, "Past-event skip".
+        if _is_town_news(feed_url) and past_events.is_report(
+                result.title, result.lede, result.summary, label, event_date, source_date.date().isoformat()):
+            logger.info("Skipping %s: a past event, '%s'", key, result.title)
+            state_mod.mark_past_event_skip(current_state, key)
+            state_mod.mark_source_title_posted(current_state, normalized_title)
+            state_mod.mark_source_description_posted(current_state, description_key)
+            state_mod.mark_processed(current_state, feed_url, key)
+            continue
+
         # Only What's on shows a town, and it lists only posts with an event or closing date.
         town = (event_town.find(result.title, result.lede, result.summary, title, towns, description)
                 if event_date or on_until else None)
@@ -515,7 +530,7 @@ def run(feed_url, source_name, state_path, posts_dir, parse_fn, create_fn, now_f
             event_date=event_date,
             on_until=on_until,
             dropped_event_date=dropped_event_date,
-            label=title_labels.label(result.label, title, result.title),
+            label=label,
             town=town,
         )
         # See the backend spec, "Official site links".

@@ -108,6 +108,9 @@ def classify(entry, feed_url, before, after, unavailable=()):
         if feed_url in unavailable:
             return "feed unavailable, cannot tell"
         return "gone from the feed, cannot tell"
+    # Recorded by the pipeline, since the feed entry alone cannot show it; its title is also in the dedup list.
+    if identity.identity_key(entry) in after.get("past_event_skips", []):
+        return "past-event skip"
     reason = _skip_tag(entry)
     if reason:
         return f"tag skip: {reason}"

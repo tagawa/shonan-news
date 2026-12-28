@@ -71,3 +71,7 @@ def is_source_description_posted(state, key):
 
 def mark_source_description_posted(state, key, cap=750):
     _mark_listed(state, "posted_source_descriptions", key, cap)
+
+
+def mark_past_event_skip(state, key, cap=750):
+    _mark_listed(state, "past_event_skips", key, cap)

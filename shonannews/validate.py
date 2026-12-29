@@ -17,7 +17,7 @@ TERMINAL_PUNCTUATION = re.compile(r"[.!?]['\"’”)]*$")
 # not terminal punctuation, so the check above already rejects it.
 TRAILING_ELLIPSIS = re.compile(r"(?:\.{2,}|…)['\"’”)]*$")
 
-# CLAUDE.md bans dashes in generated content and the model reaches for them anyway:
+# AGENTS.md bans dashes in generated content and the model reaches for them anyway:
 # 5 of 61 titles on 2026-09-18, and 2 of 8 posts on 2026-09-19. A prompt rule was
 # measured instead and could not be scored at all, because none of the 30 sampled
 # items provoked a dash; see the backend spec, "Dash normalisation". Doing it here

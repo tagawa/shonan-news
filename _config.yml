@@ -15,7 +15,7 @@ exclude:
   - vendor
   # Dev-only files. docs/ also breaks the Pages build: jekyll-optional-front-matter renders its Liquid-looking samples.
   - docs
-  - CLAUDE.md
+  - AGENTS.md
   - README.md
   - tests
   - scripts

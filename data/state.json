@@ -1,7 +1,7 @@
 {
   "https://kamakura.keizai.biz/rss.xml": {
-    "etag": "\"1c5d-663f06c7b7717\"",
-    "modified": "Thu, 31 Dec 2026 16:22:03 GMT",
+    "etag": "\"1c5d-663f35b7a0608\"",
+    "modified": "Thu, 31 Dec 2026 19:52:03 GMT",
     "processed": [
       "link:http://kamakura.keizai.biz/headline/566/",
       "link:http://kamakura.keizai.biz/headline/567/",
@@ -20,8 +20,8 @@
     ]
   },
   "https://shonan.keizai.biz/rss.xml": {
-    "etag": "\"1bfd-663f0773bd3e5\"",
-    "modified": "Thu, 31 Dec 2026 16:25:03 GMT",
+    "etag": "\"1bfd-663f3664042a8\"",
+    "modified": "Thu, 31 Dec 2026 19:55:03 GMT",
     "processed": [
       "link:http://shonan.keizai.biz/headline/3552/",
       "link:http://shonan.keizai.biz/headline/3553/",
@@ -131,8 +131,8 @@
     ]
   },
   "https://shonanevent.blogspot.com/feeds/posts/summary": {
-    "etag": "W/\"1d84fc6d3bf4a9f5ca113188739395684723e0a8d1fa9305f79d73878a35e894\"",
-    "modified": "Thu, 24 Dec 2026 19:37:27 GMT",
+    "etag": "W/\"e01e85ac75ba1af851bc6f7ad3ca3883610b594aace6751dad01e862709868f2\"",
+    "modified": "Thu, 31 Dec 2026 20:12:53 GMT",
     "processed": [
       "guid:tag:blogger.com,1999:blog-4455448106422886136.post-3190196431226633370",
       "guid:tag:blogger.com,1999:blog-4455448106422886136.post-3486712295100160150",
@@ -253,7 +253,8 @@
       "guid:tag:blogger.com,1999:blog-4455448106422886136.post-6821900768320063285",
       "guid:tag:blogger.com,1999:blog-4455448106422886136.post-8124413277609813711",
       "guid:tag:blogger.com,1999:blog-4455448106422886136.post-9097606414082749893",
-      "guid:tag:blogger.com,1999:blog-4455448106422886136.post-9105636191721501443"
+      "guid:tag:blogger.com,1999:blog-4455448106422886136.post-9105636191721501443",
+      "guid:tag:blogger.com,1999:blog-4455448106422886136.post-4539147240093449744"
     ]
   },
   "https://shonanjin.com/feed/": {
@@ -3001,8 +3002,8 @@
     ]
   },
   "https://yokosuka.keizai.biz/rss.xml": {
-    "etag": "\"1b03-663f0772f3ca8\"",
-    "modified": "Thu, 31 Dec 2026 16:25:03 GMT",
+    "etag": "\"1b03-663f3663d4c12\"",
+    "modified": "Thu, 31 Dec 2026 19:55:03 GMT",
     "processed": [
       "link:http://yokosuka.keizai.biz/headline/1662/",
       "link:http://yokosuka.keizai.biz/headline/1663/",
@@ -3031,8 +3032,8 @@
     ]
   },
   "https://zushi-hayama.keizai.biz/rss.xml": {
-    "etag": "\"1c3a-663f07734fc41\"",
-    "modified": "Thu, 31 Dec 2026 16:25:03 GMT",
+    "etag": "\"1c3a-663f36636e85f\"",
+    "modified": "Thu, 31 Dec 2026 19:55:03 GMT",
     "processed": [
       "link:http://zushi-hayama.keizai.biz/headline/1093/",
       "link:http://zushi-hayama.keizai.biz/headline/1094/",
@@ -4043,7 +4044,6 @@
     "guid:https://www.townnews.co.jp/0601/2027/01/01/868714.html"
   ],
   "posted_source_descriptions": [
-    "7808812d97c7144f",
     "bfb11f851004f7a9",
     "41324789c71e30ca",
     "942eb09e69eb6941",
@@ -4792,10 +4792,10 @@
     "5ebabce72844472a",
     "0da648a1c73e00e7",
     "5b70872389777993",
-    "60f985fc87aed8fa"
+    "60f985fc87aed8fa",
+    "3ee74775997613a3"
   ],
   "posted_source_titles": [
-    "\u307e\u3061\u6b69\u304d\u3067\u8a8d\u77e5\u75c7\u7406\u89e3 12\u6708\uff17\u65e5\u30aa\u30ec\u30f3\u30b8\u3055\u3093\u307d",
     "\u706b\u707d\u60f3\u5b9a\u3057\u6d88\u9632\u6a5f\u95a2\u3068\u8a13\u7df4 \u7814\u6c34\u4f1a\u9ad8\u6839\u53f0\u75c5\u9662\u3067",
     "\u3055\u3056\u308c\u77f3\u5b66\u751f\u30dc\u30e9\u30f3\u30c6\u30a3\u30a2 \u4e2d\u6751\u54f2\u533b\u5e2b\u306e\u8db3\u8de1\u8fbf\u308b 12\u6708\uff15\u65e5\u30fb\uff16\u65e5\u306b\u5927\u78ef\u99c5\u524d\u3067\u5c55\u793a",
     "\u6d77\u8fba\u306e\u8857\u3067\u300c\u3076\u3089\u308a\u5451\u307f\u6b69\u304d\u306e\u65e5\u300d \u938c\u5009\u3068\u85e4\u6ca2\u306e\u5e02\u5883\u8d85\u3048\u958b\u50ac5\u5e74\u76ee",
@@ -5544,6 +5544,7 @@
     "\uff11\u5e02\uff13\u753a\u306e\u9996\u9577\u306b\u65b0\u6625\u30a4\u30f3\u30bf\u30d3\u30e5\u30fc \u4e2d\u4e95\u753a\u6238\u6751\u88d5\u53f8\u753a\u9577\uff0858\uff09",
     "\uff11\u5e02\uff13\u753a\u306e\u9996\u9577\u306b\u65b0\u6625\u30a4\u30f3\u30bf\u30d3\u30e5\u30fc \u5927\u78ef\u753a\u6c60\u7530\u6771\u4e00\u90ce\u753a\u9577\uff0865\uff09",
     "\u4e2d\u4e95\u3067\u80b2\u3064\u7f8a\u3068\u7d46 \u30a2\u30d5\u30ac\u30cb\u30b9\u30bf\u30f3\u51fa\u8eab\u30d0\u30d6\u30ea\u3055\u3093",
-    "\u5e73\u585a\u5e02 \u300c\u99c5\u306e\u30ae\u30e3\u30e9\u30ea\u30fc\u30db\u30fc\u30eb\u300d\u958b\u8a2d \uff11\u6708\uff15\u65e5 \u30e9\u30b9\u30ab\uff16\u968e\u306b"
+    "\u5e73\u585a\u5e02 \u300c\u99c5\u306e\u30ae\u30e3\u30e9\u30ea\u30fc\u30db\u30fc\u30eb\u300d\u958b\u8a2d \uff11\u6708\uff15\u65e5 \u30e9\u30b9\u30ab\uff16\u968e\u306b",
+    "\u3010\uff5e1\u670811\u65e5\uff08\u6708\u30fb\u795d\uff09\u3011\u30e1\u30a7\u30fc\u30e1\u30a7\u30fc\u30d1\u30cb\u30c3\u30af\uff01\uff01"
   ]
 }

@@ -39,6 +39,12 @@ ELECTION_TITLE = re.compile(r"(?:市長|町長|市議|町議|県議|知事|衆�
 # See the backend spec, "Serial skip".
 SERIAL_TITLE = re.compile(r"(?<![a-z])vol\.?\s*\d", re.I)
 TOWN_NEWS_HOST = "townnews.co.jp"
+# An article that is itself an interview (owner, 2027-01-01). Matched after NFKC, on the source. As
+# measured in docs/interview-skip-criteria.md; see the backend spec, "Interview skip".
+_ASKED = r"(?:長|会頭|代表|氏|さん)"
+INTERVIEW_TITLE = re.compile(rf"インタビュー(?!など)|{_ASKED}に聞く")
+# A dash pair at the very start is the first question.
+INTERVIEW_DESCRIPTION = re.compile(rf"\A\s*[―─\u2014]{{2}}|インタビューを行った|{_ASKED}(?:\([^)]*\))?に[^。]*聞いた")
 # Matched after NFKC. 3日間 is a duration, not a date.
 FULL_DATE = re.compile(r"(?<!\d)(\d{1,2})\s*月\s*(\d{1,2})\s*日(?!間)")
 DAY_WITH_WEEKDAY = re.compile(r"(?<!\d)(\d{1,2})\s*日\s*\(([月火水木金土日])(?:・祝)?\)")
@@ -330,6 +336,11 @@ def _is_serial(entry, feed_url):
     return _is_town_news(feed_url) and bool(SERIAL_TITLE.search(unicodedata.normalize("NFKC", entry.get("title", ""))))
 
 
+def is_interview(title: str, description: str) -> bool:
+    return bool(INTERVIEW_TITLE.search(unicodedata.normalize("NFKC", title))
+                or INTERVIEW_DESCRIPTION.search(unicodedata.normalize("NFKC", description)))
+
+
 def _extract_image(entry):
     thumbnails = entry.get("media_thumbnail")
     if thumbnails:
@@ -404,6 +415,11 @@ def run(feed_url, source_name, state_path, posts_dir, parse_fn, create_fn, now_f
 
         if _is_serial(entry, feed_url):
             logger.info("Skipping %s: a numbered serial", key)
+            state_mod.mark_processed(current_state, feed_url, key)
+            continue
+
+        if is_interview(entry.get("title", ""), feed_description(entry)):
+            logger.info("Skipping %s: an interview", key)
             state_mod.mark_processed(current_state, feed_url, key)
             continue
 
@@ -491,8 +507,10 @@ def run(feed_url, source_name, state_path, posts_dir, parse_fn, create_fn, now_f
 
         # Town News only, the one source it was measured on. The title and description are recorded so
         # another edition's copy is not published instead. See the backend spec, "Past-event skip".
+        # A dropped date still counts: it is ahead, whatever tense the lede uses (2027-01-01).
         if _is_town_news(feed_url) and past_events.is_report(
-                result.title, result.lede, result.summary, label, event_date, source_date.date().isoformat()):
+                result.title, result.lede, result.summary, label, event_date or dropped_event_date,
+                source_date.date().isoformat()):
             logger.info("Skipping %s: a past event, '%s'", key, result.title)
             state_mod.mark_past_event_skip(current_state, key)
             state_mod.mark_source_title_posted(current_state, normalized_title)

@@ -24,7 +24,7 @@ from scripts.gazetteer import REPO, USER_AGENT, _get, fetch_feeds, flag_lines, f
 from shonannews import identity, merge, shortlist
 from shonannews.official_sites import load_sites, unlink
 from shonannews.places import load_places
-from shonannews.pipeline import _is_serial, _skip_tag, feed_description
+from shonannews.pipeline import _is_serial, _skip_tag, feed_description, is_interview
 from shonannews.validate import ACCENTED_WORD, LONG_VOWEL, japanese_runs
 
 API = f"https://api.github.com/repos/{REPO}"
@@ -116,6 +116,8 @@ def classify(entry, feed_url, before, after, unavailable=()):
         return f"tag skip: {reason}"
     if _is_serial(entry, feed_url):
         return "serial skip"
+    if is_interview(entry.get("title", ""), feed_description(entry)):
+        return "interview skip"
     where = _listed(before, after, "posted_source_titles", identity.normalize_title(entry.get("title", "")))
     if where:
         return f"title dedup: {where}"

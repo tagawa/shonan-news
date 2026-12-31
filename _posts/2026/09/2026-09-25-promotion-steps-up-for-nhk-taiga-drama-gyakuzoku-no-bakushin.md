@@ -12,5 +12,5 @@ lede: Promotion is stepping up ahead of the NHK Taiga drama 'Gyakuzoku no Bakush
 guid: guid:https://www.townnews.co.jp/0501/2026/09/25/854315.html
 ---
 
-The NHK Taiga drama 'Gyakuzoku no Bakushin', starring the late Edo-period retainer Oguri Uenosuke Tadanori, is due to begin broadcasting in January. In preparation for the series, promotional activities are being intensified and plans include opening a Taiga Drama Hall at 'Sanpura' related to the Yokosuka Steel Works area near the current U.S. Navy Yokosuka Base.
+The NHK Taiga drama 'Gyakuzoku no Bakushin', starring the late Edo-period retainer Oguri Kozukenosuke Tadamasa, is due to begin broadcasting in January. In preparation for the series, promotional activities are being intensified and plans include opening a Taiga Drama Hall at 'Sanpura' related to the Yokosuka Steel Works area near the current U.S. Navy Yokosuka Base.
 

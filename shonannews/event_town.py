@@ -18,6 +18,12 @@ NOT_THE_VENUE = re.compile(
     rf"\b{_TOWN}-born\b|\bborn in {_TOWN}\b|\b{_TOWN} [Rr]esidents?\b|\b[Rr]esidents? of {_TOWN}\b"
     rf"|\blives? in {_TOWN}\b|\bliving in {_TOWN}\b|\bbased in {_TOWN}(?: and {_TOWN})?\b"
     rf"|\bnative of {_TOWN}\b|\b{_TOWN} Peninsula\b|\bMiura Anjin\b|\bMiura [Cc]lan\b|\bMiura Daisuke\b|\bMiura Yoshi\w+")
+# Venues in one town that sources name without it, each from an event that got no town or the wrong
+# one. Spelt as places.SPELLING folds them (ヶ, ノ). See the backend spec, "Event town".
+VENUES = {
+    "海南神社": "Miura", "城ヶ島": "Miura", "うみかぜテラス": "Chigasaki", "新堀ライブ館": "Fujisawa",
+    "湘南くじら館": "Fujisawa", "新江ノ島水族館": "Fujisawa", "鶴岡八幡宮": "Kamakura", "HAYAMA STATION": "Hayama",
+}
 JAPANESE_NAMES = {places.short_name(ja): en for en, ja in places.MUNICIPALITIES.items()}
 # The description's own version of NOT_THE_VENUE: a clause saying where someone lives,
 # comes from or is based.
@@ -80,7 +86,7 @@ def _description_town(description, towns):
 
 def _japanese_towns(source, towns):
     text = unicodedata.normalize("NFKC", source or "").translate(places.SPELLING)
-    named = [en for short, en in JAPANESE_NAMES.items() if short in text]
+    named = [en for short, en in [*JAPANESE_NAMES.items(), *VENUES.items()] if short in text]
     # A district counts only inside the edition's towns: elsewhere it is usually a surname or
     # another place. A feed with no edition allows every town.
     allowed = {places.MUNICIPALITIES[town] for town in towns} or set(places.MUNICIPALITIES.values())

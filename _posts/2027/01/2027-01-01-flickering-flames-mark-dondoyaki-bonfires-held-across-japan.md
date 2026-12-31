@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Flickering flames mark Dondoyaki bonfires held across Japan
+title: Flickering flames mark Dondoyaki bonfires held in various areas
 date: 2027-01-01 01:48:23 +0900
 source_date: '2027-01-01 00:00:00 +0900'
 source_url: https://www.townnews.co.jp/0503/2027/01/01/869279.html

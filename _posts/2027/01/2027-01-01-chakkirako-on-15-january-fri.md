@@ -7,6 +7,7 @@ source_url: https://shonanevent.blogspot.com/2027/01/115.html
 source_title: 【1月15日（金）】チャッキラコ
 source_name: 湘南・横須賀イベント＆ニュース
 event_date: '2027-01-15'
+town: Miura
 thumb_url: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDWytKs31jetA6AID5gjNwF78DXp-DzkZWAXXLrYTrKGRQvZDvXHktWtrwoOSuZraTxsqFe1N9doZLHNdiHWVWBWUjRU9jzkQrzguIz_m_8lcB9vQQ5bjkM5O0Gw9O63Ut0mD_thu0VWeGP4XHgwK8_xgiIsp16YdQTEzauGFQlVJcHEWDbBwN7JLNL_w/s72-c/web_info202701_08.jpg
 lede: Chakkirako will be performed on 15 January (Fri) at Kainan Shrine.
 guid: guid:tag:blogger.com,1999:blog-4455448106422886136.post-2458307891470853104

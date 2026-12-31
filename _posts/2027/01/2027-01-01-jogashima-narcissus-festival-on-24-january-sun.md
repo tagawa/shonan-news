@@ -7,7 +7,7 @@ source_url: https://shonanevent.blogspot.com/2027/01/124_01973823664.html
 source_title: 【1月24日（日）】城ケ島水仙まつり
 source_name: 湘南・横須賀イベント＆ニュース
 event_date: '2027-01-24'
-town: Hiratsuka
+town: Miura
 thumb_url: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0YgJZnq4Jb6vbFnau_K6jfTxslsxvqW4Aj6ILsSwIVEk_kmGWjpp2VwEHeTQ8auJUt3iuPQbfswEDLQ8TTdkeZrXJrjBpy0KH2xbNwPXK69E8mCfliJid3EHWY9Tbz0ZgycBRybZndiI_OHpk3Z5e9Z0kJy0tYVJsUFrmGDiorF11zjtUa_bC-ogzJF8/s72-c/web_info202701_03.jpg
 lede: The Jogashima Narcissus Festival will take place on 24 January (Sun) at Kanagawa
   Prefectural Jogashima Park.

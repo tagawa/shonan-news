@@ -13,5 +13,5 @@ lede: A historical musical about Oguri Tadamasa will be staged on 10 and 11 Octo
 guid: link:http://yokosuka.keizai.biz/headline/1672/
 ---
 
-The musical, titled 'Those Who Inherit the Iron Will: The Man of Iron Will,' depicts Oguri Tadamasa, also known as Uenosuke, who was active in the final years of the Edo period. It will run for two days at the theatre’s small hall, Yokosuka Bayside Pocket.
+The musical, titled 'Those Who Inherit the Iron Will: The Man of Iron Will,' depicts Oguri Tadamasa, also known as Kozukenosuke, who was active in the final years of the Edo period. It will run for two days at the theatre’s small hall, Yokosuka Bayside Pocket.
 

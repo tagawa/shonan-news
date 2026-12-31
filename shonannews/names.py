@@ -147,6 +147,25 @@ CANONICAL = {
     # Fujisawa beach soccer club, full-width in the source as here. Published as "Area" on 2026-12-25,
     # fixed by hand. More than one word, so it acts only through MISREADINGS.
     "Ｃｌｕｂｅ Ｓｈｏｎａｎ Ａｒｅｉａ": "Clube Shonan Areia",
+    # Hayama's mayor, read ヤマナシ タカヒト (NDL authority 001198779). Published as "Taketomo" on
+    # 2027-01-01, fixed by hand.
+    "山梨崇仁": "Takahito",
+    # Miura's mayor, "Kaichi Deguchi" on Wikidata (Q135690050) and the English Wikipedia; NDL has no
+    # record. "Kaichi" on 2026-11-03, "Yoshikazu" on 2027-01-01, fixed by hand.
+    "出口嘉一": "Kaichi",
+    # The shogunate retainer 小栗上野介忠順, read オグリ タダマサ (NDL authority 00623958); 上野介 is
+    # Kozukenosuke. "Uenosuke Tadanori" in September 2026 and "Tadashun" on 2027-01-01, fixed by hand.
+    "忠順": "Tadamasa",
+    "上野介": "Kozukenosuke",
+    # NHK's 2027 taiga drama. No official English title found, so the romanised one most live posts use;
+    # three posts on 2027-01-01 each translated it differently, fixed by hand. More than one word, so it
+    # acts only through MISREADINGS.
+    "逆賊の幕臣": "Gyakuzoku no Bakushin",
+    # Kamakura publisher, read ギン ノ スズシャ (NDL authority 00279066). Published as "Gin no Suisha" on
+    # 2027-01-01, fixed by hand. More than one word, so it acts only through MISREADINGS.
+    "銀の鈴社": "Gin no Suzusha",
+    # Miura temple, published as "Ken-toji" on 2027-01-01, fixed by hand.
+    "見桃寺": "Kentoji",
 }
 
 # Wrong readings of a CANONICAL name that are too far from it to be near misses, or more than
@@ -201,6 +220,15 @@ MISREADINGS = {
     "前鳥神社": ("Maetori",),
     "根本明宜": ("Akiyoshi",),
     "Ｃｌｕｂｅ Ｓｈｏｎａｎ Ａｒｅｉａ": ("Clube Shonan Area",),
+    "山梨崇仁": ("Taketomo",),
+    "出口嘉一": ("Yoshikazu",),
+    "忠順": ("Tadashun", "Tadanori"),
+    "上野介": ("Uenosuke",),
+    "逆賊の幕臣": ("A Traitorous Shogunate Retainer", "A Shogunate Official of the Rebels",
+              "The Shogunate Retainer Branded a Rebel"),
+    "銀の鈴社": ("Gin no Suisha",),
+    # Its first part is too short for the name pattern to see.
+    "見桃寺": ("Ken-toji",),
 }
 
 # Keys whose name is too short for the near-miss pass to be safe: only their MISREADINGS are rewritten.

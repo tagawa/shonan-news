@@ -9,7 +9,7 @@ source_name: 湘南・横須賀イベント＆ニュース
 on_until: '2027-01-11'
 town: Yokosuka
 thumb_url: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgeDhrQgECE5amQ9XuVorEARJcLmxFMCwiFVOhOz6Pf52m8JXezEEm-vFr3ypuqjp0tqdYOFPa_H3YUUGXH9t2uEMe8ceM__dS1tEJnD5WInT7pxNAHMCttZxv1udBoJ6UJ71QVo9FADY549Am37Oc3Aazd5rXJ2PirnM3m2Xr3eWzM29dHYpRAMflW76s/s72-c/web_info202701_16.jpg
-lede: A 15-minute sheep encounter will take place on 11 January (Mon, public holiday)
+lede: A 15-minute sheep encounter is being held daily until 11 January (Mon, public holiday)
   at Animal Village in Nagai Umi no Te Park, Soleil Hill.
 guid: guid:tag:blogger.com,1999:blog-4455448106422886136.post-4539147240093449744
 venue_url: https://soleil-park.jp/en/

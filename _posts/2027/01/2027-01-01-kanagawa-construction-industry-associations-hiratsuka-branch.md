@@ -9,8 +9,7 @@ source_title: 県建設業協会平塚支部　駅伝コースを清掃　「気
 source_name: タウンニュース（平塚・大磯・二宮・中井）
 event_date: '2026-12-18'
 town: Hiratsuka
-lede: On 18 December, about 100 people cleaned an ekiden course along National Route
-  134 in Chigasaki.
+lede: On 18 December, about 100 people cleaned an ekiden course along National Route 134 from the Chigasaki city border.
 guid: guid:https://www.townnews.co.jp/0605/2027/01/01/868269.html
 ---
 

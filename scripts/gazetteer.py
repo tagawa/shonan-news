@@ -10,6 +10,7 @@
 #       checks the snapshot's posts dated that day or later (default: the newest day) against their sources
 #   python3 -m scripts.gazetteer post <part of a file name>...   prints live posts
 #   python3 -m scripts.gazetteer find <regex>...                 lists live posts whose text matches
+#   python3 -m scripts.gazetteer item <part of a guid or text>... prints live feed items in full
 
 import csv
 import datetime
@@ -24,6 +25,7 @@ import unicodedata
 import urllib.error
 import urllib.request
 import zipfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import yaml
@@ -361,6 +363,38 @@ def show_matches():
     print(find_report(posts_in_tarball(_get(f"https://codeload.github.com/{REPO}/tar.gz/refs/heads/main")), sys.argv[2:]))
 
 
+def item_report(fetched, fragments):
+    from shonannews.clean import strip_html
+
+    wanted = {fragment: unicodedata.normalize("NFKC", fragment) for fragment in fragments}
+    lines, matched, searched = [], set(), 0
+    for url, entries in fetched:
+        for entry in entries:
+            searched += 1
+            title, link = entry.get("title", ""), entry.get("link", "")
+            description = strip_html(entry.get("summary") or entry.get("description") or "")
+            text = unicodedata.normalize("NFKC", "\n".join([entry.get("id", ""), link, title, description]))
+            hits = {fragment for fragment, form in wanted.items() if form in text}
+            if hits:
+                matched |= hits
+                tags = ", ".join(tag.get("term") or "" for tag in entry.get("tags", []))
+                lines += [f"===== {url}", title, f"{link} | {entry.get('published', '')} | tags: {tags or 'none'}", description]
+    # The number searched is always given, so an empty search cannot pass for an absent item.
+    lines += [f"no item matches {fragment} ({searched} items searched)" for fragment in fragments if fragment not in matched]
+    return "\n".join(lines)
+
+
+def show_items():
+    if len(sys.argv) < 3:
+        sys.exit("item needs part of an item's guid, link or text, such as 868714")
+    feeds = json.loads(Path("_data/feeds.json").read_text(encoding="utf-8"))
+    with ThreadPoolExecutor(5) as pool:
+        results = list(pool.map(lambda feed: fetch_feeds([feed]), feeds))
+    for _, unavailable in results:
+        print_unavailable(unavailable)
+    print(item_report([pair for fetched, _ in results for pair in fetched], sys.argv[2:]))
+
+
 if __name__ == "__main__":
     {"build": build, "snapshot": snapshot, "flag": flag_snapshot, "post": show_posts,
-     "find": show_matches}[sys.argv[1]]()
+     "find": show_matches, "item": show_items}[sys.argv[1]]()

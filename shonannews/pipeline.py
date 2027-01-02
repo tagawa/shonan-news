@@ -7,7 +7,7 @@ from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
 from . import (clean, event_town, fetch, identity, llm, names, official_sites, past_events, places, relative_days,
-               state as state_mod, title_labels, validate, weekdays, writer)
+               state as state_mod, tense, title_labels, validate, weekdays, writer)
 
 logger = logging.getLogger("shonannews")
 
@@ -496,6 +496,9 @@ def run(feed_url, source_name, state_path, posts_dir, parse_fn, create_fn, now_f
 
         event_date, on_until = _event_date(result, model_title, model_description, source_date)
         result.title = _name_title_month(result.title, event_date)
+        # Before _unannounced, which drops a date whose lede puts the event in the past.
+        result.lede = tense.future_tense(result.lede, event_date, date_str)
+        result.summary = tense.future_tense(result.summary, event_date, date_str)
         dropped_event_date = None
         if _unannounced(event_date, result.lede, source_date):
             logger.warning("Dropping %s's event date %s: the lede announces nothing ahead", key, event_date)
